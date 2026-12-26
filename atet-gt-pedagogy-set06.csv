@@ -1,0 +1,641 @@
+﻿question,A,B,C,D,answer,explanation,shuffle
+"Assertion (A): Teaching should connect with life. Reason (R): Pupils understand better what they find relevant.
+বিবৃতি (A): শিক্ষণ জীৱনৰ সৈতে সংযুক্ত হ'ব লাগে। যুক্তি (R): প্ৰাসংগিক কথা ছাত্ৰই ভালদৰে বুজে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[1 General principles and maxims of teaching] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about maxims of teaching are correct?
+শিক্ষণ সূত্ৰৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Maxims help plan the order of a lesson / সূত্ৰই পাঠৰ ক্ৰম পৰিকল্পনাত সহায় কৰে
+II. Teaching moves from simple to complex / শিক্ষণ সৰলৰ পৰা জটিললৈ যায়
+III. Direct experience helps abstract ideas / প্ৰত্যক্ষ অভিজ্ঞতাই বিমূৰ্ত ধাৰণাত সহায় কৰে
+IV. Teaching should begin with the unknown / শিক্ষণ অজ্ঞাতৰ পৰা আৰম্ভ হ'ব লাগে","Only I, II and III / কেৱল I, II আৰু III","Only I, II and IV / কেৱল I, II আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV","I, II, III and IV / I, II, III আৰু IV",A,"[1 General principles and maxims of teaching] Only I, II and III / কেৱল I, II আৰু III",no
+"Pupils make their own thermometer scale while learning heat. Which principle is used?
+তাপ শিকোঁতে ছাত্ৰই নিজে থাৰ্মমিটাৰ স্কেল বনায়। কোন নীতি?",Principle of activity / ক্ৰিয়াশীলতা নীতি,Principle of individual difference / ব্যক্তিগত পাৰ্থক্য নীতি,Principle of motivation / প্ৰেৰণা নীতি,Principle of correlation / সহসম্বন্ধ নীতি,A,[1 General principles and maxims of teaching] Principle of activity / ক্ৰিয়াশীলতা নীতি,yes
+"A teacher opens a lesson with a puzzling question to arouse curiosity. Which principle is used?
+কৌতূহল জগাবলৈ শিক্ষকে আচৰিত প্ৰশ্নেৰে পাঠ আৰম্ভ কৰে। কোন নীতি?",Principle of definite aim / নিৰ্দিষ্ট লক্ষ্য নীতি,Principle of motivation / প্ৰেৰণা নীতি,Principle of individual difference / ব্যক্তিগত পাৰ্থক্য নীতি,Principle of democratic dealing / গণতান্ত্ৰিক আচৰণ নীতি,B,[1 General principles and maxims of teaching] Principle of motivation / প্ৰেৰণা নীতি,yes
+"A teacher gives extra reading to fast readers and picture support to slow readers. Which principle is used?
+দ্ৰুত পঢ়ুৱৈক অতিৰিক্ত পাঠ আৰু লেহেমীয়াক ছবিৰ সহায় দিয়ে। কোন নীতি?",Principle of revision / পুনৰালোচনা নীতি,Principle of activity / ক্ৰিয়াশীলতা নীতি,Principle of individual difference / ব্যক্তিগত পাৰ্থক্য নীতি,Principle of motivation / প্ৰেৰণা নীতি,C,[1 General principles and maxims of teaching] Principle of individual difference / ব্যক্তিগত পাৰ্থক্য নীতি,yes
+"While teaching the Brahmaputra, a teacher links geography with history and literature. Which principle is used?
+ব্ৰহ্মপুত্ৰ পঢ়াওঁতে ভূগোল, বুৰঞ্জী আৰু সাহিত্য সংযোগ কৰে। কোন নীতি?",Principle of activity / ক্ৰিয়াশীলতা নীতি,Principle of motivation / প্ৰেৰণা নীতি,Principle of definite aim / নিৰ্দিষ্ট লক্ষ্য নীতি,Principle of correlation / সহসম্বন্ধ নীতি,D,[1 General principles and maxims of teaching] Principle of correlation / সহসম্বন্ধ নীতি,yes
+"A teacher states exactly what will be achieved before beginning. Which principle is used?
+আৰম্ভ কৰাৰ আগতে কি লাভ কৰিব লাগিব স্পষ্টকৈ কয়। কোন নীতি?",Principle of definite aim / নিৰ্দিষ্ট লক্ষ্য নীতি,Principle of individual difference / ব্যক্তিগত পাৰ্থক্য নীতি,Principle of motivation / প্ৰেৰণা নীতি,Principle of correlation / সহসম্বন্ধ নীতি,A,[1 General principles and maxims of teaching] Principle of definite aim / নিৰ্দিষ্ট লক্ষ্য নীতি,yes
+"The main points are revisited after a week to strengthen retention. Which principle is used?
+ধাৰণ দৃঢ় কৰিবলৈ এসপ্তাহ পিছত মূল কথা পুনৰ চোৱা হয়। কোন নীতি?",Principle of motivation / প্ৰেৰণা নীতি,Principle of revision / পুনৰালোচনা নীতি,Principle of activity / ক্ৰিয়াশীলতা নীতি,Principle of democratic dealing / গণতান্ত্ৰিক আচৰণ নীতি,B,[1 General principles and maxims of teaching] Principle of revision / পুনৰালোচনা নীতি,yes
+"Every pupil's opinion is heard with equal respect. Which principle is used?
+প্ৰতিজন ছাত্ৰৰ মত সমান সন্মানেৰে শুনা হয়। কোন নীতি?",Principle of definite aim / নিৰ্দিষ্ট লক্ষ্য নীতি,Principle of revision / পুনৰালোচনা নীতি,Principle of democratic dealing / গণতান্ত্ৰিক আচৰণ নীতি,Principle of correlation / সহসম্বন্ধ নীতি,C,[1 General principles and maxims of teaching] Principle of democratic dealing / গণতান্ত্ৰিক আচৰণ নীতি,yes
+"Assertion (A): ICT can support inclusion. Reason (R): Screen readers and captions remove some learning barriers.
+বিবৃতি (A): ICT এ অন্তৰ্ভুক্তিত সহায় কৰিব পাৰে। যুক্তি (R): স্ক্ৰীন ৰীডাৰ আৰু কেপশ্যনে কিছু বাধা আঁতৰায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[2 Trends in modern teaching-learning process] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about the learner-centred classroom are correct?
+শিক্ষাৰ্থী-কেন্দ্ৰিক শ্ৰেণীৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Collaboration is encouraged / সহযোগিতাক উৎসাহ দিয়া হয়
+II. Silence is the main sign of learning / নীৰৱতাই শিকনৰ মূল চিন
+III. The teacher acts as a facilitator / শিক্ষকে সহায়কৰ ভূমিকা লয়
+IV. Pupils ask questions freely / ছাত্ৰই মুক্তভাৱে প্ৰশ্ন সোধে","Only I, II and III / কেৱল I, II আৰু III","Only I, III and IV / কেৱল I, III আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV",B,"[2 Trends in modern teaching-learning process] Only I, III and IV / কেৱল I, III আৰু IV",no
+"A school combines face-to-face classes with online modules. This is
+বিদ্যালয়ে মুখামুখি শ্ৰেণী আৰু অনলাইন মডিউল একেলগে চলায়। ই হ'ল",Competency-based learning / দক্ষতাভিত্তিক শিকন,Experiential learning / অভিজ্ঞতামূলক শিকন,Peer tutoring / সমনীয়া শিক্ষণ,Blended learning / মিশ্ৰিত শিকন,D,[2 Trends in modern teaching-learning process] Blended learning / মিশ্ৰিত শিকন,yes
+"Points, badges and levels are added to a mathematics unit. This is
+গণিত এককত পইণ্ট, বেজ আৰু স্তৰ যোগ কৰা হয়। ই হ'ল",Gamification / ক্ৰীড়াকৰণ (গেমিফিকেচন),Competency-based learning / দক্ষতাভিত্তিক শিকন,Peer tutoring / সমনীয়া শিক্ষণ,Art-integrated learning / কলা-সমন্বিত শিকন,A,[2 Trends in modern teaching-learning process] Gamification / ক্ৰীড়াকৰণ (গেমিফিকেচন),yes
+"A pupil moves ahead only after showing the required skill. This is
+প্ৰয়োজনীয় দক্ষতা দেখুওৱাৰ পিছতহে ছাত্ৰ আগবাঢ়ে। ই হ'ল",Gamification / ক্ৰীড়াকৰণ (গেমিফিকেচন),Competency-based learning / দক্ষতাভিত্তিক শিকন,Art-integrated learning / কলা-সমন্বিত শিকন,Inquiry-based learning / অনুসন্ধানভিত্তিক শিকন,B,[2 Trends in modern teaching-learning process] Competency-based learning / দক্ষতাভিত্তিক শিকন,yes
+"Pupils run a small school market and then reflect on profit and loss. This is
+ছাত্ৰই সৰু বজাৰ চলাই লাভ-লোকচান পৰ্যালোচনা কৰে। ই হ'ল",Competency-based learning / দক্ষতাভিত্তিক শিকন,Blended learning / মিশ্ৰিত শিকন,Experiential learning / অভিজ্ঞতামূলক শিকন,Art-integrated learning / কলা-সমন্বিত শিকন,C,[2 Trends in modern teaching-learning process] Experiential learning / অভিজ্ঞতামূলক শিকন,yes
+"Pupils frame a question about local water and investigate it. This is
+ছাত্ৰই স্থানীয় পানীৰ বিষয়ে প্ৰশ্ন গঢ়ি অনুসন্ধান কৰে। ই হ'ল",Experiential learning / অভিজ্ঞতামূলক শিকন,Gamification / ক্ৰীড়াকৰণ (গেমিফিকেচন),Peer tutoring / সমনীয়া শিক্ষণ,Inquiry-based learning / অনুসন্ধানভিত্তিক শিকন,D,[2 Trends in modern teaching-learning process] Inquiry-based learning / অনুসন্ধানভিত্তিক শিকন,yes
+"A Class VIII pupil helps a classmate solve fractions one to one. This is
+অষ্টম শ্ৰেণীৰ ছাত্ৰই সহপাঠীক এজনে-এজনে ভগ্নাংশ শিকায়। ই হ'ল",Peer tutoring / সমনীয়া শিক্ষণ,Competency-based learning / দক্ষতাভিত্তিক শিকন,Blended learning / মিশ্ৰিত শিকন,Art-integrated learning / কলা-সমন্বিত শিকন,A,[2 Trends in modern teaching-learning process] Peer tutoring / সমনীয়া শিক্ষণ,yes
+"Geometry is learnt by designing traditional gamosa patterns. This is
+গামোচাৰ ফুল অংকন কৰি জ্যামিতি শিকা হয়। ই হ'ল",Competency-based learning / দক্ষতাভিত্তিক শিকন,Art-integrated learning / কলা-সমন্বিত শিকন,Inquiry-based learning / অনুসন্ধানভিত্তিক শিকন,Blended learning / মিশ্ৰিত শিকন,B,[2 Trends in modern teaching-learning process] Art-integrated learning / কলা-সমন্বিত শিকন,yes
+"Assertion (A): Intrinsic motivation gives lasting learning. Reason (R): The learner finds the activity satisfying in itself.
+বিবৃতি (A): আভ্যন্তৰীণ প্ৰেৰণাই স্থায়ী শিকন দিয়ে। যুক্তি (R): শিক্ষাৰ্থীয়ে কামটোতেই সন্তুষ্টি পায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[3 Learning, laws of learning and motivation] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about learning are correct?
+শিকনৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. It is a continuous process / ই এটা নিৰন্তৰ প্ৰক্ৰিয়া
+II. It results from experience and practice / ই অভিজ্ঞতা আৰু অনুশীলনৰ ফল
+III. It involves change in behaviour / ইয়াত আচৰণৰ পৰিৱৰ্তন হয়
+IV. All changes due to illness are learning / ৰোগৰ বাবে হোৱা সকলো পৰিৱৰ্তন শিকন","Only II, III and IV / কেৱল II, III আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV","Only I, II and III / কেৱল I, II আৰু III","I, II, III and IV / I, II, III আৰু IV",C,"[3 Learning, laws of learning and motivation] Only I, II and III / কেৱল I, II আৰু III",no
+"A child eager to draw is stopped and feels annoyed. Which law explains this?
+আঁকিবলৈ আগ্ৰহী শিশুক বাধা দিলে বিৰক্ত হয়। কোন সূত্ৰ?",Law of exercise / অনুশীলনৰ নীতি,Law of primacy / প্ৰাথমিকতাৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,Law of multiple response / বহু সঁহাৰিৰ নীতি,C,"[3 Learning, laws of learning and motivation] Law of readiness / প্ৰস্তুতিৰ নীতি",yes
+"A response followed by satisfaction is repeated. Which law is this?
+সন্তোষ দিয়া সঁহাৰি পুনৰ কৰা হয়। কোন সূত্ৰ?",Law of analogy / সাদৃশ্যৰ নীতি,Law of exercise / অনুশীলনৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,Law of effect / পৰিণতিৰ নীতি,D,"[3 Learning, laws of learning and motivation] Law of effect / পৰিণতিৰ নীতি",yes
+"Spellings become firm through repeated writing. Which law works?
+বাৰে বাৰে লিখি বানান দৃঢ় হয়। কোন সূত্ৰ?",Law of exercise / অনুশীলনৰ নীতি,Law of recency / সাম্প্ৰতিকতাৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,Law of analogy / সাদৃশ্যৰ নীতি,A,"[3 Learning, laws of learning and motivation] Law of exercise / অনুশীলনৰ নীতি",yes
+"The point revised last is recalled best. Which law is this?
+শেষত পুনৰালোচনা কৰা কথা ভালকৈ মনত থাকে। কোন সূত্ৰ?",Law of primacy / প্ৰাথমিকতাৰ নীতি,Law of recency / সাম্প্ৰতিকতাৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,Law of analogy / সাদৃশ্যৰ নীতি,B,"[3 Learning, laws of learning and motivation] Law of recency / সাম্প্ৰতিকতাৰ নীতি",yes
+"A wrong pronunciation learnt first is hard to unlearn. Which law is this?
+প্ৰথমে শিকা ভুল উচ্চাৰণ পাহৰা কঠিন। কোন সূত্ৰ?",Law of exercise / অনুশীলনৰ নীতি,Law of recency / সাম্প্ৰতিকতাৰ নীতি,Law of primacy / প্ৰাথমিকতাৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,C,"[3 Learning, laws of learning and motivation] Law of primacy / প্ৰাথমিকতাৰ নীতি",yes
+"A learner tries one way after another when the first fails. Which law is this?
+প্ৰথম উপায় বিফল হ'লে একোটাকৈ বেলেগ উপায় চেষ্টা কৰে। কোন সূত্ৰ?",Law of recency / সাম্প্ৰতিকতাৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,Law of effect / পৰিণতিৰ নীতি,Law of multiple response / বহু সঁহাৰিৰ নীতি,D,"[3 Learning, laws of learning and motivation] Law of multiple response / বহু সঁহাৰিৰ নীতি",yes
+"A pupil handles a new sum by using a similar earlier one. Which law is this?
+আগৰ একে ধৰণৰ অংকৰ সহায়ত নতুন অংক কৰে। কোন সূত্ৰ?",Law of analogy / সাদৃশ্যৰ নীতি,Law of primacy / প্ৰাথমিকতাৰ নীতি,Law of effect / পৰিণতিৰ নীতি,Law of readiness / প্ৰস্তুতিৰ নীতি,A,"[3 Learning, laws of learning and motivation] Law of analogy / সাদৃশ্যৰ নীতি",yes
+"Assertion (A): A teaching aid should be chosen by objective. Reason (R): The costliest aid always teaches best.
+বিবৃতি (A): উদ্দেশ্য অনুসৰি শিক্ষণ সঁজুলি বাছিব লাগে। যুক্তি (R): আটাইতকৈ দামী সঁজুলিয়ে সদায় ভাল শিকায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",C,"[4 Teaching methods, techniques, skills, devices and aids] A is true, R is false / A শুদ্ধ, R অশুদ্ধ",no
+"Which statements about questioning skill are correct?
+প্ৰশ্নকৰণ দক্ষতাৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Questions should be clear / প্ৰশ্ন স্পষ্ট হ'ব লাগে
+II. Only the same pupils should be asked / একে ছাত্ৰকেইজনকহে সুধিব লাগে
+III. Thinking time should be given / চিন্তাৰ সময় দিব লাগে
+IV. Questions should be spread across the class / প্ৰশ্ন গোটেই শ্ৰেণীত বিতৰণ কৰিব লাগে","Only II, III and IV / কেৱল II, III আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV",D,"[4 Teaching methods, techniques, skills, devices and aids] Only I, III and IV / কেৱল I, III আৰু IV",no
+"Pupils plan and complete a kitchen garden as a real-life task. Which method?
+ছাত্ৰই বাস্তৱ কাম হিচাপে বাগিচা পৰিকল্পনা কৰি গঢ়ে। কোন পদ্ধতি?",Heuristic method / আৱিষ্কাৰ (হিউৰিষ্টিক) পদ্ধতি,Project method / প্ৰকল্প পদ্ধতি,Storytelling / কাহিনী কথন,Role play / ভূমিকা অভিনয়,B,"[4 Teaching methods, techniques, skills, devices and aids] Project method / প্ৰকল্প পদ্ধতি",yes
+"The pupil is placed in the position of a discoverer. Which method?
+ছাত্ৰক আৱিষ্কাৰকৰ স্থানত ৰখা হয়। কোন পদ্ধতি?",Role play / ভূমিকা অভিনয়,Project method / প্ৰকল্প পদ্ধতি,Heuristic method / আৱিষ্কাৰ (হিউৰিষ্টিক) পদ্ধতি,Brainstorming / মগজু মন্থন,C,"[4 Teaching methods, techniques, skills, devices and aids] Heuristic method / আৱিষ্কাৰ (হিউৰিষ্টিক) পদ্ধতি",yes
+"The teacher performs an acid-base test while the class observes. Which method?
+শিক্ষকে এচিড-ক্ষাৰ পৰীক্ষা কৰি দেখুৱায়। কোন পদ্ধতি?",Project method / প্ৰকল্প পদ্ধতি,Heuristic method / আৱিষ্কাৰ (হিউৰিষ্টিক) পদ্ধতি,Role play / ভূমিকা অভিনয়,Demonstration method / প্ৰদৰ্শন পদ্ধতি,D,"[4 Teaching methods, techniques, skills, devices and aids] Demonstration method / প্ৰদৰ্শন পদ্ধতি",yes
+"Pupils act as shopkeeper and customer to practise dialogue. Which technique?
+সংলাপ অভ্যাসৰ বাবে দোকানী আৰু গ্ৰাহকৰ অভিনয় কৰে। কোন কৌশল?",Role play / ভূমিকা অভিনয়,Storytelling / কাহিনী কথন,Lecture method / বক্তৃতা পদ্ধতি,Demonstration method / প্ৰদৰ্শন পদ্ধতি,A,"[4 Teaching methods, techniques, skills, devices and aids] Role play / ভূমিকা অভিনয়",yes
+"Ideas on reducing plastic are collected without judging them first. Which technique?
+প্লাষ্টিক কমোৱাৰ ধাৰণা বিচাৰ নকৰাকৈ গোটোৱা হয়। কোন কৌশল?",Heuristic method / আৱিষ্কাৰ (হিউৰিষ্টিক) পদ্ধতি,Brainstorming / মগজু মন্থন,Demonstration method / প্ৰদৰ্শন পদ্ধতি,Storytelling / কাহিনী কথন,B,"[4 Teaching methods, techniques, skills, devices and aids] Brainstorming / মগজু মন্থন",yes
+"A moral idea is taught to young pupils through a tale. Which technique?
+সাধুৰ জৰিয়তে নীতিশিক্ষা দিয়া হয়। কোন কৌশল?",Lecture method / বক্তৃতা পদ্ধতি,Brainstorming / মগজু মন্থন,Storytelling / কাহিনী কথন,Project method / প্ৰকল্প পদ্ধতি,C,"[4 Teaching methods, techniques, skills, devices and aids] Storytelling / কাহিনী কথন",yes
+"A large amount of information is presented orally to a big class. Which method?
+ডাঙৰ শ্ৰেণীত বহু তথ্য মৌখিকভাৱে দিয়া হয়। কোন পদ্ধতি?",Demonstration method / প্ৰদৰ্শন পদ্ধতি,Storytelling / কাহিনী কথন,Brainstorming / মগজু মন্থন,Lecture method / বক্তৃতা পদ্ধতি,D,"[4 Teaching methods, techniques, skills, devices and aids] Lecture method / বক্তৃতা পদ্ধতি",yes
+"A pupil names the capital of Assam. Which level?
+ছাত্ৰই অসমৰ ৰাজধানীৰ নাম কয়। কোন স্তৰ?",Remembering / সোঁৱৰণ,Applying / প্ৰয়োগ,Understanding / বোধ,Analysing / বিশ্লেষণ,A,[5 Taxonomy of educational objectives] Remembering / সোঁৱৰণ,yes
+"A pupil explains a proverb in own words. Which level?
+ছাত্ৰই ফকৰা যোজনা নিজৰ ভাষাত বুজায়। কোন স্তৰ?",Applying / প্ৰয়োগ,Understanding / বোধ,Analysing / বিশ্লেষণ,Creating / সৃষ্টি,B,[5 Taxonomy of educational objectives] Understanding / বোধ,yes
+"A pupil uses percentage to find a discount. Which level?
+ছাত্ৰই শতাংশ ব্যৱহাৰ কৰি ৰেহাই উলিয়ায়। কোন স্তৰ?",Understanding / বোধ,Remembering / সোঁৱৰণ,Applying / প্ৰয়োগ,Evaluating / মূল্যায়ন,C,[5 Taxonomy of educational objectives] Applying / প্ৰয়োগ,yes
+"A pupil separates facts from opinions in a news report. Which level?
+বাতৰিৰ তথ্য আৰু মতামত পৃথক কৰে। কোন স্তৰ?",Creating / সৃষ্টি,Evaluating / মূল্যায়ন,Remembering / সোঁৱৰণ,Analysing / বিশ্লেষণ,D,[5 Taxonomy of educational objectives] Analysing / বিশ্লেষণ,yes
+"A pupil defends which solution is best using criteria. Which level?
+মানদণ্ডেৰে কোন সমাধান উত্তম যুক্তি দিয়ে। কোন স্তৰ?",Evaluating / মূল্যায়ন,Understanding / বোধ,Applying / প্ৰয়োগ,Creating / সৃষ্টি,A,[5 Taxonomy of educational objectives] Evaluating / মূল্যায়ন,yes
+"A pupil composes a new ending for a story. Which level?
+কাহিনীৰ নতুন সামৰণি ৰচনা কৰে। কোন স্তৰ?",Analysing / বিশ্লেষণ,Creating / সৃষ্টি,Evaluating / মূল্যায়ন,Remembering / সোঁৱৰণ,B,[5 Taxonomy of educational objectives] Creating / সৃষ্টি,yes
+"Assertion (A): Psychomotor objectives matter in science. Reason (R): Handling apparatus needs coordinated skill.
+বিবৃতি (A): বিজ্ঞানত মনো-সঞ্চালন উদ্দেশ্য গুৰুত্বপূৰ্ণ। যুক্তি (R): সঁজুলি চলাবলৈ সমন্বিত দক্ষতা লাগে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[5 Taxonomy of educational objectives] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about educational objectives are correct?
+শিক্ষাগত উদ্দেশ্যৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. They guide assessment / ই মূল্যায়নক পথ দেখুৱায়
+II. They can be written as learner behaviour / ইয়াক শিক্ষাৰ্থীৰ আচৰণ হিচাপে লিখিব পাৰি
+III. They deal only with memory / ই কেৱল স্মৃতিৰ কথা কয়
+IV. They guide teaching / ই শিক্ষণক পথ দেখুৱায়","I, II, III and IV / I, II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV","Only I, II and III / কেৱল I, II আৰু III",B,"[5 Taxonomy of educational objectives] Only I, II and IV / কেৱল I, II আৰু IV",no
+"A pupil listens attentively to a talk on cleanliness. Which affective level?
+পৰিচ্ছন্নতাৰ কথা মন দি শুনে। কোন আৱেগিক স্তৰ?",Valuing / মূল্যদান,Organisation / সংগঠন,Receiving / গ্ৰহণ,Characterisation / চৰিত্ৰায়ণ,C,[5 Taxonomy of educational objectives] Receiving / গ্ৰহণ,yes
+"A pupil joins the discussion willingly. Which affective level?
+ইচ্ছাৰে আলোচনাত যোগ দিয়ে। কোন আৱেগিক স্তৰ?",Receiving / গ্ৰহণ,Characterisation / চৰিত্ৰায়ণ,Valuing / মূল্যদান,Responding / সঁহাৰি,D,[5 Taxonomy of educational objectives] Responding / সঁহাৰি,yes
+"A pupil shows commitment by campaigning to save water. Which affective level?
+পানী বচোৱাৰ অভিযান চলাই দায়বদ্ধতা দেখুৱায়। কোন আৱেগিক স্তৰ?",Valuing / মূল্যদান,Organisation / সংগঠন,Receiving / গ্ৰহণ,Characterisation / চৰিত্ৰায়ণ,A,[5 Taxonomy of educational objectives] Valuing / মূল্যদান,yes
+"A pupil arranges competing values into a priority system. Which affective level?
+বিভিন্ন মূল্যবোধক অগ্ৰাধিকাৰ অনুসৰি সজায়। কোন আৱেগিক স্তৰ?",Characterisation / চৰিত্ৰায়ণ,Organisation / সংগঠন,Responding / সঁহাৰি,Receiving / গ্ৰহণ,B,[5 Taxonomy of educational objectives] Organisation / সংগঠন,yes
+"Honesty consistently guides a pupil's whole way of life. Which affective level?
+সততাই ছাত্ৰজনৰ গোটেই জীৱনধাৰা পৰিচালনা কৰে। কোন আৱেগিক স্তৰ?",Organisation / সংগঠন,Valuing / মূল্যদান,Characterisation / চৰিত্ৰায়ণ,Receiving / গ্ৰহণ,C,[5 Taxonomy of educational objectives] Characterisation / চৰিত্ৰায়ণ,yes
+"Assertion (A): A unit plan precedes daily lesson plans. Reason (R): It shows how lessons are connected.
+বিবৃতি (A): দৈনিক পাঠ পৰিকল্পনাৰ আগতে একক পৰিকল্পনা হয়। যুক্তি (R): ই পাঠবোৰ কেনেকৈ সংযুক্ত দেখুৱায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[6 Lesson plan and essentials of a good unit] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about a good unit are correct?
+ভাল এককৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. It has a central theme / ইয়াৰ এটা কেন্দ্ৰীয় প্ৰসংগ থাকে
+II. It includes evaluation / ইয়াত মূল্যায়ন থাকে
+III. It is suited to learners' level / ই শিক্ষাৰ্থীৰ স্তৰ অনুযায়ী
+IV. It joins unrelated topics at random / ই সম্পৰ্কহীন বিষয় যেনে-তেনে জোৰা দিয়ে","I, II, III and IV / I, II, III আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV","Only I, II and III / কেৱল I, II আৰু III",D,"[6 Lesson plan and essentials of a good unit] Only I, II and III / কেৱল I, II আৰু III",no
+"Previous knowledge is tested to lead into the topic. Which part of the lesson?
+পূৰ্বজ্ঞান পৰীক্ষা কৰি পাঠলৈ লৈ যোৱা হয়। পাঠৰ কোন অংশ?",Statement of aim / লক্ষ্য ঘোষণা,Recapitulation / পুনৰাবৃত্তি,Presentation / উপস্থাপন,Introduction / পাতনি,D,[6 Lesson plan and essentials of a good unit] Introduction / পাতনি,yes
+"New content is developed with activities and questions. Which part?
+কাৰ্য আৰু প্ৰশ্নেৰে নতুন বিষয় আগবঢ়োৱা হয়। কোন অংশ?",Presentation / উপস্থাপন,Statement of aim / লক্ষ্য ঘোষণা,Blackboard summary / ব'ৰ্ডত সাৰাংশ,Recapitulation / পুনৰাবৃত্তি,A,[6 Lesson plan and essentials of a good unit] Presentation / উপস্থাপন,yes
+"Short questions review the lesson near its end. Which part?
+শেষৰ ফালে চমু প্ৰশ্নেৰে পাঠ পুনৰ চোৱা হয়। কোন অংশ?",General objectives / সাধাৰণ উদ্দেশ্য,Recapitulation / পুনৰাবৃত্তি,Statement of aim / লক্ষ্য ঘোষণা,Home assignment / গৃহকাৰ্য,B,[6 Lesson plan and essentials of a good unit] Recapitulation / পুনৰাবৃত্তি,yes
+"Pupils are asked to survey water use at home. Which part?
+ঘৰত পানীৰ ব্যৱহাৰ সমীক্ষা কৰিবলৈ দিয়া হয়। কোন অংশ?",Presentation / উপস্থাপন,Introduction / পাতনি,Home assignment / গৃহকাৰ্য,Statement of aim / লক্ষ্য ঘোষণা,C,[6 Lesson plan and essentials of a good unit] Home assignment / গৃহকাৰ্য,yes
+"The teacher announces, 'Today we will study soil.' Which step?
+শিক্ষকে কয়, 'আজি আমি মাটিৰ বিষয়ে পঢ়িম।' কোন ঢাপ?",Recapitulation / পুনৰাবৃত্তি,Blackboard summary / ব'ৰ্ডত সাৰাংশ,General objectives / সাধাৰণ উদ্দেশ্য,Statement of aim / লক্ষ্য ঘোষণা,D,[6 Lesson plan and essentials of a good unit] Statement of aim / লক্ষ্য ঘোষণা,yes
+"Key points are written in order for pupils to see. Which part?
+মূল কথাবোৰ ক্ৰমকৈ ব'ৰ্ডত লিখা হয়। কোন অংশ?",Blackboard summary / ব'ৰ্ডত সাৰাংশ,Introduction / পাতনি,Recapitulation / পুনৰাবৃত্তি,General objectives / সাধাৰণ উদ্দেশ্য,A,[6 Lesson plan and essentials of a good unit] Blackboard summary / ব'ৰ্ডত সাৰাংশ,yes
+"'To develop scientific attitude' belongs to which heading?
+'বৈজ্ঞানিক মনোভাৱ বিকাশ' কোন শিতানত পৰে?",Recapitulation / পুনৰাবৃত্তি,General objectives / সাধাৰণ উদ্দেশ্য,Blackboard summary / ব'ৰ্ডত সাৰাংশ,Statement of aim / লক্ষ্য ঘোষণা,B,[6 Lesson plan and essentials of a good unit] General objectives / সাধাৰণ উদ্দেশ্য,yes
+"Assertion (A): Educational psychology is a positive science. Reason (R): It studies behaviour as it is, using systematic methods.
+বিবৃতি (A): শিক্ষা মনোবিজ্ঞান এটা বস্তুনিষ্ঠ বিজ্ঞান। যুক্তি (R): ই সুসংবদ্ধ পদ্ধতিৰে আচৰণ যেনে আছে তেনে অধ্যয়ন কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[7 Educational psychology: meaning, nature and classroom application] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): A teacher should study educational psychology. Reason (R): It helps the teacher understand learners.
+বিবৃতি (A): শিক্ষকে শিক্ষা মনোবিজ্ঞান অধ্যয়ন কৰা উচিত। যুক্তি (R): ই শিক্ষাৰ্থীক বুজাত সহায় কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[7 Educational psychology: meaning, nature and classroom application] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about educational psychology are correct?
+শিক্ষা মনোবিজ্ঞানৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. It studies the learner / ই শিক্ষাৰ্থী অধ্যয়ন কৰে
+II. It studies the learning situation / ই শিকন পৰিস্থিতি অধ্যয়ন কৰে
+III. It studies the learning process / ই শিকন প্ৰক্ৰিয়া অধ্যয়ন কৰে
+IV. It has no use in classroom management / শ্ৰেণী পৰিচালনাত ইয়াৰ কোনো ব্যৱহাৰ নাই","Only I, II and III / কেৱল I, II আৰু III","Only II, III and IV / কেৱল II, III আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV",A,"[7 Educational psychology: meaning, nature and classroom application] Only I, II and III / কেৱল I, II আৰু III",no
+"A teacher records how a child behaves during play without interfering. Which method?
+হস্তক্ষেপ নকৰাকৈ খেলত শিশুৰ আচৰণ লিপিবদ্ধ কৰে। কোন পদ্ধতি?",Survey method / সমীক্ষা পদ্ধতি,Introspection method / অন্তৰ্দৰ্শন পদ্ধতি,Observation method / পৰ্যবেক্ষণ পদ্ধতি,Case study method / ঘটনা অধ্যয়ন পদ্ধতি,C,"[7 Educational psychology: meaning, nature and classroom application] Observation method / পৰ্যবেক্ষণ পদ্ধতি",yes
+"Two similar groups are taught differently to find cause and effect. Which method?
+কাৰণ-ফল জানিবলৈ দুটা সমান দলক ভিন্ন পদ্ধতিৰে পঢ়োৱা হয়। কোন পদ্ধতি?",Introspection method / অন্তৰ্দৰ্শন পদ্ধতি,Survey method / সমীক্ষা পদ্ধতি,Case study method / ঘটনা অধ্যয়ন পদ্ধতি,Experimental method / পৰীক্ষামূলক পদ্ধতি,D,"[7 Educational psychology: meaning, nature and classroom application] Experimental method / পৰীক্ষামূলক পদ্ধতি",yes
+"The history, home and health of one troubled pupil are studied deeply. Which method?
+এজন সমস্যাগ্ৰস্ত ছাত্ৰৰ অতীত, ঘৰ আৰু স্বাস্থ্য গভীৰভাৱে অধ্যয়ন কৰা হয়। কোন পদ্ধতি?",Case study method / ঘটনা অধ্যয়ন পদ্ধতি,Developmental (genetic) method / বিকাশমূলক পদ্ধতি,Introspection method / অন্তৰ্দৰ্শন পদ্ধতি,Experimental method / পৰীক্ষামূলক পদ্ধতি,A,"[7 Educational psychology: meaning, nature and classroom application] Case study method / ঘটনা অধ্যয়ন পদ্ধতি",yes
+"A pupil looks into own feelings before an examination and reports them. Which method?
+পৰীক্ষাৰ আগত নিজৰ অনুভৱ নিজে চাই বৰ্ণনা কৰে। কোন পদ্ধতি?",Case study method / ঘটনা অধ্যয়ন পদ্ধতি,Introspection method / অন্তৰ্দৰ্শন পদ্ধতি,Developmental (genetic) method / বিকাশমূলক পদ্ধতি,Survey method / সমীক্ষা পদ্ধতি,B,"[7 Educational psychology: meaning, nature and classroom application] Introspection method / অন্তৰ্দৰ্শন পদ্ধতি",yes
+"Study habits of 500 pupils are collected using one form. Which method?
+এখন প্ৰপত্ৰেৰে ৫০০ ছাত্ৰৰ পঢ়াৰ অভ্যাস গোটোৱা হয়। কোন পদ্ধতি?",Introspection method / অন্তৰ্দৰ্শন পদ্ধতি,Case study method / ঘটনা অধ্যয়ন পদ্ধতি,Survey method / সমীক্ষা পদ্ধতি,Observation method / পৰ্যবেক্ষণ পদ্ধতি,C,"[7 Educational psychology: meaning, nature and classroom application] Survey method / সমীক্ষা পদ্ধতি",yes
+"The same children are followed for several years to see change. Which method?
+পৰিৱৰ্তন চাবলৈ একে শিশুক কেইবাবছৰ অনুসৰণ কৰা হয়। কোন পদ্ধতি?",Introspection method / অন্তৰ্দৰ্শন পদ্ধতি,Case study method / ঘটনা অধ্যয়ন পদ্ধতি,Experimental method / পৰীক্ষামূলক পদ্ধতি,Developmental (genetic) method / বিকাশমূলক পদ্ধতি,D,"[7 Educational psychology: meaning, nature and classroom application] Developmental (genetic) method / বিকাশমূলক পদ্ধতি",yes
+"Assertion (A): Interest and attention are closely related. Reason (R): We readily attend to what interests us.
+বিবৃতি (A): আগ্ৰহ আৰু মনোযোগ ঘনিষ্ঠভাৱে সম্পৰ্কিত। যুক্তি (R): আগ্ৰহৰ বিষয়ত আমি সহজে মনোযোগ দিওঁ।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[8 Attention and interest] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about attention are correct?
+মনোযোগৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. It is affected by inner and outer factors / ভিতৰ-বাহিৰৰ কাৰকে প্ৰভাৱিত কৰে
+II. It is selective / ই নিৰ্বাচনধৰ্মী
+III. A person can attend to unlimited items at once / একে সময়তে অসীম বস্তুত মনোযোগ দিব পাৰি
+IV. It can shift / ই স্থানান্তৰিত হ'ব পাৰে","Only I, III and IV / কেৱল I, III আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV",C,"[8 Attention and interest] Only I, II and IV / কেৱল I, II আৰু IV",no
+"Pupils turn to an unfamiliar object on the table. Which factor of attention?
+টেবুলত থকা অচিনাকি বস্তুলৈ ছাত্ৰই চায়। মনোযোগৰ কোন কাৰক?",Novelty / নতুনত্ব,Interest of the learner / শিক্ষাৰ্থীৰ আগ্ৰহ,Intensity / তীব্ৰতা,Repetition / পুনৰাবৃত্তি,A,[8 Attention and interest] Novelty / নতুনত্ব,yes
+"A very bright colour draws the eye first. Which factor?
+অতি উজ্জ্বল ৰঙে প্ৰথমে চকু টানে। কোন কাৰক?",Movement / গতি,Intensity / তীব্ৰতা,Size / আকাৰ,Repetition / পুনৰাবৃত্তি,B,[8 Attention and interest] Intensity / তীব্ৰতা,yes
+"An animated arrow attracts more than a still one. Which factor?
+স্থিৰতকৈ লৰচৰ কৰা কাঁড়চিহ্নই বেছি আকৰ্ষণ কৰে। কোন কাৰক?",Contrast / বৈপৰীত্য,Size / আকাৰ,Movement / গতি,Interest of the learner / শিক্ষাৰ্থীৰ আগ্ৰহ,C,[8 Attention and interest] Movement / গতি,yes
+"White chalk stands out on a black surface. Which factor?
+ক'লা পৃষ্ঠত বগা চক স্পষ্ট হয়। কোন কাৰক?",Interest of the learner / শিক্ষাৰ্থীৰ আগ্ৰহ,Novelty / নতুনত্ব,Intensity / তীব্ৰতা,Contrast / বৈপৰীত্য,D,[8 Attention and interest] Contrast / বৈপৰীত্য,yes
+"A key word said several times gets noticed. Which factor?
+মূল শব্দ কেইবাবাৰ কলে মন কৰা হয়। কোন কাৰক?",Repetition / পুনৰাবৃত্তি,Intensity / তীব্ৰতা,Size / আকাৰ,Contrast / বৈপৰীত্য,A,[8 Attention and interest] Repetition / পুনৰাবৃত্তি,yes
+"A very large heading is seen before small text. Which factor?
+সৰু লিখাতকৈ ডাঙৰ শিৰোনাম আগতে চকুত পৰে। কোন কাৰক?",Repetition / পুনৰাবৃত্তি,Size / আকাৰ,Intensity / তীব্ৰতা,Interest of the learner / শিক্ষাৰ্থীৰ আগ্ৰহ,B,[8 Attention and interest] Size / আকাৰ,yes
+"A football lover notices a sports item at once. Which factor?
+ফুটবলপ্ৰেমীয়ে খেলৰ বাতৰি লগে লগে মন কৰে। কোন কাৰক?",Size / আকাৰ,Intensity / তীব্ৰতা,Interest of the learner / শিক্ষাৰ্থীৰ আগ্ৰহ,Novelty / নতুনত্ব,C,[8 Attention and interest] Interest of the learner / শিক্ষাৰ্থীৰ আগ্ৰহ,yes
+"Assertion (A): The school shapes personality. Reason (R): Teachers and co-curricular activities influence attitudes and habits.
+বিবৃতি (A): বিদ্যালয়ে ব্যক্তিত্ব গঢ়ে। যুক্তি (R): শিক্ষক আৰু সহ-পাঠ্যক্ৰমিক কাৰ্যই মনোভাৱ আৰু অভ্যাসক প্ৰভাৱিত কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[9 Personality: role of family and school] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Personality is fixed completely at birth. Reason (R): Environment also influences personality.
+বিবৃতি (A): ব্যক্তিত্ব জন্মতে সম্পূৰ্ণ স্থিৰ হয়। যুক্তি (R): পৰিৱেশেও ব্যক্তিত্বক প্ৰভাৱিত কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[9 Personality: role of family and school] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Which statements about family and personality are correct?
+পৰিয়াল আৰু ব্যক্তিত্বৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Parents act as models / পিতৃ-মাতৃ আৰ্হি হয়
+II. Constant family conflict can cause insecurity / নিৰন্তৰ পাৰিবাৰিক কন্দলে নিৰাপত্তাহীনতা আনিব পাৰে
+III. Warmth at home builds security / ঘৰৰ মৰমে নিৰাপত্তাবোধ গঢ়ে
+IV. Family has no role after school entry / বিদ্যালয়ত ভৰ্তিৰ পিছত পৰিয়ালৰ ভূমিকা নাই","Only I, II and IV / কেৱল I, II আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only I, II and III / কেৱল I, II আৰু III","Only II, III and IV / কেৱল II, III আৰু IV",C,"[9 Personality: role of family and school] Only I, II and III / কেৱল I, II আৰু III",no
+"A child is never allowed to do anything alone and grows dependent. Which home pattern?
+শিশুক অকলে একো কৰিবলৈ নিদিয়াত নিৰ্ভৰশীল হয়। কোন ধৰণ?",Authoritative parenting / কৰ্তৃত্বশীল (সহানুভূতিশীল) অভিভাৱকত্ব,Neglectful parenting / অৱহেলামূলক অভিভাৱকত্ব,Authoritarian parenting / স্বেচ্ছাচাৰী অভিভাৱকত্ব,Over-protective parenting / অতি-সুৰক্ষামূলক অভিভাৱকত্ব,D,[9 Personality: role of family and school] Over-protective parenting / অতি-সুৰক্ষামূলক অভিভাৱকত্ব,yes
+"Parents demand strict obedience without explanation. Which pattern?
+পিতৃ-মাতৃয়ে ব্যাখ্যা নিদিয়াকৈ কঠোৰ আনুগত্য বিচাৰে। কোন ধৰণ?",Authoritarian parenting / স্বেচ্ছাচাৰী অভিভাৱকত্ব,Over-protective parenting / অতি-সুৰক্ষামূলক অভিভাৱকত্ব,Authoritative parenting / কৰ্তৃত্বশীল (সহানুভূতিশীল) অভিভাৱকত্ব,Permissive parenting / প্ৰশ্ৰয়দানকাৰী অভিভাৱকত্ব,A,[9 Personality: role of family and school] Authoritarian parenting / স্বেচ্ছাচাৰী অভিভাৱকত্ব,yes
+"Parents set clear rules, explain them and give warmth. Which pattern?
+স্পষ্ট নিয়ম দিয়ে, বুজাই কয় আৰু মৰম দিয়ে। কোন ধৰণ?",Permissive parenting / প্ৰশ্ৰয়দানকাৰী অভিভাৱকত্ব,Authoritative parenting / কৰ্তৃত্বশীল (সহানুভূতিশীল) অভিভাৱকত্ব,Authoritarian parenting / স্বেচ্ছাচাৰী অভিভাৱকত্ব,Over-protective parenting / অতি-সুৰক্ষামূলক অভিভাৱকত্ব,B,[9 Personality: role of family and school] Authoritative parenting / কৰ্তৃত্বশীল (সহানুভূতিশীল) অভিভাৱকত্ব,yes
+"Parents are warm but set almost no limits. Which pattern?
+মৰম দিয়ে কিন্তু প্ৰায় কোনো সীমা নিদিয়ে। কোন ধৰণ?",Authoritarian parenting / স্বেচ্ছাচাৰী অভিভাৱকত্ব,Over-protective parenting / অতি-সুৰক্ষামূলক অভিভাৱকত্ব,Permissive parenting / প্ৰশ্ৰয়দানকাৰী অভিভাৱকত্ব,Neglectful parenting / অৱহেলামূলক অভিভাৱকত্ব,C,[9 Personality: role of family and school] Permissive parenting / প্ৰশ্ৰয়দানকাৰী অভিভাৱকত্ব,yes
+"Parents give little care and little control. Which pattern?
+যত্নও কম, নিয়ন্ত্ৰণও কম। কোন ধৰণ?",Over-protective parenting / অতি-সুৰক্ষামূলক অভিভাৱকত্ব,Authoritarian parenting / স্বেচ্ছাচাৰী অভিভাৱকত্ব,Authoritative parenting / কৰ্তৃত্বশীল (সহানুভূতিশীল) অভিভাৱকত্ব,Neglectful parenting / অৱহেলামূলক অভিভাৱকত্ব,D,[9 Personality: role of family and school] Neglectful parenting / অৱহেলামূলক অভিভাৱকত্ব,yes
+"Assertion (A): Early identification is important. Reason (R): Timely support can reduce later difficulties.
+বিবৃতি (A): আগতীয়া চিনাক্তকৰণ গুৰুত্বপূৰ্ণ। যুক্তি (R): সময়মতে সহায়ে পিছৰ অসুবিধা কমাব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[10 Children with special needs] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about inclusive classrooms are correct?
+অন্তৰ্ভুক্তিমূলক শ্ৰেণীৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Assessment can be adapted / মূল্যায়ন খাপ খুৱাব পাৰি
+II. Teaching is flexible / শিক্ষণ নমনীয়
+III. Peers support one another / সমনীয়াই পৰস্পৰক সহায় কৰে
+IV. Labelling children in public helps them / ৰাজহুৱাকৈ নামকৰণ কৰিলে শিশুৰ সহায় হয়","Only I, II and III / কেৱল I, II আৰু III","Only II, III and IV / কেৱল II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV",A,"[10 Children with special needs] Only I, II and III / কেৱল I, II আৰু III",no
+"Which support suits a pupil who is blind?
+দৃষ্টিহীন ছাত্ৰৰ বাবে কোন সহায় উপযুক্ত?",Use of Braille and tactile material / ব্ৰেইল আৰু স্পৰ্শযোগ্য সমল,Short tasks with planned movement breaks / সৰু কাম আৰু পৰিকল্পিত বিৰতি,Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,"Small steps with concrete examples and repetition / সৰু ঢাপ, মূৰ্ত উদাহৰণ আৰু পুনৰাবৃত্তি",A,[10 Children with special needs] Use of Braille and tactile material / ব্ৰেইল আৰু স্পৰ্শযোগ্য সমল,yes
+"Which support suits a pupil with hearing difficulty who lip-reads?
+ওঁঠ পঢ়া শ্ৰৱণ অসুবিধা থকা ছাত্ৰৰ বাবে কি কৰিব?",Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,Face the pupil and use visual cues / ছাত্ৰৰ ফালে মুখ কৰি দৃশ্য সংকেত ব্যৱহাৰ,Short tasks with planned movement breaks / সৰু কাম আৰু পৰিকল্পিত বিৰতি,"Small steps with concrete examples and repetition / সৰু ঢাপ, মূৰ্ত উদাহৰণ আৰু পুনৰাবৃত্তি",B,[10 Children with special needs] Face the pupil and use visual cues / ছাত্ৰৰ ফালে মুখ কৰি দৃশ্য সংকেত ব্যৱহাৰ,yes
+"Which support suits a pupil with dyslexia?
+ডিছলেক্সিয়া থকা ছাত্ৰৰ বাবে কোনটো উপযুক্ত?",Face the pupil and use visual cues / ছাত্ৰৰ ফালে মুখ কৰি দৃশ্য সংকেত ব্যৱহাৰ,Ramps and accessible seating / ৰেম্প আৰু সুগম বহা ব্যৱস্থা,Multisensory reading instruction / বহু-ইন্দ্ৰিয় পঠন শিক্ষণ,Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,C,[10 Children with special needs] Multisensory reading instruction / বহু-ইন্দ্ৰিয় পঠন শিক্ষণ,yes
+"Which support suits a pupil with attention difficulty and restlessness?
+মনোযোগ কম আৰু অস্থিৰ ছাত্ৰৰ বাবে কোনটো?",Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,"Small steps with concrete examples and repetition / সৰু ঢাপ, মূৰ্ত উদাহৰণ আৰু পুনৰাবৃত্তি",Multisensory reading instruction / বহু-ইন্দ্ৰিয় পঠন শিক্ষণ,Short tasks with planned movement breaks / সৰু কাম আৰু পৰিকল্পিত বিৰতি,D,[10 Children with special needs] Short tasks with planned movement breaks / সৰু কাম আৰু পৰিকল্পিত বিৰতি,yes
+"Which support suits a wheelchair user?
+হুইলচেয়াৰ ব্যৱহাৰকাৰী ছাত্ৰৰ বাবে কোনটো?",Ramps and accessible seating / ৰেম্প আৰু সুগম বহা ব্যৱস্থা,Short tasks with planned movement breaks / সৰু কাম আৰু পৰিকল্পিত বিৰতি,Face the pupil and use visual cues / ছাত্ৰৰ ফালে মুখ কৰি দৃশ্য সংকেত ব্যৱহাৰ,Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,A,[10 Children with special needs] Ramps and accessible seating / ৰেম্প আৰু সুগম বহা ব্যৱস্থা,yes
+"Which support suits a gifted pupil who finishes early?
+সোনকালে কাম শেষ কৰা প্ৰতিভাৱান ছাত্ৰৰ বাবে কোনটো?",Ramps and accessible seating / ৰেম্প আৰু সুগম বহা ব্যৱস্থা,Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,Short tasks with planned movement breaks / সৰু কাম আৰু পৰিকল্পিত বিৰতি,"Small steps with concrete examples and repetition / সৰু ঢাপ, মূৰ্ত উদাহৰণ আৰু পুনৰাবৃত্তি",B,[10 Children with special needs] Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,yes
+"Which support suits a pupil with intellectual disability?
+বৌদ্ধিক অক্ষমতা থকা ছাত্ৰৰ বাবে কোনটো?",Face the pupil and use visual cues / ছাত্ৰৰ ফালে মুখ কৰি দৃশ্য সংকেত ব্যৱহাৰ,Enrichment with challenging tasks / প্ৰত্যাহ্বানমূলক কামেৰে সমৃদ্ধিকৰণ,"Small steps with concrete examples and repetition / সৰু ঢাপ, মূৰ্ত উদাহৰণ আৰু পুনৰাবৃত্তি",Use of Braille and tactile material / ব্ৰেইল আৰু স্পৰ্শযোগ্য সমল,C,"[10 Children with special needs] Small steps with concrete examples and repetition / সৰু ঢাপ, মূৰ্ত উদাহৰণ আৰু পুনৰাবৃত্তি",yes
+"Assertion (A): Mental hygiene is preventive. Reason (R): It aims to keep people from developing maladjustment.
+বিবৃতি (A): মানসিক স্বাস্থ্যবিধি প্ৰতিৰোধমূলক। যুক্তি (R): ই অপসমাযোজন নহ'বলৈ চেষ্টা কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[11 Mental health, hygiene and adjustment mechanisms] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about a mentally healthy pupil are correct?
+মানসিকভাৱে সুস্থ ছাত্ৰৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Adjusts with others / আনৰ লগত খাপ খায়
+II. Accepts own strengths and limits / নিজৰ সামৰ্থ্য আৰু সীমা মানি লয়
+III. Never faces any conflict / কেতিয়াও কোনো দ্বন্দ্বৰ সন্মুখীন নহয়
+IV. Handles emotions reasonably / আৱেগ সংযতভাৱে চম্ভালে","I, II, III and IV / I, II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only I, II and III / কেৱল I, II আৰু III","Only I, III and IV / কেৱল I, III আৰু IV",B,"[11 Mental health, hygiene and adjustment mechanisms] Only I, II and IV / কেৱল I, II আৰু IV",no
+"A pupil who fails says the question paper was unfair, without reason. Which mechanism?
+বিফল ছাত্ৰই অকাৰণে প্ৰশ্নকাকতক দোষ দিয়ে। কোন কৌশল?",Sublimation / উদাত্তীকৰণ,Regression / প্ৰত্যাৱৰ্তন,Compensation / ক্ষতিপূৰণ,Rationalisation / যুক্তিকৰণ,D,"[11 Mental health, hygiene and adjustment mechanisms] Rationalisation / যুক্তিকৰণ",yes
+"A jealous pupil insists that others are jealous of him. Which mechanism?
+ঈৰ্ষাতুৰ ছাত্ৰই কয় আনেহে তাক ঈৰ্ষা কৰে। কোন কৌশল?",Projection / প্ৰক্ষেপণ,Compensation / ক্ষতিপূৰণ,Daydreaming / দিবাস্বপ্ন,Displacement / স্থানচ্যুতি,A,"[11 Mental health, hygiene and adjustment mechanisms] Projection / প্ৰক্ষেপণ",yes
+"Scolded by the teacher, a boy kicks his younger brother at home. Which mechanism?
+শিক্ষকৰ গালি খাই ঘৰত ভায়েকক মাৰে। কোন কৌশল?",Compensation / ক্ষতিপূৰণ,Displacement / স্থানচ্যুতি,Sublimation / উদাত্তীকৰণ,Daydreaming / দিবাস্বপ্ন,B,"[11 Mental health, hygiene and adjustment mechanisms] Displacement / স্থানচ্যুতি",yes
+"An aggressive girl turns her energy to boxing. Which mechanism?
+আক্ৰমণাত্মক ছোৱালীয়ে শক্তি বক্সিঙত লগায়। কোন কৌশল?",Daydreaming / দিবাস্বপ্ন,Compensation / ক্ষতিপূৰণ,Sublimation / উদাত্তীকৰণ,Regression / প্ৰত্যাৱৰ্তন,C,"[11 Mental health, hygiene and adjustment mechanisms] Sublimation / উদাত্তীকৰণ",yes
+"A boy weak in sports works to excel in music. Which mechanism?
+খেলত দুৰ্বল ল'ৰাই সংগীতত আগবাঢ়ে। কোন কৌশল?",Projection / প্ৰক্ষেপণ,Regression / প্ৰত্যাৱৰ্তন,Displacement / স্থানচ্যুতি,Compensation / ক্ষতিপূৰণ,D,"[11 Mental health, hygiene and adjustment mechanisms] Compensation / ক্ষতিপূৰণ",yes
+"A Class V child starts baby talk after a sibling is born. Which mechanism?
+ভাই-ভনী জন্মাৰ পিছত পঞ্চম শ্ৰেণীৰ শিশুৱে কেঁচুৱাৰ দৰে কথা কয়। কোন কৌশল?",Regression / প্ৰত্যাৱৰ্তন,Daydreaming / দিবাস্বপ্ন,Displacement / স্থানচ্যুতি,Sublimation / উদাত্তীকৰণ,A,"[11 Mental health, hygiene and adjustment mechanisms] Regression / প্ৰত্যাৱৰ্তন",yes
+"A shy pupil often imagines being a hero instead of facing problems. Which mechanism?
+সমস্যা সন্মুখীন নহৈ লাজকুৰীয়া ছাত্ৰই নিজকে নায়ক কল্পনা কৰে। কোন কৌশল?",Displacement / স্থানচ্যুতি,Daydreaming / দিবাস্বপ্ন,Sublimation / উদাত্তীকৰণ,Rationalisation / যুক্তিকৰণ,B,"[11 Mental health, hygiene and adjustment mechanisms] Daydreaming / দিবাস্বপ্ন",yes
+"A child has a mental age of 8 and chronological age of 10. The IQ is
+শিশুৰ মানসিক বয়স ৮ আৰু প্ৰকৃত বয়স ১০। IQ হ'ল",100,150,80,125,C,"[12 Intelligence, individual differences and creativity] 80",yes
+"A child has a mental age of 15 and chronological age of 12. The IQ is
+মানসিক বয়স ১৫, প্ৰকৃত বয়স ১২। IQ হ'ল",100,80,150,125,D,"[12 Intelligence, individual differences and creativity] 125",yes
+"A child's mental age equals the chronological age. The IQ is
+মানসিক বয়স প্ৰকৃত বয়সৰ সমান হ'লে IQ হ'ল",100,80,150,125,A,"[12 Intelligence, individual differences and creativity] 100",yes
+"A child has a mental age of 9 and chronological age of 6. The IQ is
+মানসিক বয়স ৯, প্ৰকৃত বয়স ৬। IQ হ'ল",80,150,125,100,B,"[12 Intelligence, individual differences and creativity] 150",yes
+"Assertion (A): A high IQ does not guarantee creativity. Reason (R): Creativity also needs original and flexible thinking.
+বিবৃতি (A): উচ্চ IQ য়ে সৃজনশীলতা নিশ্চিত নকৰে। যুক্তি (R): সৃজনশীলতাত মৌলিক আৰু নমনীয় চিন্তাও লাগে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[12 Intelligence, individual differences and creativity] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about individual differences are correct?
+ব্যক্তিগত পাৰ্থক্যৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. They should guide teaching / শিক্ষণত ইয়াক মন কৰিব লাগে
+II. Heredity contributes to them / বংশগতিৰ অৰিহণা আছে
+III. All pupils of one age are identical / একে বয়সৰ সকলো ছাত্ৰ একে
+IV. Environment contributes to them / পৰিৱেশৰ অৰিহণা আছে","I, II, III and IV / I, II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV",B,"[12 Intelligence, individual differences and creativity] Only I, II and IV / কেৱল I, II আৰু IV",no
+"Rina and Bina differ in mathematical ability. This is
+ৰিণা আৰু বীণাৰ গাণিতিক ক্ষমতা ভিন্ন। ই হ'ল",Divergent thinking / অপসাৰী চিন্তন,Intra-individual difference / অন্তঃব্যক্তিক পাৰ্থক্য,Inter-individual difference / আন্তঃব্যক্তিক পাৰ্থক্য,Convergent thinking / অভিসাৰী চিন্তন,C,"[12 Intelligence, individual differences and creativity] Inter-individual difference / আন্তঃব্যক্তিক পাৰ্থক্য",yes
+"Rina is strong in language but weak in drawing. This is
+ৰিণা ভাষাত ভাল কিন্তু চিত্ৰাংকনত দুৰ্বল। ই হ'ল",Divergent thinking / অপসাৰী চিন্তন,Convergent thinking / অভিসাৰী চিন্তন,Inter-individual difference / আন্তঃব্যক্তিক পাৰ্থক্য,Intra-individual difference / অন্তঃব্যক্তিক পাৰ্থক্য,D,"[12 Intelligence, individual differences and creativity] Intra-individual difference / অন্তঃব্যক্তিক পাৰ্থক্য",yes
+"A pupil lists twenty unusual uses of a bamboo stick. This is
+বাঁহৰ লাঠিৰ কুৰিটা অসাধাৰণ ব্যৱহাৰ কয়। ই হ'ল",Divergent thinking / অপসাৰী চিন্তন,Convergent thinking / অভিসাৰী চিন্তন,Intra-individual difference / অন্তঃব্যক্তিক পাৰ্থক্য,Inter-individual difference / আন্তঃব্যক্তিক পাৰ্থক্য,A,"[12 Intelligence, individual differences and creativity] Divergent thinking / অপসাৰী চিন্তন",yes
+"A pupil finds the single correct value of x. This is
+x ৰ একমাত্ৰ শুদ্ধ মান উলিয়ায়। ই হ'ল",Intra-individual difference / অন্তঃব্যক্তিক পাৰ্থক্য,Convergent thinking / অভিসাৰী চিন্তন,Divergent thinking / অপসাৰী চিন্তন,Inter-individual difference / আন্তঃব্যক্তিক পাৰ্থক্য,B,"[12 Intelligence, individual differences and creativity] Convergent thinking / অভিসাৰী চিন্তন",yes
+"Assertion (A): Adolescence is important for vocational choice. Reason (R): Interests and aptitudes become clearer.
+বিবৃতি (A): বৃত্তি বাছনিত কৈশোৰ গুৰুত্বপূৰ্ণ। যুক্তি (R): আগ্ৰহ আৰু প্ৰৱণতা স্পষ্ট হয়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[13 Significance of adolescence] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Adolescents need no guidance. Reason (R): They face many new physical and social changes.
+বিবৃতি (A): কিশোৰক পথ-প্ৰদৰ্শন নালাগে। যুক্তি (R): তেওঁলোকে বহু নতুন শাৰীৰিক আৰু সামাজিক পৰিৱৰ্তনৰ সন্মুখীন হয়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[13 Significance of adolescence] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Which statements about adolescence are correct?
+কৈশোৰৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Interest in friends disappears / বন্ধুৰ প্ৰতি আগ্ৰহ নোহোৱা হয়
+II. Desire for independence rises / স্বাধীনতাৰ ইচ্ছা বাঢ়ে
+III. Self-consciousness increases / আত্মসচেতনতা বাঢ়ে
+IV. Growth is rapid / বৃদ্ধি দ্ৰুত","Only I, III and IV / কেৱল I, III আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV",C,"[13 Significance of adolescence] Only II, III and IV / কেৱল II, III আৰু IV",no
+"G. Stanley Hall described adolescence as a period of
+ষ্টেনলি হলে কৈশোৰক কিহৰ সময় বুলি বৰ্ণনা কৰিছিল?",Hero worship / বীৰপূজা,Transition / সংক্ৰমণ (পৰিৱৰ্তন) কাল,Stress and storm / চাপ আৰু ধুমুহা,Identity search / পৰিচয় অন্বেষণ,C,[13 Significance of adolescence] Stress and storm / চাপ আৰু ধুমুহা,yes
+"Adolescence lies between childhood and adulthood, so it is called a period of
+শৈশৱ আৰু প্ৰাপ্তবয়সৰ মাজত থকা বাবে কৈশোৰক কোৱা হয়",Puberty / বয়ঃসন্ধি,Hero worship / বীৰপূজা,Peer conformity / সমনীয়াৰ অনুসৰণ,Transition / সংক্ৰমণ (পৰিৱৰ্তন) কাল,D,[13 Significance of adolescence] Transition / সংক্ৰমণ (পৰিৱৰ্তন) কাল,yes
+"'Who am I and what will I become?' reflects the adolescent's
+'মই কোন, কি হ'ম?' কিশোৰৰ কিহক সূচায়?",Identity search / পৰিচয় অন্বেষণ,Hero worship / বীৰপূজা,Transition / সংক্ৰমণ (পৰিৱৰ্তন) কাল,Stress and storm / চাপ আৰু ধুমুহা,A,[13 Significance of adolescence] Identity search / পৰিচয় অন্বেষণ,yes
+"The onset of sexual maturity is called
+যৌন পৰিপক্কতাৰ আৰম্ভণিক কোৱা হয়",Stress and storm / চাপ আৰু ধুমুহা,Puberty / বয়ঃসন্ধি,Identity search / পৰিচয় অন্বেষণ,Peer conformity / সমনীয়াৰ অনুসৰণ,B,[13 Significance of adolescence] Puberty / বয়ঃসন্ধি,yes
+"A teenager changes dress style to match friends. This shows
+বন্ধুৰ লগত মিলাবলৈ পোছাক সলনি কৰে। ই দেখুৱায়",Puberty / বয়ঃসন্ধি,Stress and storm / চাপ আৰু ধুমুহা,Peer conformity / সমনীয়াৰ অনুসৰণ,Identity search / পৰিচয় অন্বেষণ,C,[13 Significance of adolescence] Peer conformity / সমনীয়াৰ অনুসৰণ,yes
+"A teenager strongly idolises a sportsperson. This shows
+এজন খেলুৱৈক আদৰ্শ ৰূপে পূজা কৰে। ই দেখুৱায়",Peer conformity / সমনীয়াৰ অনুসৰণ,Transition / সংক্ৰমণ (পৰিৱৰ্তন) কাল,Stress and storm / চাপ আৰু ধুমুহা,Hero worship / বীৰপূজা,D,[13 Significance of adolescence] Hero worship / বীৰপূজা,yes
+"Assertion (A): Adolescent girls often show the growth spurt earlier than boys. Reason (R): Girls usually reach puberty earlier.
+বিবৃতি (A): ছোৱালীৰ বৃদ্ধিৰ জোৱাৰ সাধাৰণতে ল'ৰাতকৈ আগতে আহে। যুক্তি (R): ছোৱালী সাধাৰণতে আগতে বয়ঃসন্ধি পায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Adolescents can think abstractly. Reason (R): Piaget placed them mainly in the formal operational stage.
+বিবৃতি (A): কিশোৰে বিমূৰ্ত চিন্তা কৰিব পাৰে। যুক্তি (R): পিয়াজেই তেওঁলোকক মূলতঃ অমূৰ্ত সক্ৰিয়াত্মক স্তৰত ৰাখিছে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about development in adolescence are correct?
+কিশোৰ বিকাশৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Different areas influence one another / বিভিন্ন দিশে ইটোৱে সিটোক প্ৰভাৱিত কৰে
+II. Emotional development stops completely / আৱেগিক বিকাশ সম্পূৰ্ণ বন্ধ হয়
+III. Rates differ between individuals / ব্যক্তিভেদে হাৰ ভিন্ন
+IV. Moral reasoning becomes more mature / নৈতিক যুক্তি অধিক পৰিপক্ক হয়","I, II, III and IV / I, II, III আৰু IV","Only I, III and IV / কেৱল I, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV",B,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Only I, III and IV / কেৱল I, III আৰু IV",no
+"A sudden increase in height and weight belongs to
+উচ্চতা আৰু ওজনৰ হঠাৎ বৃদ্ধি কোন বিকাশ?",Physical development / শাৰীৰিক বিকাশ,Emotional development / আৱেগিক বিকাশ,Social development / সামাজিক বিকাশ,Intellectual development / বৌদ্ধিক বিকাশ,A,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Physical development / শাৰীৰিক বিকাশ",yes
+"Reasoning about 'what if' possibilities belongs to
+'যদি হয়' সম্ভাৱনাৰ যুক্তি কোন বিকাশ?",Emotional development / আৱেগিক বিকাশ,Intellectual development / বৌদ্ধিক বিকাশ,Physical development / শাৰীৰিক বিকাশ,Social development / সামাজিক বিকাশ,B,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Intellectual development / বৌদ্ধিক বিকাশ",yes
+"Learning to work and lead in a youth club belongs to
+যুৱ ক্লাবত কাম আৰু নেতৃত্ব শিকা কোন বিকাশ?",Emotional development / আৱেগিক বিকাশ,Moral development / নৈতিক বিকাশ,Social development / সামাজিক বিকাশ,Intellectual development / বৌদ্ধিক বিকাশ,C,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Social development / সামাজিক বিকাশ",yes
+"Learning to manage sudden mood swings belongs to
+হঠাৎ মনৰ পৰিৱৰ্তন চম্ভলা কোন বিকাশ?",Social development / সামাজিক বিকাশ,Physical development / শাৰীৰিক বিকাশ,Moral development / নৈতিক বিকাশ,Emotional development / আৱেগিক বিকাশ,D,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Emotional development / আৱেগিক বিকাশ",yes
+"Questioning whether a rule is just belongs to
+নিয়ম এটা ন্যায্য নে প্ৰশ্ন কৰা কোন বিকাশ?",Moral development / নৈতিক বিকাশ,Emotional development / আৱেগিক বিকাশ,Social development / সামাজিক বিকাশ,Intellectual development / বৌদ্ধিক বিকাশ,A,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Moral development / নৈতিক বিকাশ",yes
+"Assertion (A): A teacher should not ridicule an anxious pupil. Reason (R): Ridicule can increase fear.
+বিবৃতি (A): উদ্বিগ্ন ছাত্ৰক শিক্ষকে উপহাস কৰা অনুচিত। যুক্তি (R): উপহাসে ভয় বঢ়াব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[15 Emotional problems in the classroom] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Punishment is the best cure for every emotional problem. Reason (R): The causes of emotional problems differ.
+বিবৃতি (A): সকলো আৱেগিক সমস্যাৰ শ্ৰেষ্ঠ প্ৰতিকাৰ শাস্তি। যুক্তি (R): আৱেগিক সমস্যাৰ কাৰণ ভিন্ন।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[15 Emotional problems in the classroom] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Which statements about handling emotional problems are correct?
+আৱেগিক সমস্যা চম্ভলাৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Find the cause / কাৰণ বিচাৰা
+II. Listen with patience / ধৈৰ্যৰে শুনা
+III. Involve a counsellor when needed / প্ৰয়োজনত পৰামৰ্শদাতাৰ সহায় লোৱা
+IV. Discuss the pupil's secret before the class / ছাত্ৰৰ গোপন কথা শ্ৰেণীৰ আগত আলোচনা কৰা","Only I, II and III / কেৱল I, II আৰু III","I, II, III and IV / I, II, III আৰু IV","Only II, III and IV / কেৱল II, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV",A,"[15 Emotional problems in the classroom] Only I, II and III / কেৱল I, II আৰু III",no
+"A prepared pupil sweats and forgets answers in the examination hall. The problem is
+প্ৰস্তুত ছাত্ৰই পৰীক্ষা কোঠাত ঘামে আৰু পাহৰে। সমস্যাটো",Aggression / আক্ৰমণাত্মক আচৰণ,Examination anxiety / পৰীক্ষা উদ্বেগ,School phobia / বিদ্যালয় ভীতি,Shyness / লাজকুৰীয়া স্বভাৱ,B,[15 Emotional problems in the classroom] Examination anxiety / পৰীক্ষা উদ্বেগ,yes
+"A pupil knows the answer but hesitates to speak before others. The problem is
+উত্তৰ জানিও আনৰ আগত ক'বলৈ সংকোচ কৰে। সমস্যাটো",Examination anxiety / পৰীক্ষা উদ্বেগ,Jealousy / ঈৰ্ষা,Shyness / লাজকুৰীয়া স্বভাৱ,Aggression / আক্ৰমণাত্মক আচৰণ,C,[15 Emotional problems in the classroom] Shyness / লাজকুৰীয়া স্বভাৱ,yes
+"A pupil often pushes and threatens classmates. The problem is
+সহপাঠীক প্ৰায়ে ঠেলে আৰু ভাবুকি দিয়ে। সমস্যাটো",Inferiority feeling / হীনমন্যতা,Examination anxiety / পৰীক্ষা উদ্বেগ,Shyness / লাজকুৰীয়া স্বভাৱ,Aggression / আক্ৰমণাত্মক আচৰণ,D,[15 Emotional problems in the classroom] Aggression / আক্ৰমণাত্মক আচৰণ,yes
+"A child feels sick with fear every morning before school. The problem is
+বিদ্যালয়লৈ যোৱাৰ আগতে ভয়ত অসুস্থ অনুভৱ কৰে। সমস্যাটো",School phobia / বিদ্যালয় ভীতি,Inferiority feeling / হীনমন্যতা,Examination anxiety / পৰীক্ষা উদ্বেগ,Jealousy / ঈৰ্ষা,A,[15 Emotional problems in the classroom] School phobia / বিদ্যালয় ভীতি,yes
+"A pupil keeps saying, 'Everyone is better than me.' The problem is
+'সকলো মোতকৈ ভাল' বুলি কৈ থাকে। সমস্যাটো",Examination anxiety / পৰীক্ষা উদ্বেগ,Inferiority feeling / হীনমন্যতা,Shyness / লাজকুৰীয়া স্বভাৱ,Aggression / আক্ৰমণাত্মক আচৰণ,B,[15 Emotional problems in the classroom] Inferiority feeling / হীনমন্যতা,yes
+"A pupil is upset whenever a friend is praised. The problem is
+বন্ধুৱে প্ৰশংসা পালেই ছাত্ৰজন অসন্তুষ্ট হয়। সমস্যাটো",Examination anxiety / পৰীক্ষা উদ্বেগ,Shyness / লাজকুৰীয়া স্বভাৱ,Jealousy / ঈৰ্ষা,School phobia / বিদ্যালয় ভীতি,C,[15 Emotional problems in the classroom] Jealousy / ঈৰ্ষা,yes
+"Assertion (A): Constant comparison harms adolescents. Reason (R): It can lower self-esteem.
+বিবৃতি (A): নিৰন্তৰ তুলনাই কিশোৰৰ ক্ষতি কৰে। যুক্তি (R): ই আত্ম-সন্মান কমাব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[16 Understanding the adolescent learner: family and school] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Parents should respect an adolescent's growing independence. Reason (R): Guidance is still needed.
+বিবৃতি (A): কিশোৰৰ বাঢ়ি অহা স্বাধীনতাক অভিভাৱকে সন্মান কৰা উচিত। যুক্তি (R): তথাপি পথ-প্ৰদৰ্শন লাগে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",B,"[16 Understanding the adolescent learner: family and school] Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে",no
+"Which statements about the adolescent learner are correct?
+কিশোৰ শিক্ষাৰ্থীৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Is influenced by peers / সমনীয়াৰ প্ৰভাৱ পৰে
+II. Should be controlled only through fear / কেৱল ভয়েৰে নিয়ন্ত্ৰণ কৰিব লাগে
+III. Wants to be treated with respect / সন্মান বিচাৰে
+IV. Benefits from trusted adults / বিশ্বাসী ডাঙৰ লোকৰ পৰা উপকৃত হয়","Only I, III and IV / কেৱল I, III আৰু IV","Only I, II and IV / কেৱল I, II আৰু IV","I, II, III and IV / I, II, III আৰু IV","Only I, II and III / কেৱল I, II আৰু III",A,"[16 Understanding the adolescent learner: family and school] Only I, III and IV / কেৱল I, III আৰু IV",no
+"A teenager argues about mobile use. What should parents do?
+ম'বাইল ব্যৱহাৰক লৈ কিশোৰে তৰ্ক কৰে। অভিভাৱকে কি কৰিব?",Offer varied co-curricular activities / বিভিন্ন সহ-পাঠ্যক্ৰমিক কাৰ্য আগবঢ়োৱা,"Provide accurate, age-appropriate information / শুদ্ধ, বয়স-উপযোগী তথ্য দিয়া",Give meaningful responsibility / অৰ্থপূৰ্ণ দায়িত্ব দিয়া,Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,D,[16 Understanding the adolescent learner: family and school] Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,yes
+"An energetic adolescent seeks recognition. What should the school do?
+উদ্যমী কিশোৰে স্বীকৃতি বিচাৰে। বিদ্যালয়ে কি কৰিব?",Give meaningful responsibility / অৰ্থপূৰ্ণ দায়িত্ব দিয়া,Offer varied co-curricular activities / বিভিন্ন সহ-পাঠ্যক্ৰমিক কাৰ্য আগবঢ়োৱা,Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,Talk privately and respectfully / ব্যক্তিগতভাৱে সন্মানেৰে কথা পতা,A,[16 Understanding the adolescent learner: family and school] Give meaningful responsibility / অৰ্থপূৰ্ণ দায়িত্ব দিয়া,yes
+"Pupils are worried about bodily changes. What should the school do?
+শাৰীৰিক পৰিৱৰ্তনক লৈ ছাত্ৰ চিন্তিত। বিদ্যালয়ে কি কৰিব?",Strengthen parent-teacher communication / অভিভাৱক-শিক্ষক যোগাযোগ দৃঢ় কৰা,"Provide accurate, age-appropriate information / শুদ্ধ, বয়স-উপযোগী তথ্য দিয়া",Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,Give meaningful responsibility / অৰ্থপূৰ্ণ দায়িত্ব দিয়া,B,"[16 Understanding the adolescent learner: family and school] Provide accurate, age-appropriate information / শুদ্ধ, বয়স-উপযোগী তথ্য দিয়া",yes
+"A usually cheerful student becomes withdrawn. What should the teacher do first?
+হাঁহিমুখীয়া ছাত্ৰ হঠাৎ নিজম হ'ল। শিক্ষকে প্ৰথমে কি কৰিব?",Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,Offer varied co-curricular activities / বিভিন্ন সহ-পাঠ্যক্ৰমিক কাৰ্য আগবঢ়োৱা,Talk privately and respectfully / ব্যক্তিগতভাৱে সন্মানেৰে কথা পতা,"Provide accurate, age-appropriate information / শুদ্ধ, বয়স-উপযোগী তথ্য দিয়া",C,[16 Understanding the adolescent learner: family and school] Talk privately and respectfully / ব্যক্তিগতভাৱে সন্মানেৰে কথা পতা,yes
+"Home and school give a teenager conflicting messages. What is needed?
+ঘৰ আৰু বিদ্যালয়ে পৰস্পৰবিৰোধী বাৰ্তা দিয়ে। কি লাগে?",Talk privately and respectfully / ব্যক্তিগতভাৱে সন্মানেৰে কথা পতা,Give meaningful responsibility / অৰ্থপূৰ্ণ দায়িত্ব দিয়া,Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,Strengthen parent-teacher communication / অভিভাৱক-শিক্ষক যোগাযোগ দৃঢ় কৰা,D,[16 Understanding the adolescent learner: family and school] Strengthen parent-teacher communication / অভিভাৱক-শিক্ষক যোগাযোগ দৃঢ় কৰা,yes
+"Adolescents need healthy outlets for energy and interests. What helps?
+শক্তি আৰু আগ্ৰহৰ সুস্থ প্ৰকাশ লাগে। কিহে সহায় কৰিব?",Offer varied co-curricular activities / বিভিন্ন সহ-পাঠ্যক্ৰমিক কাৰ্য আগবঢ়োৱা,Talk privately and respectfully / ব্যক্তিগতভাৱে সন্মানেৰে কথা পতা,Listen and discuss rules together / শুনি লৈ একেলগে নিয়ম আলোচনা,Give meaningful responsibility / অৰ্থপূৰ্ণ দায়িত্ব দিয়া,A,[16 Understanding the adolescent learner: family and school] Offer varied co-curricular activities / বিভিন্ন সহ-পাঠ্যক্ৰমিক কাৰ্য আগবঢ়োৱা,yes
+"Assertion (A): Delinquency has many causes. Reason (R): Family, peers and social conditions can all contribute.
+বিবৃতি (A): কিশোৰ অপৰাধৰ বহু কাৰণ। যুক্তি (R): পৰিয়াল, সমনীয়া আৰু সামাজিক অৱস্থা সকলোৰে অৰিহণা থাকিব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[17 Juvenile delinquency, guidance and counselling] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): A counsellor should impose decisions. Reason (R): Counselling aims to help a person decide.
+বিবৃতি (A): পৰামৰ্শদাতাই সিদ্ধান্ত জাপি দিব লাগে। যুক্তি (R): পৰামৰ্শই ব্যক্তিক সিদ্ধান্ত ল'বলৈ সহায় কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[17 Juvenile delinquency, guidance and counselling] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Which statements about guidance and counselling are correct?
+পথ-প্ৰদৰ্শন আৰু পৰামৰ্শৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Confidentiality builds trust / গোপনীয়তাই বিশ্বাস গঢ়ে
+II. Counselling is only for criminals / পৰামৰ্শ কেৱল অপৰাধীৰ বাবে
+III. Guidance helps in self-understanding / পথ-প্ৰদৰ্শনে আত্ম-বোধত সহায় কৰে
+IV. Prevention is part of guidance / প্ৰতিৰোধো পথ-প্ৰদৰ্শনৰ অংশ","Only II, III and IV / কেৱল II, III আৰু IV","Only I, II and III / কেৱল I, II আৰু III","Only I, III and IV / কেৱল I, III আৰু IV","I, II, III and IV / I, II, III আৰু IV",C,"[17 Juvenile delinquency, guidance and counselling] Only I, III and IV / কেৱল I, III আৰু IV",no
+"Theft committed by a 15-year-old is an example of
+১৫ বছৰীয়াই কৰা চুৰি কিহৰ উদাহৰণ?",Educational guidance / শৈক্ষিক পথ-প্ৰদৰ্শন,Juvenile delinquency / কিশোৰ অপৰাধ,Personal counselling / ব্যক্তিগত পৰামৰ্শ,Group guidance / দলীয় পথ-প্ৰদৰ্শন,B,"[17 Juvenile delinquency, guidance and counselling] Juvenile delinquency / কিশোৰ অপৰাধ",yes
+"A pupil wants help in choosing a career. This needs
+জীৱিকা বাছনিত সহায় বিচাৰে। লাগে",Observation home / পৰ্যবেক্ষণ গৃহ,Educational guidance / শৈক্ষিক পথ-প্ৰদৰ্শন,Vocational guidance / বৃত্তিমূলক পথ-প্ৰদৰ্শন,Group guidance / দলীয় পথ-প্ৰদৰ্শন,C,"[17 Juvenile delinquency, guidance and counselling] Vocational guidance / বৃত্তিমূলক পথ-প্ৰদৰ্শন",yes
+"A Class X pupil is unsure which stream to take. This needs
+দশম শ্ৰেণীৰ ছাত্ৰ কোন শাখা ল'ব ঠিক কৰিব পৰা নাই। লাগে",Juvenile delinquency / কিশোৰ অপৰাধ,Vocational guidance / বৃত্তিমূলক পথ-প্ৰদৰ্শন,Group guidance / দলীয় পথ-প্ৰদৰ্শন,Educational guidance / শৈক্ষিক পথ-প্ৰদৰ্শন,D,"[17 Juvenile delinquency, guidance and counselling] Educational guidance / শৈক্ষিক পথ-প্ৰদৰ্শন",yes
+"A pupil is deeply disturbed by conflict at home. This needs
+ঘৰৰ কন্দলত ছাত্ৰ গভীৰভাৱে বিচলিত। লাগে",Personal counselling / ব্যক্তিগত পৰামৰ্শ,Educational guidance / শৈক্ষিক পথ-প্ৰদৰ্শন,Vocational guidance / বৃত্তিমূলক পথ-প্ৰদৰ্শন,Juvenile delinquency / কিশোৰ অপৰাধ,A,"[17 Juvenile delinquency, guidance and counselling] Personal counselling / ব্যক্তিগত পৰামৰ্শ",yes
+"A whole class is given a session on study habits. This is
+গোটেই শ্ৰেণীক পঢ়াৰ অভ্যাসৰ অধিৱেশন দিয়া হয়। ই হ'ল",Educational guidance / শৈক্ষিক পথ-প্ৰদৰ্শন,Group guidance / দলীয় পথ-প্ৰদৰ্শন,Personal counselling / ব্যক্তিগত পৰামৰ্শ,Observation home / পৰ্যবেক্ষণ গৃহ,B,"[17 Juvenile delinquency, guidance and counselling] Group guidance / দলীয় পথ-প্ৰদৰ্শন",yes
+"Under juvenile justice law, a child in conflict with law may be kept temporarily in
+কিশোৰ ন্যায় আইনত আইনৰ সৈতে সংঘাতত থকা শিশুক সাময়িকভাৱে ৰখা হয়",Personal counselling / ব্যক্তিগত পৰামৰ্শ,Vocational guidance / বৃত্তিমূলক পথ-প্ৰদৰ্শন,Observation home / পৰ্যবেক্ষণ গৃহ,Juvenile delinquency / কিশোৰ অপৰাধ,C,"[17 Juvenile delinquency, guidance and counselling] Observation home / পৰ্যবেক্ষণ গৃহ",yes
+"Assertion (A): Early detection of hazards is useful. Reason (R): Timely help can reduce their lasting effects.
+বিবৃতি (A): বিপদাশংকা আগতীয়াকৈ ধৰা উপকাৰী। যুক্তি (R): সময়মতে সহায়ে স্থায়ী প্ৰভাৱ কমাব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[18 Developmental hazards] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Early or late maturing can create adjustment problems. Reason (R): Adolescents compare their bodies with peers.
+বিবৃতি (A): আগতীয়া বা পলমীয়া পৰিপক্কতাই সমাযোজন সমস্যা আনিব পাৰে। যুক্তি (R): কিশোৰে সমনীয়াৰ সৈতে শৰীৰ তুলনা কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[18 Developmental hazards] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Which statements about developmental hazards are correct?
+বিকাশগত বিপদাশংকাৰ বিষয়ে কোনবোৰ উক্তি শুদ্ধ?
+I. Supportive surroundings can reduce them / সহায়ক পৰিৱেশে কমাব পাৰে
+II. They can disturb normal development / ই স্বাভাৱিক বিকাশত বাধা দিব পাৰে
+III. They never affect adjustment / ই কেতিয়াও সমাযোজনত প্ৰভাৱ নেপেলায়
+IV. They may be physical or psychological / ই শাৰীৰিক বা মানসিক হ'ব পাৰে","Only I, II and IV / কেৱল I, II আৰু IV","Only I, II and III / কেৱল I, II আৰু III","Only II, III and IV / কেৱল II, III আৰু IV","I, II, III and IV / I, II, III আৰু IV",A,"[18 Developmental hazards] Only I, II and IV / কেৱল I, II আৰু IV",no
+"Severe undernutrition that stunts growth is a
+বৃদ্ধি ৰোধ কৰা তীব্ৰ অপুষ্টি হ'ল",Emotional hazard / আৱেগিক বিপদাশংকা,Speech hazard / কথন বিপদাশংকা,Play hazard / খেল বিপদাশংকা,Physical hazard / শাৰীৰিক বিপদাশংকা,D,[18 Developmental hazards] Physical hazard / শাৰীৰিক বিপদাশংকা,yes
+"Long deprivation of affection is an
+দীৰ্ঘদিন মৰমৰ পৰা বঞ্চিত হোৱা",Emotional hazard / আৱেগিক বিপদাশংকা,Speech hazard / কথন বিপদাশংকা,Play hazard / খেল বিপদাশংকা,Social hazard / সামাজিক বিপদাশংকা,A,[18 Developmental hazards] Emotional hazard / আৱেগিক বিপদাশংকা,yes
+"Repeated rejection by the peer group is a
+সমনীয়াৰ দলে বাৰে বাৰে প্ৰত্যাখ্যান কৰা",Moral hazard / নৈতিক বিপদাশংকা,Social hazard / সামাজিক বিপদাশংকা,Physical hazard / শাৰীৰিক বিপদাশংকা,Play hazard / খেল বিপদাশংকা,B,[18 Developmental hazards] Social hazard / সামাজিক বিপদাশংকা,yes
+"Learning from a gang that cheating is acceptable is a
+প্ৰৱঞ্চনা গ্ৰহণযোগ্য বুলি দলৰ পৰা শিকা",Physical hazard / শাৰীৰিক বিপদাশংকা,Speech hazard / কথন বিপদাশংকা,Moral hazard / নৈতিক বিপদাশংকা,Play hazard / খেল বিপদাশংকা,C,[18 Developmental hazards] Moral hazard / নৈতিক বিপদাশংকা,yes
+"Untreated stammering that limits communication is a
+চিকিৎসা নোহোৱা খোনা-মতাই যোগাযোগত বাধা দিয়া",Emotional hazard / আৱেগিক বিপদাশংকা,Moral hazard / নৈতিক বিপদাশংকা,Social hazard / সামাজিক বিপদাশংকা,Speech hazard / কথন বিপদাশংকা,D,[18 Developmental hazards] Speech hazard / কথন বিপদাশংকা,yes
+"Having no time or space for play is a
+খেলৰ সময় বা ঠাই নথকা",Play hazard / খেল বিপদাশংকা,Emotional hazard / আৱেগিক বিপদাশংকা,Physical hazard / শাৰীৰিক বিপদাশংকা,Moral hazard / নৈতিক বিপদাশংকা,A,[18 Developmental hazards] Play hazard / খেল বিপদাশংকা,yes
+"Single-digit addition is taught before carrying over. Which maxim?
+হাতত ৰখা যোগৰ আগতে এটা অংকৰ যোগ শিকোৱা হয়। কোন সূত্ৰ?",Follow nature / প্ৰকৃতিক অনুসৰণ,Simple to complex / সৰলৰ পৰা জটিল,Particular to general / বিশেষৰ পৰা সাধাৰণ,Analysis to synthesis / বিশ্লেষণৰ পৰা সংশ্লেষণ,B,[1 General principles and maxims of teaching] Simple to complex / সৰলৰ পৰা জটিল,yes
+"Pupils measure several triangles and then state the angle-sum rule. Which maxim?
+কেইবাটাও ত্ৰিভুজ জুখি কোণৰ যোগফলৰ নিয়ম কয়। কোন সূত্ৰ?",Follow nature / প্ৰকৃতিক অনুসৰণ,Indefinite to definite / অনিশ্চিতৰ পৰা নিশ্চিত,Particular to general / বিশেষৰ পৰা সাধাৰণ,Simple to complex / সৰলৰ পৰা জটিল,C,[1 General principles and maxims of teaching] Particular to general / বিশেষৰ পৰা সাধাৰণ,yes
+"A child's vague idea of 'animal' is slowly made precise. Which maxim?
+'প্ৰাণী' সম্পৰ্কে শিশুৰ অস্পষ্ট ধাৰণা ক্ৰমে স্পষ্ট কৰা হয়। কোন সূত্ৰ?",Analysis to synthesis / বিশ্লেষণৰ পৰা সংশ্লেষণ,Particular to general / বিশেষৰ পৰা সাধাৰণ,Follow nature / প্ৰকৃতিক অনুসৰণ,Indefinite to definite / অনিশ্চিতৰ পৰা নিশ্চিত,D,[1 General principles and maxims of teaching] Indefinite to definite / অনিশ্চিতৰ পৰা নিশ্চিত,yes
+"A sentence is broken into parts and then rebuilt. Which maxim?
+বাক্য ভাঙি অংশ চাই পুনৰ গঢ়া হয়। কোন সূত্ৰ?",Analysis to synthesis / বিশ্লেষণৰ পৰা সংশ্লেষণ,Follow nature / প্ৰকৃতিক অনুসৰণ,Particular to general / বিশেষৰ পৰা সাধাৰণ,Simple to complex / সৰলৰ পৰা জটিল,A,[1 General principles and maxims of teaching] Analysis to synthesis / বিশ্লেষণৰ পৰা সংশ্লেষণ,yes
+"Teaching is matched to the child's natural stage of growth. Which maxim?
+শিশুৰ স্বাভাৱিক বিকাশ স্তৰ অনুসৰি শিক্ষণ দিয়া হয়। কোন সূত্ৰ?",Indefinite to definite / অনিশ্চিতৰ পৰা নিশ্চিত,Follow nature / প্ৰকৃতিক অনুসৰণ,Analysis to synthesis / বিশ্লেষণৰ পৰা সংশ্লেষণ,Particular to general / বিশেষৰ পৰা সাধাৰণ,B,[1 General principles and maxims of teaching] Follow nature / প্ৰকৃতিক অনুসৰণ,yes
+"A quick online quiz shows what to reteach tomorrow. This is
+চমু অনলাইন কুইজে কাইলৈ কি পুনৰ পঢ়াব লাগিব দেখুৱায়। ই হ'ল",Holistic learning / সামগ্ৰিক বিকাশমূলক শিকন,Self-directed learning / আত্ম-নিৰ্দেশিত শিকন,Formative use of digital quizzes / ডিজিটেল কুইজৰ গঠনমূলক ব্যৱহাৰ,Collaborative learning / সহযোগিতামূলক শিকন,C,[2 Trends in modern teaching-learning process] Formative use of digital quizzes / ডিজিটেল কুইজৰ গঠনমূলক ব্যৱহাৰ,yes
+"A group jointly prepares one disaster plan. This is
+এটা দলে মিলি দুৰ্যোগ পৰিকল্পনা প্ৰস্তুত কৰে। ই হ'ল",Self-directed learning / আত্ম-নিৰ্দেশিত শিকন,Contextual learning / প্ৰসংগভিত্তিক শিকন,Formative use of digital quizzes / ডিজিটেল কুইজৰ গঠনমূলক ব্যৱহাৰ,Collaborative learning / সহযোগিতামূলক শিকন,D,[2 Trends in modern teaching-learning process] Collaborative learning / সহযোগিতামূলক শিকন,yes
+"A pupil sets goals, finds resources and checks progress. This is
+ছাত্ৰই নিজে লক্ষ্য, সমল আৰু অগ্ৰগতি ঠিক কৰে। ই হ'ল",Self-directed learning / আত্ম-নিৰ্দেশিত শিকন,Holistic learning / সামগ্ৰিক বিকাশমূলক শিকন,Formative use of digital quizzes / ডিজিটেল কুইজৰ গঠনমূলক ব্যৱহাৰ,Contextual learning / প্ৰসংগভিত্তিক শিকন,A,[2 Trends in modern teaching-learning process] Self-directed learning / আত্ম-নিৰ্দেশিত শিকন,yes
+"Area is taught through the village paddy fields. This is
+গাঁৱৰ ধাননি পথাৰেৰে কালি শিকোৱা হয়। ই হ'ল",Formative use of digital quizzes / ডিজিটেল কুইজৰ গঠনমূলক ব্যৱহাৰ,Contextual learning / প্ৰসংগভিত্তিক শিকন,Holistic learning / সামগ্ৰিক বিকাশমূলক শিকন,Self-directed learning / আত্ম-নিৰ্দেশিত শিকন,B,[2 Trends in modern teaching-learning process] Contextual learning / প্ৰসংগভিত্তিক শিকন,yes
+"A plan develops knowledge, body, emotions and values together. This is
+জ্ঞান, শৰীৰ, আৱেগ আৰু মূল্যবোধ একেলগে বিকাশ কৰা হয়। ই হ'ল",Collaborative learning / সহযোগিতামূলক শিকন,Formative use of digital quizzes / ডিজিটেল কুইজৰ গঠনমূলক ব্যৱহাৰ,Holistic learning / সামগ্ৰিক বিকাশমূলক শিকন,Self-directed learning / আত্ম-নিৰ্দেশিত শিকন,C,[2 Trends in modern teaching-learning process] Holistic learning / সামগ্ৰিক বিকাশমূলক শিকন,yes
+"Typing speed stops improving for some time despite practice. This is
+অনুশীলন কৰিও টাইপিঙৰ গতি কিছু সময় নাবাঢ়ে। ই হ'ল",Imitation / অনুকৰণ,Intrinsic motivation / আভ্যন্তৰীণ প্ৰেৰণা,Negative transfer / নেতিবাচক স্থানান্তৰণ,Plateau of learning / শিকনৰ মালভূমি,D,"[3 Learning, laws of learning and motivation] Plateau of learning / শিকনৰ মালভূমি",yes
+"A pupil reads only to win a prize. This is
+কেৱল পুৰস্কাৰৰ বাবে পঢ়ে। ই হ'ল",Extrinsic motivation / বাহ্যিক প্ৰেৰণা,Plateau of learning / শিকনৰ মালভূমি,Intrinsic motivation / আভ্যন্তৰীণ প্ৰেৰণা,Negative transfer / নেতিবাচক স্থানান্তৰণ,A,"[3 Learning, laws of learning and motivation] Extrinsic motivation / বাহ্যিক প্ৰেৰণা",yes
+"A pupil solves puzzles purely for enjoyment. This is
+কেৱল আনন্দৰ বাবে সাঁথৰ সমাধান কৰে। ই হ'ল",Negative transfer / নেতিবাচক স্থানান্তৰণ,Intrinsic motivation / আভ্যন্তৰীণ প্ৰেৰণা,Imitation / অনুকৰণ,Extrinsic motivation / বাহ্যিক প্ৰেৰণা,B,"[3 Learning, laws of learning and motivation] Intrinsic motivation / আভ্যন্তৰীণ প্ৰেৰণা",yes
+"Habits from one keyboard layout disturb learning another. This is
+এখন কীবৰ্ডৰ অভ্যাসে আনখন শিকাত বাধা দিয়ে। ই হ'ল",Intrinsic motivation / আভ্যন্তৰীণ প্ৰেৰণা,Extrinsic motivation / বাহ্যিক প্ৰেৰণা,Negative transfer / নেতিবাচক স্থানান্তৰণ,Imitation / অনুকৰণ,C,"[3 Learning, laws of learning and motivation] Negative transfer / নেতিবাচক স্থানান্তৰণ",yes
+"A child holds a book like the teacher does. This is learning by
+শিক্ষকৰ দৰে শিশুৱে কিতাপ ধৰে। ই কিহেৰে শিকন?",Plateau of learning / শিকনৰ মালভূমি,Negative transfer / নেতিবাচক স্থানান্তৰণ,Intrinsic motivation / আভ্যন্তৰীণ প্ৰেৰণা,Imitation / অনুকৰণ,D,"[3 Learning, laws of learning and motivation] Imitation / অনুকৰণ",yes
+"A teacher nods, praises and writes a pupil's answer on the board. Which skill?
+মূৰ দুপিয়ায়, প্ৰশংসা কৰে আৰু উত্তৰটো ব'ৰ্ডত লিখে। কোন দক্ষতা?",Reinforcement skill / প্ৰতিপুষ্টি দক্ষতা,Skill of set induction / পাঠ অৱতাৰণা দক্ষতা,Skill of explaining / ব্যাখ্যা দক্ষতা,Skill of closure / সামৰণি দক্ষতা,A,"[4 Teaching methods, techniques, skills, devices and aids] Reinforcement skill / প্ৰতিপুষ্টি দক্ষতা",yes
+"Linked statements make clear why the seasons change. Which skill?
+সংযুক্ত বাক্যেৰে ঋতু পৰিৱৰ্তনৰ কাৰণ বুজায়। কোন দক্ষতা?",Skill of closure / সামৰণি দক্ষতা,Skill of explaining / ব্যাখ্যা দক্ষতা,Skill of set induction / পাঠ অৱতাৰণা দক্ষতা,Reinforcement skill / প্ৰতিপুষ্টি দক্ষতা,B,"[4 Teaching methods, techniques, skills, devices and aids] Skill of explaining / ব্যাখ্যা দক্ষতা",yes
+"A short experiment prepares pupils for the new lesson. Which skill?
+চমু পৰীক্ষাৰে নতুন পাঠৰ বাবে প্ৰস্তুত কৰে। কোন দক্ষতা?",Blackboard writing skill / ব'ৰ্ডত লিখাৰ দক্ষতা,Reinforcement skill / প্ৰতিপুষ্টি দক্ষতা,Skill of set induction / পাঠ অৱতাৰণা দক্ষতা,Skill of explaining / ব্যাখ্যা দক্ষতা,C,"[4 Teaching methods, techniques, skills, devices and aids] Skill of set induction / পাঠ অৱতাৰণা দক্ষতা",yes
+"Words are legible, straight and well spaced. Which skill?
+আখৰ পঢ়িব পৰা, পোন আৰু ব্যৱধানযুক্ত। কোন দক্ষতা?",Skill of explaining / ব্যাখ্যা দক্ষতা,Skill of closure / সামৰণি দক্ষতা,Reinforcement skill / প্ৰতিপুষ্টি দক্ষতা,Blackboard writing skill / ব'ৰ্ডত লিখাৰ দক্ষতা,D,"[4 Teaching methods, techniques, skills, devices and aids] Blackboard writing skill / ব'ৰ্ডত লিখাৰ দক্ষতা",yes
+"The lesson ends by tying ideas together and linking to the next. Which skill?
+ধাৰণা সংযোগ কৰি পৰৱৰ্তী পাঠৰ সৈতে জোৰা দিয়ে। কোন দক্ষতা?",Skill of closure / সামৰণি দক্ষতা,Reinforcement skill / প্ৰতিপুষ্টি দক্ষতা,Skill of explaining / ব্যাখ্যা দক্ষতা,Blackboard writing skill / ব'ৰ্ডত লিখাৰ দক্ষতা,A,"[4 Teaching methods, techniques, skills, devices and aids] Skill of closure / সামৰণি দক্ষতা",yes
+"'Explains the causes of floods' belongs to the
+'বানপানীৰ কাৰণ ব্যাখ্যা কৰে' কোন ক্ষেত্ৰ?",Psychomotor domain / মনো-সঞ্চালন ক্ষেত্ৰ,Cognitive domain / জ্ঞানাত্মক ক্ষেত্ৰ,Social domain / সামাজিক ক্ষেত্ৰ,Affective domain / আৱেগিক ক্ষেত্ৰ,B,[5 Taxonomy of educational objectives] Cognitive domain / জ্ঞানাত্মক ক্ষেত্ৰ,yes
+"'Shows respect for other cultures' belongs to the
+'আন সংস্কৃতিক সন্মান কৰে' কোন ক্ষেত্ৰ?",Cognitive domain / জ্ঞানাত্মক ক্ষেত্ৰ,Social domain / সামাজিক ক্ষেত্ৰ,Affective domain / আৱেগিক ক্ষেত্ৰ,Psychomotor domain / মনো-সঞ্চালন ক্ষেত্ৰ,C,[5 Taxonomy of educational objectives] Affective domain / আৱেগিক ক্ষেত্ৰ,yes
+"'Focuses a microscope accurately' belongs to the
+'অণুবীক্ষণ যন্ত্ৰ সঠিককৈ ফ'কাচ কৰে' কোন ক্ষেত্ৰ?",Affective domain / আৱেগিক ক্ষেত্ৰ,Cognitive domain / জ্ঞানাত্মক ক্ষেত্ৰ,Social domain / সামাজিক ক্ষেত্ৰ,Psychomotor domain / মনো-সঞ্চালন ক্ষেত্ৰ,D,[5 Taxonomy of educational objectives] Psychomotor domain / মনো-সঞ্চালন ক্ষেত্ৰ,yes
+"A pupil copies a dance step after watching. Which psychomotor level?
+চাই নৃত্যৰ খোজ নকল কৰে। কোন মনো-সঞ্চালন স্তৰ?",Imitation / অনুকৰণ,Naturalisation / স্বাভাৱিকীকৰণ,Precision / নিখুঁততা,Manipulation / হস্তচালনা,A,[5 Taxonomy of educational objectives] Imitation / অনুকৰণ,yes
+"A pupil performs a step by following instructions. Which psychomotor level?
+নিৰ্দেশ মানি কামটো কৰে। কোন স্তৰ?",Precision / নিখুঁততা,Manipulation / হস্তচালনা,Imitation / অনুকৰণ,Naturalisation / স্বাভাৱিকীকৰণ,B,[5 Taxonomy of educational objectives] Manipulation / হস্তচালনা,yes
+"A pupil draws an accurate map without a model. Which psychomotor level?
+আৰ্হি নোচোৱাকৈ নিখুঁত মানচিত্ৰ আঁকে। কোন স্তৰ?",Imitation / অনুকৰণ,Naturalisation / স্বাভাৱিকীকৰণ,Precision / নিখুঁততা,Manipulation / হস্তচালনা,C,[5 Taxonomy of educational objectives] Precision / নিখুঁততা,yes
+"A skill is performed automatically with ease. Which psychomotor level?
+দক্ষতাটো স্বয়ংক্ৰিয়ভাৱে সহজে কৰে। কোন স্তৰ?",Precision / নিখুঁততা,Imitation / অনুকৰণ,Manipulation / হস্তচালনা,Naturalisation / স্বাভাৱিকীকৰণ,D,[5 Taxonomy of educational objectives] Naturalisation / স্বাভাৱিকীকৰণ,yes
+"'Pupils will label four parts of a flower' is a
+'ছাত্ৰই ফুলৰ চাৰিটা অংশ চিহ্নিত কৰিব' কি?",Specific objective / নিৰ্দিষ্ট উদ্দেশ্য,Previous knowledge / পূৰ্বজ্ঞান,Teaching aids / শিক্ষণ সঁজুলি,Pupil activity / শিক্ষাৰ্থীৰ কাৰ্য,A,[6 Lesson plan and essentials of a good unit] Specific objective / নিৰ্দিষ্ট উদ্দেশ্য,yes
+"'Shows a chart and asks questions' is written under
+'চাৰ্ট দেখুৱাই প্ৰশ্ন সোধে' কোন স্তম্ভত লিখা হয়?",Teaching aids / শিক্ষণ সঁজুলি,Teacher activity / শিক্ষকৰ কাৰ্য,Specific objective / নিৰ্দিষ্ট উদ্দেশ্য,Pupil activity / শিক্ষাৰ্থীৰ কাৰ্য,B,[6 Lesson plan and essentials of a good unit] Teacher activity / শিক্ষকৰ কাৰ্য,yes
+"'Observe and record in notebooks' is written under
+'পৰ্যবেক্ষণ কৰি বহীত লিখে' কোন স্তম্ভত?",Teaching aids / শিক্ষণ সঁজুলি,Teacher activity / শিক্ষকৰ কাৰ্য,Pupil activity / শিক্ষাৰ্থীৰ কাৰ্য,Specific objective / নিৰ্দিষ্ট উদ্দেশ্য,C,[6 Lesson plan and essentials of a good unit] Pupil activity / শিক্ষাৰ্থীৰ কাৰ্য,yes
+"'Globe and torch' is listed under
+'গ্ল'ব আৰু টৰ্চ' কোন শিতানত?",Previous knowledge / পূৰ্বজ্ঞান,Specific objective / নিৰ্দিষ্ট উদ্দেশ্য,Pupil activity / শিক্ষাৰ্থীৰ কাৰ্য,Teaching aids / শিক্ষণ সঁজুলি,D,[6 Lesson plan and essentials of a good unit] Teaching aids / শিক্ষণ সঁজুলি,yes
+"'Pupils already know the states of water' is written under
+'ছাত্ৰই পানীৰ অৱস্থা আগতেই জানে' কোন শিতানত?",Previous knowledge / পূৰ্বজ্ঞান,Teacher activity / শিক্ষকৰ কাৰ্য,Pupil activity / শিক্ষাৰ্থীৰ কাৰ্য,Specific objective / নিৰ্দিষ্ট উদ্দেশ্য,A,[6 Lesson plan and essentials of a good unit] Previous knowledge / পূৰ্বজ্ঞান,yes
+"A teacher matches goals to pupils' developmental level. Which application is this?
+বিকাশ স্তৰ অনুসৰি লক্ষ্য ঠিক কৰে। কোন প্ৰয়োগ?",Selecting suitable methods / উপযুক্ত পদ্ধতি বাছনি,Setting realistic objectives / বাস্তৱসন্মত উদ্দেশ্য নিৰ্ধাৰণ,Managing classroom behaviour / শ্ৰেণী আচৰণ পৰিচালনা,Assessing learners fairly / শিক্ষাৰ্থীৰ ন্যায্য মূল্যায়ন,B,"[7 Educational psychology: meaning, nature and classroom application] Setting realistic objectives / বাস্তৱসন্মত উদ্দেশ্য নিৰ্ধাৰণ",yes
+"Activity methods are chosen for young children. Which application is this?
+সৰু শিশুৰ বাবে ক্ৰিয়াভিত্তিক পদ্ধতি বাছে। কোন প্ৰয়োগ?",Setting realistic objectives / বাস্তৱসন্মত উদ্দেশ্য নিৰ্ধাৰণ,Managing classroom behaviour / শ্ৰেণী আচৰণ পৰিচালনা,Selecting suitable methods / উপযুক্ত পদ্ধতি বাছনি,Assessing learners fairly / শিক্ষাৰ্থীৰ ন্যায্য মূল্যায়ন,C,"[7 Educational psychology: meaning, nature and classroom application] Selecting suitable methods / উপযুক্ত পদ্ধতি বাছনি",yes
+"Knowledge of reinforcement is used to reduce disruption. Which application?
+প্ৰতিপুষ্টিৰ জ্ঞানেৰে বিশৃংখলা কমায়। কোন প্ৰয়োগ?",Selecting suitable methods / উপযুক্ত পদ্ধতি বাছনি,Assessing learners fairly / শিক্ষাৰ্থীৰ ন্যায্য মূল্যায়ন,Setting realistic objectives / বাস্তৱসন্মত উদ্দেশ্য নিৰ্ধাৰণ,Managing classroom behaviour / শ্ৰেণী আচৰণ পৰিচালনা,D,"[7 Educational psychology: meaning, nature and classroom application] Managing classroom behaviour / শ্ৰেণী আচৰণ পৰিচালনা",yes
+"Different tools are used to judge each learner's progress. Which application?
+বিভিন্ন সঁজুলিৰে অগ্ৰগতি বিচাৰে। কোন প্ৰয়োগ?",Assessing learners fairly / শিক্ষাৰ্থীৰ ন্যায্য মূল্যায়ন,Setting realistic objectives / বাস্তৱসন্মত উদ্দেশ্য নিৰ্ধাৰণ,Managing classroom behaviour / শ্ৰেণী আচৰণ পৰিচালনা,Selecting suitable methods / উপযুক্ত পদ্ধতি বাছনি,A,"[7 Educational psychology: meaning, nature and classroom application] Assessing learners fairly / শিক্ষাৰ্থীৰ ন্যায্য মূল্যায়ন",yes
+"A pupil forces herself to study a dull chapter. This is
+নীৰস অধ্যায় জোৰকৈ মন দি পঢ়ে। ই হ'ল",Involuntary attention / অনৈচ্ছিক মনোযোগ,Voluntary attention / ঐচ্ছিক মনোযোগ,Distraction / বিক্ষেপ,Divided attention / বিভাজিত মনোযোগ,B,[8 Attention and interest] Voluntary attention / ঐচ্ছিক মনোযোগ,yes
+"All heads turn when a book falls loudly. This is
+কিতাপ ডাঙৰ শব্দেৰে পৰিলে সকলোৱে চায়। ই হ'ল",Habitual attention / অভ্যাসগত মনোযোগ,Divided attention / বিভাজিত মনোযোগ,Involuntary attention / অনৈচ্ছিক মনোযোগ,Voluntary attention / ঐচ্ছিক মনোযোগ,C,[8 Attention and interest] Involuntary attention / অনৈচ্ছিক মনোযোগ,yes
+"A music student notices a wrong note without effort, after long training. This is
+দীৰ্ঘ প্ৰশিক্ষণৰ পিছত ভুল সুৰ সহজে ধৰে। ই হ'ল",Divided attention / বিভাজিত মনোযোগ,Voluntary attention / ঐচ্ছিক মনোযোগ,Distraction / বিক্ষেপ,Habitual attention / অভ্যাসগত মনোযোগ,D,[8 Attention and interest] Habitual attention / অভ্যাসগত মনোযোগ,yes
+"Loudspeaker noise pulls pupils away from the lesson. This is
+লাউডস্পীকাৰৰ শব্দই পাঠৰ পৰা মন আঁতৰায়। ই হ'ল",Distraction / বিক্ষেপ,Voluntary attention / ঐচ্ছিক মনোযোগ,Involuntary attention / অনৈচ্ছিক মনোযোগ,Habitual attention / অভ্যাসগত মনোযোগ,A,[8 Attention and interest] Distraction / বিক্ষেপ,yes
+"A pupil takes notes while listening. This involves
+শুনি থাকোঁতেই টোকা লিখে। ইয়াত লাগে",Voluntary attention / ঐচ্ছিক মনোযোগ,Divided attention / বিভাজিত মনোযোগ,Distraction / বিক্ষেপ,Involuntary attention / অনৈচ্ছিক মনোযোগ,B,[8 Attention and interest] Divided attention / বিভাজিত মনোযোগ,yes
+"A child greets elders politely after watching parents do so. This shows
+পিতৃ-মাতৃক দেখি শিশুৱে ডাঙৰক নমস্কাৰ কৰে। ই দেখুৱায়",Peer relationships / সমনীয়া সম্পৰ্ক,Teacher's personality / শিক্ষকৰ ব্যক্তিত্ব,Modelling by parents / অভিভাৱকৰ আৰ্হি,Co-curricular participation / সহ-পাঠ্যক্ৰমিক অংশগ্ৰহণ,C,[9 Personality: role of family and school] Modelling by parents / অভিভাৱকৰ আৰ্হি,yes
+"Debates and games build a pupil's confidence. Which school influence?
+বিতৰ্ক আৰু খেলে আত্মবিশ্বাস গঢ়ে। বিদ্যালয়ৰ কোন প্ৰভাৱ?",Teacher's personality / শিক্ষকৰ ব্যক্তিত্ব,Modelling by parents / অভিভাৱকৰ আৰ্হি,Peer relationships / সমনীয়া সম্পৰ্ক,Co-curricular participation / সহ-পাঠ্যক্ৰমিক অংশগ্ৰহণ,D,[9 Personality: role of family and school] Co-curricular participation / সহ-পাঠ্যক্ৰমিক অংশগ্ৰহণ,yes
+"A pupil learns sharing and compromise among classmates. Which influence?
+সহপাঠীৰ মাজত ভগাই লোৱা আৰু আপোচ শিকে। কোন প্ৰভাৱ?",Peer relationships / সমনীয়া সম্পৰ্ক,Modelling by parents / অভিভাৱকৰ আৰ্হি,Teacher's personality / শিক্ষকৰ ব্যক্তিত্ব,Co-curricular participation / সহ-পাঠ্যক্ৰমিক অংশগ্ৰহণ,A,[9 Personality: role of family and school] Peer relationships / সমনীয়া সম্পৰ্ক,yes
+"A calm, fair teacher's manner is copied by the class. Which influence?
+শান্ত আৰু ন্যায়পৰায়ণ শিক্ষকৰ আচৰণ শ্ৰেণীয়ে অনুকৰণ কৰে। কোন প্ৰভাৱ?",Modelling by parents / অভিভাৱকৰ আৰ্হি,Teacher's personality / শিক্ষকৰ ব্যক্তিত্ব,Peer relationships / সমনীয়া সম্পৰ্ক,Co-curricular participation / সহ-পাঠ্যক্ৰমিক অংশগ্ৰহণ,B,[9 Personality: role of family and school] Teacher's personality / শিক্ষকৰ ব্যক্তিত্ব,yes
+"A bright pupil speaks well but writes with great difficulty. This suggests
+ভালকৈ কয় কিন্তু লিখোঁতে বৰ অসুবিধা। ই কিহৰ ইংগিত?",Speech impairment / বাক্ অক্ষমতা,Dyscalculia / ডিছকেলকুলিয়া,Dysgraphia / ডিছগ্ৰাফিয়া,Locomotor disability / চলন অক্ষমতা,C,[10 Children with special needs] Dysgraphia / ডিছগ্ৰাফিয়া,yes
+"A pupil repeatedly confuses number values and operation signs. This suggests
+সংখ্যাৰ মান আৰু চিন বাৰে বাৰে খেলিমেলি কৰে। ইংগিত",Low vision / ক্ষীণ দৃষ্টি,Speech impairment / বাক্ অক্ষমতা,Dysgraphia / ডিছগ্ৰাফিয়া,Dyscalculia / ডিছকেলকুলিয়া,D,[10 Children with special needs] Dyscalculia / ডিছকেলকুলিয়া,yes
+"A pupil holds the book very close and squints at the board. This suggests
+কিতাপ অতি ওচৰত ধৰে আৰু ব'ৰ্ডলৈ চকু কুঁচিয়াই চায়। ইংগিত",Low vision / ক্ষীণ দৃষ্টি,Dyscalculia / ডিছকেলকুলিয়া,Speech impairment / বাক্ অক্ষমতা,Dysgraphia / ডিছগ্ৰাফিয়া,A,[10 Children with special needs] Low vision / ক্ষীণ দৃষ্টি,yes
+"A pupil's unclear articulation makes speech hard to follow. This suggests
+অস্পষ্ট উচ্চাৰণৰ বাবে কথা বুজা টান। ইংগিত",Locomotor disability / চলন অক্ষমতা,Speech impairment / বাক্ অক্ষমতা,Low vision / ক্ষীণ দৃষ্টি,Dyscalculia / ডিছকেলকুলিয়া,B,[10 Children with special needs] Speech impairment / বাক্ অক্ষমতা,yes
+"A pupil has difficulty walking because of a limb condition. This is
+অংগৰ সমস্যাৰ বাবে খোজ কঢ়াত অসুবিধা। ই হ'ল",Speech impairment / বাক্ অক্ষমতা,Dyscalculia / ডিছকেলকুলিয়া,Locomotor disability / চলন অক্ষমতা,Low vision / ক্ষীণ দৃষ্টি,C,[10 Children with special needs] Locomotor disability / চলন অক্ষমতা,yes
+"A painful event is pushed out of awareness without intention. Which mechanism?
+কষ্টকৰ ঘটনা অজ্ঞাতে চেতনাৰ পৰা ঠেলি দিয়া হয়। কোন কৌশল?",Withdrawal / প্ৰত্যাহাৰ,Reaction formation / বিপৰীত প্ৰতিক্ৰিয়া গঠন,Identification / তাদাত্ম্যকৰণ,Repression / অৱদমন,D,"[11 Mental health, hygiene and adjustment mechanisms] Repression / অৱদমন",yes
+"A pupil feels proud as if a team's victory were his own. Which mechanism?
+দলৰ জয়ক নিজৰ জয় যেন ভাবে। কোন কৌশল?",Identification / তাদাত্ম্যকৰণ,Reaction formation / বিপৰীত প্ৰতিক্ৰিয়া গঠন,Denial / অস্বীকাৰ,Withdrawal / প্ৰত্যাহাৰ,A,"[11 Mental health, hygiene and adjustment mechanisms] Identification / তাদাত্ম্যকৰণ",yes
+"After criticism, a pupil avoids all class activities. Which response?
+সমালোচনাৰ পিছত সকলো কাৰ্যৰ পৰা আঁতৰি থাকে। কোন প্ৰতিক্ৰিয়া?",Identification / তাদাত্ম্যকৰণ,Withdrawal / প্ৰত্যাহাৰ,Reaction formation / বিপৰীত প্ৰতিক্ৰিয়া গঠন,Repression / অৱদমন,B,"[11 Mental health, hygiene and adjustment mechanisms] Withdrawal / প্ৰত্যাহাৰ",yes
+"A pupil who dislikes a classmate acts overly sweet to him. Which mechanism?
+অপছন্দৰ সহপাঠীক অতিমাত্ৰা মৰম দেখুৱায়। কোন কৌশল?",Identification / তাদাত্ম্যকৰণ,Denial / অস্বীকাৰ,Reaction formation / বিপৰীত প্ৰতিক্ৰিয়া গঠন,Withdrawal / প্ৰত্যাহাৰ,C,"[11 Mental health, hygiene and adjustment mechanisms] Reaction formation / বিপৰীত প্ৰতিক্ৰিয়া গঠন",yes
+"A pupil insists he has not failed even after seeing the result. Which mechanism?
+ফলাফল দেখিও বিফল হোৱা বুলি নামানে। কোন কৌশল?",Repression / অৱদমন,Identification / তাদাত্ম্যকৰণ,Withdrawal / প্ৰত্যাহাৰ,Denial / অস্বীকাৰ,D,"[11 Mental health, hygiene and adjustment mechanisms] Denial / অস্বীকাৰ",yes
+"A pupil gives thirty titles for one story. Which creativity trait is most seen?
+এটা কাহিনীৰ ত্ৰিশটা শিৰোনাম দিয়ে। কোন সৃজনী গুণ?",Fluency / সাৱলীলতা,Flexibility / নমনীয়তা,Originality / মৌলিকতা,Elaboration / বিস্তাৰণ,A,"[12 Intelligence, individual differences and creativity] Fluency / সাৱলীলতা",yes
+"A pupil offers an idea nobody else in class thought of. Which trait?
+শ্ৰেণীত কোনেও নভবা ধাৰণা দিয়ে। কোন গুণ?",Elaboration / বিস্তাৰণ,Originality / মৌলিকতা,Fluency / সাৱলীলতা,Flexibility / নমনীয়তা,B,"[12 Intelligence, individual differences and creativity] Originality / মৌলিকতা",yes
+"A pupil switches from one kind of solution to quite another. Which trait?
+এক ধৰণৰ সমাধানৰ পৰা সম্পূৰ্ণ বেলেগ ধৰণলৈ যায়। কোন গুণ?",Fluency / সাৱলীলতা,Elaboration / বিস্তাৰণ,Flexibility / নমনীয়তা,Originality / মৌলিকতা,C,"[12 Intelligence, individual differences and creativity] Flexibility / নমনীয়তা",yes
+"A pupil adds fine details to a simple design. Which trait?
+সৰল নক্সাত সূক্ষ্ম বিৱৰণ যোগ দিয়ে। কোন গুণ?",Flexibility / নমনীয়তা,Fluency / সাৱলীলতা,Originality / মৌলিকতা,Elaboration / বিস্তাৰণ,D,"[12 Intelligence, individual differences and creativity] Elaboration / বিস্তাৰণ",yes
+"A teenager begins matching abilities with possible jobs. This task is
+সামৰ্থ্য আৰু জীৱিকা মিলাই চোৱা আৰম্ভ কৰে। ই হ'ল",Vocational planning / বৃত্তি পৰিকল্পনা,Emotional independence / আৱেগিক স্বনিৰ্ভৰতা,Accepting one's body / নিজৰ শৰীৰক গ্ৰহণ,Developing a value system / মূল্যবোধ ব্যৱস্থা গঢ়া,A,[13 Significance of adolescence] Vocational planning / বৃত্তি পৰিকল্পনা,yes
+"A teenager seeks to decide without constant parental support. This task is
+সদায় অভিভাৱকৰ সহায় নোলোৱাকৈ সিদ্ধান্ত ল'ব বিচাৰে। ই হ'ল",Vocational planning / বৃত্তি পৰিকল্পনা,Emotional independence / আৱেগিক স্বনিৰ্ভৰতা,Developing a value system / মূল্যবোধ ব্যৱস্থা গঢ়া,Accepting one's body / নিজৰ শৰীৰক গ্ৰহণ,B,[13 Significance of adolescence] Emotional independence / আৱেগিক স্বনিৰ্ভৰতা,yes
+"A teenager learns to be comfortable with bodily changes. This task is
+শাৰীৰিক পৰিৱৰ্তন সহজভাৱে লবলৈ শিকে। ই হ'ল",Emotional independence / আৱেগিক স্বনিৰ্ভৰতা,Vocational planning / বৃত্তি পৰিকল্পনা,Accepting one's body / নিজৰ শৰীৰক গ্ৰহণ,Developing a value system / মূল্যবোধ ব্যৱস্থা গঢ়া,C,[13 Significance of adolescence] Accepting one's body / নিজৰ শৰীৰক গ্ৰহণ,yes
+"A teenager forms personal principles to guide behaviour. This task is
+আচৰণ পৰিচালনাৰ নিজা নীতি গঢ়ে। ই হ'ল",Emotional independence / আৱেগিক স্বনিৰ্ভৰতা,Accepting one's body / নিজৰ শৰীৰক গ্ৰহণ,Vocational planning / বৃত্তি পৰিকল্পনা,Developing a value system / মূল্যবোধ ব্যৱস্থা গঢ়া,D,[13 Significance of adolescence] Developing a value system / মূল্যবোধ ব্যৱস্থা গঢ়া,yes
+"A teenager feels everyone is watching a small pimple. This is
+সৰু ব্ৰণটো সকলোৱে চাই আছে বুলি ভাবে। ই হ'ল",Imaginary audience / কাল্পনিক দৰ্শক,Secondary sex characteristics / গৌণ যৌন লক্ষণ,Personal fable / ব্যক্তিগত অতিকথা,Hypothetical reasoning / অনুমানভিত্তিক যুক্তি,A,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Imaginary audience / কাল্পনিক দৰ্শক",yes
+"A teenager believes accidents happen only to others. This is
+দুৰ্ঘটনা কেৱল আনৰহে হয় বুলি ভাবে। ই হ'ল",Secondary sex characteristics / গৌণ যৌন লক্ষণ,Personal fable / ব্যক্তিগত অতিকথা,Imaginary audience / কাল্পনিক দৰ্শক,Hypothetical reasoning / অনুমানভিত্তিক যুক্তি,B,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Personal fable / ব্যক্তিগত অতিকথা",yes
+"A pupil tests possible causes one by one to solve a problem. This is
+সম্ভাৱ্য কাৰণ এটা এটাকৈ পৰীক্ষা কৰে। ই হ'ল",Personal fable / ব্যক্তিগত অতিকথা,Imaginary audience / কাল্পনিক দৰ্শক,Hypothetical reasoning / অনুমানভিত্তিক যুক্তি,Secondary sex characteristics / গৌণ যৌন লক্ষণ,C,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Hypothetical reasoning / অনুমানভিত্তিক যুক্তি",yes
+"Voice change and facial hair are examples of
+মাত সলনি আৰু দাঢ়ি-গোঁফ গজা কিহৰ উদাহৰণ?",Hypothetical reasoning / অনুমানভিত্তিক যুক্তি,Imaginary audience / কাল্পনিক দৰ্শক,Personal fable / ব্যক্তিগত অতিকথা,Secondary sex characteristics / গৌণ যৌন লক্ষণ,D,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Secondary sex characteristics / গৌণ যৌন লক্ষণ",yes
+"A pupil suddenly shouts and throws a bag over a small remark. This is
+সৰু কথাতে চিঞৰি বেগ দলিয়ায়। ই হ'ল",Temper outburst / খঙৰ বিস্ফোৰণ,Stage fright / মঞ্চ ভীতি,Attention seeking / দৃষ্টি আকৰ্ষণৰ প্ৰচেষ্টা,Frustration / হতাশা,A,[15 Emotional problems in the classroom] Temper outburst / খঙৰ বিস্ফোৰণ,yes
+"A pupil makes funny noises whenever the teacher helps others. This is
+শিক্ষকে আনক সহায় কৰিলেই আচৰিত শব্দ কৰে। ই হ'ল",Frustration / হতাশা,Attention seeking / দৃষ্টি আকৰ্ষণৰ প্ৰচেষ্টা,Temper outburst / খঙৰ বিস্ফোৰণ,Stage fright / মঞ্চ ভীতি,B,[15 Emotional problems in the classroom] Attention seeking / দৃষ্টি আকৰ্ষণৰ প্ৰচেষ্টা,yes
+"A pupil's voice trembles while reciting at assembly. This is
+সভাত আবৃত্তি কৰোঁতে মাত কঁপে। ই হ'ল",Temper outburst / খঙৰ বিস্ফোৰণ,Attention seeking / দৃষ্টি আকৰ্ষণৰ প্ৰচেষ্টা,Stage fright / মঞ্চ ভীতি,Frustration / হতাশা,C,[15 Emotional problems in the classroom] Stage fright / মঞ্চ ভীতি,yes
+"A pupil tears the sheet after being unable to finish a model. This reflects
+আৰ্হি শেষ কৰিব নোৱাৰি কাগজ ফালে। ই দেখুৱায়",Temper outburst / খঙৰ বিস্ফোৰণ,Attention seeking / দৃষ্টি আকৰ্ষণৰ প্ৰচেষ্টা,Stage fright / মঞ্চ ভীতি,Frustration / হতাশা,D,[15 Emotional problems in the classroom] Frustration / হতাশা,yes
+"Pupils need to handle peer pressure and decide wisely. What helps most?
+সমনীয়াৰ চাপ চম্ভালি সিদ্ধান্ত ল'ব লাগে। কিহে বেছি সহায় কৰিব?",Life-skills education / জীৱন দক্ষতা শিক্ষা,Positive home climate / ইতিবাচক ঘৰুৱা পৰিৱেশ,Anti-bullying policy / উৎপীড়ন-বিৰোধী নীতি,Mentoring / মেণ্টৰিং (পথদৰ্শন),A,[16 Understanding the adolescent learner: family and school] Life-skills education / জীৱন দক্ষতা শিক্ষা,yes
+"Each teacher regularly supports a few adolescents. This is
+প্ৰতিজন শিক্ষকে কেইজনমান কিশোৰক নিয়মিত সহায় কৰে। ই হ'ল",Life-skills education / জীৱন দক্ষতা শিক্ষা,Mentoring / মেণ্টৰিং (পথদৰ্শন),Positive home climate / ইতিবাচক ঘৰুৱা পৰিৱেশ,Anti-bullying policy / উৎপীড়ন-বিৰোধী নীতি,B,[16 Understanding the adolescent learner: family and school] Mentoring / মেণ্টৰিং (পথদৰ্শন),yes
+"Some pupils are repeatedly harassed by seniors. What must the school enforce?
+জ্যেষ্ঠ ছাত্ৰই বাৰে বাৰে হাৰাশাস্তি কৰে। বিদ্যালয়ে কি বলবৎ কৰিব?",Life-skills education / জীৱন দক্ষতা শিক্ষা,Positive home climate / ইতিবাচক ঘৰুৱা পৰিৱেশ,Anti-bullying policy / উৎপীড়ন-বিৰোধী নীতি,Mentoring / মেণ্টৰিং (পথদৰ্শন),C,[16 Understanding the adolescent learner: family and school] Anti-bullying policy / উৎপীড়ন-বিৰোধী নীতি,yes
+"Trust, warmth and clear expectations at home build
+ঘৰত বিশ্বাস, মৰম আৰু স্পষ্ট প্ৰত্যাশাই কি গঢ়ে?",Life-skills education / জীৱন দক্ষতা শিক্ষা,Mentoring / মেণ্টৰিং (পথদৰ্শন),Anti-bullying policy / উৎপীড়ন-বিৰোধী নীতি,Positive home climate / ইতিবাচক ঘৰুৱা পৰিৱেশ,D,[16 Understanding the adolescent learner: family and school] Positive home climate / ইতিবাচক ঘৰুৱা পৰিৱেশ,yes
+"A counsellor first puts the pupil at ease. This step is
+পৰামৰ্শদাতাই প্ৰথমে ছাত্ৰক সহজ কৰি লয়। এই ঢাপ",Rapport building / সুসম্পৰ্ক স্থাপন,Referral / প্ৰেৰণ (ৰেফাৰেল),Follow-up / অনুসৰণ,Rehabilitation / পুনৰ্বাসন,A,"[17 Juvenile delinquency, guidance and counselling] Rapport building / সুসম্পৰ্ক স্থাপন",yes
+"A counsellor checks progress a month after the sessions. This is
+অধিৱেশনৰ এমাহ পিছত অগ্ৰগতি চায়। ই হ'ল",Rehabilitation / পুনৰ্বাসন,Follow-up / অনুসৰণ,Referral / প্ৰেৰণ (ৰেফাৰেল),Rapport building / সুসম্পৰ্ক স্থাপন,B,"[17 Juvenile delinquency, guidance and counselling] Follow-up / অনুসৰণ",yes
+"A problem beyond the teacher's skill is sent to a specialist. This is
+শিক্ষকৰ সাধ্যৰ বাহিৰৰ সমস্যা বিশেষজ্ঞলৈ পঠায়। ই হ'ল",Follow-up / অনুসৰণ,Rapport building / সুসম্পৰ্ক স্থাপন,Referral / প্ৰেৰণ (ৰেফাৰেল),Rehabilitation / পুনৰ্বাসন,C,"[17 Juvenile delinquency, guidance and counselling] Referral / প্ৰেৰণ (ৰেফাৰেল)",yes
+"A young offender is helped to return to school and society. This is
+কিশোৰ অপৰাধীক বিদ্যালয় আৰু সমাজলৈ উভতাই অনা হয়। ই হ'ল",Follow-up / অনুসৰণ,Rapport building / সুসম্পৰ্ক স্থাপন,Referral / প্ৰেৰণ (ৰেফাৰেল),Rehabilitation / পুনৰ্বাসন,D,"[17 Juvenile delinquency, guidance and counselling] Rehabilitation / পুনৰ্বাসন",yes
+"Excess weight limiting a teenager's activity and confidence is called
+অতিৰিক্ত ওজনে কাম আৰু আত্মবিশ্বাস কমালে কোৱা হয়",Obesity / মেদবহুলতা,Internet addiction / ইণ্টাৰনেট আসক্তি,Substance abuse / মাদক দ্ৰব্যৰ অপব্যৱহাৰ,Identity confusion / পৰিচয় বিভ্ৰান্তি,A,[18 Developmental hazards] Obesity / মেদবহুলতা,yes
+"Experimenting with drugs under peer pressure leads to the hazard of
+সমনীয়াৰ চাপত ড্ৰাগছ পৰীক্ষা কৰাই কোন বিপদ আনে?",Identity confusion / পৰিচয় বিভ্ৰান্তি,Substance abuse / মাদক দ্ৰব্যৰ অপব্যৱহাৰ,Obesity / মেদবহুলতা,Internet addiction / ইণ্টাৰনেট আসক্তি,B,[18 Developmental hazards] Substance abuse / মাদক দ্ৰব্যৰ অপব্যৱহাৰ,yes
+"A teenager remains unsure of roles and goals for long. This hazard is
+দীৰ্ঘদিন ভূমিকা আৰু লক্ষ্য লৈ অনিশ্চিত থাকে। ই হ'ল",Substance abuse / মাদক দ্ৰব্যৰ অপব্যৱহাৰ,Internet addiction / ইণ্টাৰনেট আসক্তি,Identity confusion / পৰিচয় বিভ্ৰান্তি,Obesity / মেদবহুলতা,C,[18 Developmental hazards] Identity confusion / পৰিচয় বিভ্ৰান্তি,yes
+"Sleep and study suffer because of uncontrolled screen use. This is
+অনিয়ন্ত্ৰিত স্ক্ৰীনে টোপনি আৰু পঢ়া নষ্ট কৰে। ই হ'ল",Obesity / মেদবহুলতা,Substance abuse / মাদক দ্ৰব্যৰ অপব্যৱহাৰ,Identity confusion / পৰিচয় বিভ্ৰান্তি,Internet addiction / ইণ্টাৰনেট আসক্তি,D,[18 Developmental hazards] Internet addiction / ইণ্টাৰনেট আসক্তি,yes
+"Assertion (A): Activity helps learning. Reason (R): Learners take part with more senses.
+বিবৃতি (A): ক্ৰিয়াই শিকনত সহায় কৰে। যুক্তি (R): শিক্ষাৰ্থীয়ে অধিক ইন্দ্ৰিয়েৰে অংশ লয়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[1 General principles and maxims of teaching] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Every lesson must use only one maxim. Reason (R): Maxims can be combined as needed.
+বিবৃতি (A): প্ৰতিটো পাঠত মাত্ৰ এটা সূত্ৰ ব্যৱহাৰ কৰিব লাগে। যুক্তি (R): প্ৰয়োজন অনুসৰি সূত্ৰ মিলাব পাৰি।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[1 General principles and maxims of teaching] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Technology alone ensures good learning. Reason (R): Pedagogy decides how technology is used.
+বিবৃতি (A): কেৱল প্ৰযুক্তিয়ে ভাল শিকন নিশ্চিত কৰে। যুক্তি (R): প্ৰযুক্তিৰ ব্যৱহাৰ শিক্ষণবিজ্ঞানে নিৰ্ধাৰণ কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[2 Trends in modern teaching-learning process] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Group work can build social skills. Reason (R): Members must communicate and share tasks.
+বিবৃতি (A): দলীয় কামে সামাজিক দক্ষতা গঢ়ে। যুক্তি (R): সদস্যই যোগাযোগ কৰি কাম ভগাব লাগে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[2 Trends in modern teaching-learning process] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Readiness matters in learning. Reason (R): Schools are closed on Sundays.
+বিবৃতি (A): শিকনত প্ৰস্তুতি গুৰুত্বপূৰ্ণ। যুক্তি (R): দেওবাৰে বিদ্যালয় বন্ধ থাকে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",C,"[3 Learning, laws of learning and motivation] A is true, R is false / A শুদ্ধ, R অশুদ্ধ",no
+"Assertion (A): Very high anxiety always improves learning. Reason (R): It can disturb attention and recall.
+বিবৃতি (A): অতি উচ্চ উদ্বেগে সদায় শিকন উন্নত কৰে। যুক্তি (R): ই মনোযোগ আৰু সোঁৱৰণত বাধা দিব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[3 Learning, laws of learning and motivation] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Lecture is useful to introduce a broad topic. Reason (R): It can give an overview in a short time.
+বিবৃতি (A): বহল বিষয় পাতনিত বক্তৃতা উপকাৰী। যুক্তি (R): কম সময়তে আভাস দিব পাৰি।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[4 Teaching methods, techniques, skills, devices and aids] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Demonstration suits dangerous experiments. Reason (R): The teacher can control safety.
+বিবৃতি (A): বিপজ্জনক পৰীক্ষাত প্ৰদৰ্শন উপযুক্ত। যুক্তি (R): শিক্ষকে সুৰক্ষা নিয়ন্ত্ৰণ কৰিব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[4 Teaching methods, techniques, skills, devices and aids] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Objectives should use observable verbs. Reason (R): Observable behaviour can be assessed.
+বিবৃতি (A): উদ্দেশ্যত পৰ্যবেক্ষণযোগ্য ক্ৰিয়াপদ লাগে। যুক্তি (R): পৰ্যবেক্ষণযোগ্য আচৰণ মূল্যায়ন কৰিব পাৰি।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[5 Taxonomy of educational objectives] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): The three domains are completely unrelated. Reason (R): A single task can involve all three.
+বিবৃতি (A): তিনিওটা ক্ষেত্ৰ সম্পূৰ্ণ সম্পৰ্কহীন। যুক্তি (R): এটা কামতে তিনিওটা থাকিব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[5 Taxonomy of educational objectives] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Lesson planning builds a teacher's confidence. Reason (R): The teacher knows the sequence of activities.
+বিবৃতি (A): পাঠ পৰিকল্পনাই শিক্ষকৰ আত্মবিশ্বাস বঢ়ায়। যুক্তি (R): শিক্ষকে কাৰ্যৰ ক্ৰম জানে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[6 Lesson plan and essentials of a good unit] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): An experienced teacher never needs to plan. Reason (R): Every class and topic has its own needs.
+বিবৃতি (A): অভিজ্ঞ শিক্ষকৰ পৰিকল্পনা কেতিয়াও নালাগে। যুক্তি (R): প্ৰতিটো শ্ৰেণী আৰু বিষয়ৰ নিজা প্ৰয়োজন থাকে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[6 Lesson plan and essentials of a good unit] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Educational psychology is an applied field. Reason (R): It applies psychological principles to education.
+বিবৃতি (A): শিক্ষা মনোবিজ্ঞান এটা প্ৰয়োগমূলক ক্ষেত্ৰ। যুক্তি (R): ই মনোবিজ্ঞানৰ নীতি শিক্ষাত প্ৰয়োগ কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[7 Educational psychology: meaning, nature and classroom application] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Introspection is fully objective. Reason (R): It depends on a person's own report.
+বিবৃতি (A): অন্তৰ্দৰ্শন সম্পূৰ্ণ বস্তুনিষ্ঠ। যুক্তি (R): ই ব্যক্তিৰ নিজৰ বিৱৰণৰ ওপৰত নিৰ্ভৰশীল।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[7 Educational psychology: meaning, nature and classroom application] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): A teacher should change activities at times. Reason (R): Attention to one monotonous task tends to fall.
+বিবৃতি (A): শিক্ষকে মাজে মাজে কাৰ্য সলনি কৰা উচিত। যুক্তি (R): একঘেয়েমি কামত মনোযোগ কমে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[8 Attention and interest] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Young children have a very long attention span. Reason (R): They are easily distracted.
+বিবৃতি (A): সৰু শিশুৰ মনোযোগৰ স্থায়িত্ব অতি দীঘল। যুক্তি (R): তেওঁলোক সহজে বিক্ষিপ্ত হয়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[8 Attention and interest] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Schools should provide leadership opportunities. Reason (R): Responsibility helps develop personality.
+বিবৃতি (A): বিদ্যালয়ে নেতৃত্বৰ সুযোগ দিয়া উচিত। যুক্তি (R): দায়িত্বই ব্যক্তিত্ব বিকাশত সহায় কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[9 Personality: role of family and school] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Two children of one family must have identical personalities. Reason (R): Heredity and experiences differ between them.
+বিবৃতি (A): একে পৰিয়ালৰ দুটা শিশুৰ ব্যক্তিত্ব একে হ'ব লাগিব। যুক্তি (R): সিহঁতৰ বংশগতি আৰু অভিজ্ঞতা ভিন্ন হয়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[9 Personality: role of family and school] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Children with disabilities can learn in regular schools. Reason (R): Suitable support and adaptations remove barriers.
+বিবৃতি (A): দিব্যাংগ শিশুৱে সাধাৰণ বিদ্যালয়ত শিকিব পাৰে। যুক্তি (R): উপযুক্ত সহায় আৰু অভিযোজনে বাধা আঁতৰায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[10 Children with special needs] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Gifted children need no attention. Reason (R): Unchallenged pupils may become bored.
+বিবৃতি (A): প্ৰতিভাৱান শিশুক মনোযোগ নালাগে। যুক্তি (R): প্ৰত্যাহ্বান নাপালে আমনি পাব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[10 Children with special needs] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Occasional use of defence mechanisms is common. Reason (R): They protect the person from anxiety for a while.
+বিবৃতি (A): মাজে-সময়ে প্ৰতিৰক্ষা কৌশল ব্যৱহাৰ স্বাভাৱিক। যুক্তি (R): ই সাময়িকভাৱে উদ্বেগৰ পৰা ৰক্ষা কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[11 Mental health, hygiene and adjustment mechanisms] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): School has no role in mental health. Reason (R): Children spend much of their day at school.
+বিবৃতি (A): মানসিক স্বাস্থ্যত বিদ্যালয়ৰ ভূমিকা নাই। যুক্তি (R): শিশুৱে দিনৰ বহু সময় বিদ্যালয়ত কটায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[11 Mental health, hygiene and adjustment mechanisms] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Teaching should vary for different learners. Reason (R): Learners differ in ability, interest and pace.
+বিবৃতি (A): ভিন্ন শিক্ষাৰ্থীৰ বাবে শিক্ষণ ভিন্ন হ'ব লাগে। যুক্তি (R): ক্ষমতা, আগ্ৰহ আৰু গতি ভিন্ন।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[12 Intelligence, individual differences and creativity] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Intelligence and achievement are exactly the same. Reason (R): Achievement also depends on effort and opportunity.
+বিবৃতি (A): বুদ্ধি আৰু কৃতিত্ব একেবাৰে একে। যুক্তি (R): কৃতিত্ব চেষ্টা আৰু সুযোগৰ ওপৰতো নিৰ্ভৰ কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[12 Intelligence, individual differences and creativity] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Adolescence needs special educational care. Reason (R): It brings major changes in body and mind.
+বিবৃতি (A): কৈশোৰত বিশেষ শৈক্ষিক যত্ন লাগে। যুক্তি (R): ই শৰীৰ আৰু মনত ডাঙৰ পৰিৱৰ্তন আনে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[13 Significance of adolescence] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Adolescence begins at the same age for everyone. Reason (R): The onset of puberty varies.
+বিবৃতি (A): সকলোৰে কৈশোৰ একে বয়সতে আৰম্ভ হয়। যুক্তি (R): বয়ঃসন্ধিৰ আৰম্ভণি ভিন্ন।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[13 Significance of adolescence] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Adolescents often question adult values. Reason (R): Their reasoning is becoming more abstract and critical.
+বিবৃতি (A): কিশোৰে প্ৰায়ে ডাঙৰৰ মূল্যবোধক প্ৰশ্ন কৰে। যুক্তি (R): সিহঁতৰ যুক্তি বিমূৰ্ত আৰু বিচাৰশীল হয়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[14 Physical, intellectual, social, emotional and moral development of adolescents] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Physical growth has no effect on emotions. Reason (R): Bodily changes can make adolescents self-conscious.
+বিবৃতি (A): শাৰীৰিক বৃদ্ধিৰ আৱেগত প্ৰভাৱ নাই। যুক্তি (R): শাৰীৰিক পৰিৱৰ্তনে আত্মসচেতন কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[14 Physical, intellectual, social, emotional and moral development of adolescents] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Emotional problems can lower achievement. Reason (R): They disturb concentration.
+বিবৃতি (A): আৱেগিক সমস্যাই কৃতিত্ব কমাব পাৰে। যুক্তি (R): ই একাগ্ৰতাত বাধা দিয়ে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[15 Emotional problems in the classroom] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): A quiet pupil never needs help. Reason (R): Distress may not be shown openly.
+বিবৃতি (A): নীৰৱ ছাত্ৰক কেতিয়াও সহায় নালাগে। যুক্তি (R): দুখ প্ৰকাশ্যে দেখা নাযাব পাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[15 Emotional problems in the classroom] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Teachers should know pupils' home background. Reason (R): It can explain some classroom behaviour.
+বিবৃতি (A): শিক্ষকে ছাত্ৰৰ ঘৰুৱা পটভূমি জনা উচিত। যুক্তি (R): ই কিছুমান শ্ৰেণী আচৰণ বুজায়।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[16 Understanding the adolescent learner: family and school] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Peers have no influence on adolescents. Reason (R): Adolescents seek acceptance in groups.
+বিবৃতি (A): কিশোৰৰ ওপৰত সমনীয়াৰ প্ৰভাৱ নাই। যুক্তি (R): কিশোৰে দলত গ্ৰহণযোগ্যতা বিচাৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[16 Understanding the adolescent learner: family and school] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Delinquent children should be reformed, not merely punished. Reason (R): Children have a strong capacity to change.
+বিবৃতি (A): অপৰাধী শিশুক কেৱল শাস্তি নহয়, সংশোধন লাগে। যুক্তি (R): শিশুৰ পৰিৱৰ্তনৰ প্ৰবল ক্ষমতা থাকে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[17 Juvenile delinquency, guidance and counselling] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Guidance is needed only after failure. Reason (R): Guidance also has a preventive purpose.
+বিবৃতি (A): কেৱল বিফলতাৰ পিছতহে পথ-প্ৰদৰ্শন লাগে। যুক্তি (R): পথ-প্ৰদৰ্শনৰ প্ৰতিৰোধমূলক উদ্দেশ্যও আছে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[17 Juvenile delinquency, guidance and counselling] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
+"Assertion (A): Poor health can hamper development. Reason (R): It limits energy and participation.
+বিবৃতি (A): দুৰ্বল স্বাস্থ্যই বিকাশত বাধা দিব পাৰে। যুক্তি (R): ই শক্তি আৰু অংশগ্ৰহণ সীমিত কৰে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",A,"[18 Developmental hazards] Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে",no
+"Assertion (A): Parental rejection is harmless. Reason (R): Children need affection for security.
+বিবৃতি (A): অভিভাৱকৰ প্ৰত্যাখ্যান ক্ষতিকৰ নহয়। যুক্তি (R): নিৰাপত্তাৰ বাবে শিশুক মৰম লাগে।","Both true, and R explains A / দুয়োটা শুদ্ধ, আৰু R য়ে A ক ব্যাখ্যা কৰে","Both true, but R does not explain A / দুয়োটা শুদ্ধ, কিন্তু R য়ে A ক ব্যাখ্যা নকৰে","A is true, R is false / A শুদ্ধ, R অশুদ্ধ","A is false, R is true / A অশুদ্ধ, R শুদ্ধ",D,"[18 Developmental hazards] A is false, R is true / A অশুদ্ধ, R শুদ্ধ",no
