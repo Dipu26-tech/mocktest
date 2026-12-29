@@ -1,0 +1,801 @@
+﻿question,A,B,C,D,answer,explanation,shuffle
+"[Ch 01: Set Theory & Venn Diagrams] If A = {1, 2, 3, 4}, how many total subsets does A have?
+A = {1, 2, 3, 4} হ’লে A ৰ মুঠ উপসংহতি (Subsets) কেইটা?",8,12,15,16,D,Normal: Number of elements n(A) = 4. Formula for total subsets = 2ⁿ = 2⁴ = 2×2×2×2 = 16. (Remember: empty set ∅ and A itself are included.) ⚡ Shortcut: Count elements (4) → raise 2 to power 4 → 16.,yes
+"[Ch 01: Set Theory & Venn Diagrams] How many PROPER subsets does the set B = {a, e, i, o, u} have?
+B = {a, e, i, o, u} সংহতিটোৰ প্ৰকৃত উপসংহতি (Proper Subsets) কেইটা?",30,31,32,25,B,"Normal: n(B) = 5. Total subsets = 2⁵ = 32. Proper subsets exclude the set B itself, so 32 − 1 = 31. ⚡ Shortcut: Always use 2ⁿ − 1 for proper subsets.",yes
+"[Ch 01: Set Theory & Venn Diagrams] If a set has 64 subsets in total, how many elements does it contain?
+এটা সংহতিৰ মুঠ উপসংহতি ৬৪ টা হ’লে তাত কেইটা মৌল (Elements) আছে?",5,6,7,8,B,"Normal: 2ⁿ = 64 = 2⁶ ⇒ n = 6 elements. ⚡ Shortcut: Double 2 repeatedly: 2, 4, 8, 16, 32, 64 (6 steps → 6).",yes
+"[Ch 01: Set Theory & Venn Diagrams] Which of the following is a NULL (Empty) set?
+তলৰ কোনটো এটা ৰিক্ত সংহতি (Empty / Null Set)?",{0},{∅},{x ∈ N : 1 < x < 2},{x ∈ Z : x² = 4},C,"Normal: There is NO natural number (N = 1, 2, 3...) strictly between 1 and 2, so it is empty (∅). Note: {0} has 1 element (0) and {∅} has 1 element (∅), so neither is empty! ⚡ Shortcut: {0} and {∅} are singleton sets, NOT empty.",yes
+"[Ch 01: Set Theory & Venn Diagrams] What is the cardinality of the power set P(∅)?
+ৰিক্ত সংহতিৰ সূচক সংহতি P(∅) ৰ মৌল সংখ্যা কিমান?",0,1,2,Infinite,B,"Normal: n(∅) = 0 ⇒ n(P(∅)) = 2⁰ = 1. (Because P(∅) = {∅}, which contains 1 element.) ⚡ Shortcut: 2⁰ = 1 always.",yes
+"[Ch 01: Set Theory & Venn Diagrams] If n(A) = 20, n(B) = 15, and n(A ∩ B) = 7, find n(A ∪ B).
+n(A) = 20, n(B) = 15 আৰু n(A ∩ B) = 7 হ’লে n(A ∪ B) কিমান?",28,35,42,22,A,Normal: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 20 + 15 − 7 = 28. ⚡ Shortcut: Add both sets (35) and subtract the common overlap (7) → 28.,yes
+"[Ch 01: Set Theory & Venn Diagrams] If n(A) = 32, n(B) = 24, and n(A ∪ B) = 46, find n(A ∩ B).
+n(A) = 32, n(B) = 24 আৰু n(A ∪ B) = 46 হ’লে n(A ∩ B) কিমান?",8,10,12,14,B,Normal: n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 32 + 24 − 46 = 56 − 46 = 10. ⚡ Shortcut: Overlap = (Sum) − (Union) = 56 − 46 = 10.,yes
+"[Ch 01: Set Theory & Venn Diagrams] In a class of 60 students, 35 like Maths, 30 like Science, and 15 like both. How many like ONLY Maths?
+৬০ জন ছাত্ৰৰ ভিতৰত ৩৫ জনে গণিত, ৩০ জনে বিজ্ঞান আৰু ১৫ জনে দুয়োটা ভাল পায়। কেৱল গণিত ভাল পোৱা কেইজন?",15,20,25,35,B,Normal: Only Maths = n(M) − n(M ∩ S) = 35 − 15 = 20. (Notice: Total 60 is extra info here — don't get confused!) ⚡ Shortcut: Total Maths − Both = 35 − 15 = 20.,yes
+"[Ch 01: Set Theory & Venn Diagrams] In a group of 70 people, 40 drink tea, 35 drink coffee, and 15 drink both. How many drink NEITHER?
+৭০ জন মানুহৰ ভিতৰত ৪০ জনে চাহ, ৩৫ জনে কফি আৰু ১৫ জনে দুয়োটা খায়। কোনোটো নোখোৱা মানুহ কেইজন?",5,10,15,20,B,Normal: At least one = n(T ∪ C) = 40 + 35 − 15 = 60. Neither = Total − n(T ∪ C) = 70 − 60 = 10. ⚡ Shortcut: 70 − (40 + 35 − 15) = 10.,yes
+"[Ch 01: Set Theory & Venn Diagrams] According to De Morgan's Law, (A ∪ B)' is equal to:
+ডি মৰ্গানৰ সূত্ৰ অনুসৰি (A ∪ B)' কাৰ সমান?",A' ∪ B',A' ∩ B',A − B,A ∩ B,B,Normal: Complement of a union equals intersection of complements: (A ∪ B)' = A' ∩ B'. ⚡ Shortcut: Break the bar/prime and FLIP the sign (∪ ↔ ∩).,yes
+"[Ch 01: Set Theory & Venn Diagrams] If A = {1, 2, 3, 4} and B = {3, 4, 5, 6}, find A − B.
+A = {1, 2, 3, 4} আৰু B = {3, 4, 5, 6} হ’লে A − B কিমান?","{1, 2}","{5, 6}","{3, 4}","{1, 2, 5, 6}",A,"Normal: A − B contains elements that are in A but NOT in B. Remove common elements {3, 4} from A → {1, 2}. ⚡ Shortcut: Cross out B's elements from A.",yes
+"[Ch 01: Set Theory & Venn Diagrams] For A = {1, 2, 3} and B = {2, 3, 4}, find the symmetric difference A Δ B.
+A = {1, 2, 3} আৰু B = {2, 3, 4} হ’লে সমমিত পাৰ্থক্য A Δ B কিমান?","{2, 3}","{1, 4}","{1, 2, 3, 4}",∅,B,"Normal: A Δ B = (A − B) ∪ (B − A) = {1} ∪ {4} = {1, 4}. ⚡ Shortcut: Keep all elements EXCEPT the common ones ({2, 3}).",yes
+"[Ch 01: Set Theory & Venn Diagrams] Two sets A and B are called DISJOINT sets if:
+A আৰু B সংহতি দুটাক অসংলগ্ন (Disjoint) সংহতি বোলা হয় যদি:",A ∪ B = ∅,A ∩ B = ∅,A = B,A ⊂ B,B,"Normal: Disjoint sets share NO common element, meaning their intersection is empty: A ∩ B = ∅. ⚡ Shortcut: No overlap ⇒ intersection = ∅.",yes
+"[Ch 01: Set Theory & Venn Diagrams] If A and B are disjoint sets with n(A) = 12 and n(B) = 18, find n(A ∪ B).
+A আৰু B অসংলগ্ন সংহতি, n(A)=12, n(B)=18 হ’লে n(A ∪ B) কিমান?",6,18,30,0,C,"Normal: Since disjoint, n(A ∩ B) = 0. So n(A ∪ B) = 12 + 18 − 0 = 30. ⚡ Shortcut: For disjoint sets, simply add!",yes
+"[Ch 01: Set Theory & Venn Diagrams] If n(A) = 3 and n(B) = 4, how many elements are in the Cartesian product A × B?
+n(A) = 3 আৰু n(B) = 4 হ’লে কাৰ্টীছিয়ান পূৰণফল A × B ৰ মৌল সংখ্যা কিমান?",7,12,64,81,B,Normal: n(A × B) = n(A) × n(B) = 3 × 4 = 12 ordered pairs. ⚡ Shortcut: Multiply the two counts.,yes
+"[Ch 01: Set Theory & Venn Diagrams] If A ⊂ B (A is a subset of B), then A ∩ B equals:
+A ⊂ B হ’লে A ∩ B কাৰ সমান?",A,B,∅,U,A,"Normal: Every element of A is already inside B, so the common part (intersection) is the smaller set A. (And A ∪ B = B!) ⚡ Shortcut: ∩ picks smaller set (A); ∪ picks bigger set (B).",yes
+"[Ch 01: Set Theory & Venn Diagrams] If U = {1,2,3,4,5,6,7,8} and A = {2,4,6,8}, find the complement A'.
+U = {1..8} আৰু A = {2,4,6,8} হ’লে পূৰক সংহতি A' কিমান?","{2,4,6,8}","{1,3,5,7}","{1,2,3,4}",∅,B,"Normal: A' = U − A = all elements in U that are NOT in A = {1, 3, 5, 7}. ⚡ Shortcut: Remove evens from 1..8 → odds {1,3,5,7}.",yes
+"[Ch 01: Set Theory & Venn Diagrams] What is (A')' (complement of the complement of A)?
+(A')' ৰ মান কাৰ সমান?",A',∅,U,A,D,Normal: Taking complement twice cancels out and returns the original set A. ⚡ Shortcut: Double negation cancels → A.,yes
+"[Ch 01: Set Theory & Venn Diagrams] In a survey of 100 people, 60% read Newspaper A, 50% read Newspaper B, and 10% read neither. What % read BOTH?
+১০০ জনৰ ভিতৰত ৬০% ই A কাকত, ৫০% ই B কাকত আৰু ১০% ই কোনোটো নপঢ়ে। দুয়োটা পঢ়া শতকৰা হাৰ কিমান?",10%,15%,20%,25%,C,Normal: At least one = 100% − 10% = 90%. Both = A + B − Union = 60% + 50% − 90% = 20%. ⚡ Shortcut: (60+50) − (100−10) = 110 − 90 = 20%.,yes
+"[Ch 01: Set Theory & Venn Diagrams] In an exam, 70% passed in English, 65% passed in Maths, and 27% failed in BOTH. What % passed in BOTH?
+পৰীক্ষাত ৭০% ইংৰাজীত পাছ, ৬৫% গণিতত পাছ আৰু ২৭% দুয়োটাতে ফেল। দুয়োটাতে পাছ কৰা কিমান %?",52%,60%,62%,68%,C,Normal: At least one passed = 100% − 27% = 73%. Both passed = 70% + 65% − 73% = 135% − 73% = 62%. ⚡ Shortcut: Add all three & subtract 100%: 70+65+27−100 = 62%!,yes
+"[Ch 01: Set Theory & Venn Diagrams] The minimum possible value of n(A ∪ B) when n(A) = 15 and n(B) = 25 is:
+n(A)=15 আৰু n(B)=25 হ’লে n(A ∪ B) ৰ সৰ্বনিম্ন মান কিমান?",10,15,25,40,C,"Normal: Union is smallest when the smaller set A fits completely inside B (A ⊂ B). Then n(A ∪ B) = n(B) = 25. ⚡ Shortcut: Min(Union) = max(n(A), n(B)) = 25; Max(Union) = 15+25 = 40.",yes
+"[Ch 01: Set Theory & Venn Diagrams] The maximum possible value of n(A ∩ B) when n(A) = 18 and n(B) = 12 is:
+n(A)=18 আৰু n(B)=12 হ’লে n(A ∩ B) ৰ সৰ্বোচ্চ মান কিমান?",6,12,18,30,B,"Normal: Intersection is largest when the smaller set B is completely inside A. Then n(A ∩ B) = 12. ⚡ Shortcut: Max(Intersection) = min(n(A), n(B)) = 12.",yes
+"[Ch 01: Set Theory & Venn Diagrams] A set of all elements in A and B, counted only once, is represented in a Venn diagram by:
+A আৰু B ৰ সকলো মৌল থকা অংশটোক ভেন চিত্ৰত কিহেৰে বুজায়?",A ∩ B,A ∪ B,A − B,A',B,Normal: Shading both circles completely represents the Union (A ∪ B). ⚡ Shortcut: Both circles shaded = A ∪ B; middle lens only = A ∩ B.,yes
+"[Ch 01: Set Theory & Venn Diagrams] How many elements does A ∪ B have if A = {letters in 'ASSAM'} and B = {letters in 'MATHS'}?
+A = 'ASSAM' ৰ বৰ্ণ আৰু B = 'MATHS' ৰ বৰ্ণ হ’লে n(A ∪ B) কিমান?",5,6,7,10,A,"Normal: Sets ignore duplicate letters! A = {A, S, M}, B = {M, A, T, H, S}. So A ∪ B = {A, S, M, T, H} → 5 elements. ⚡ Shortcut: Always remove repeated letters first!",yes
+"[Ch 01: Set Theory & Venn Diagrams] In a 3-set formula, n(A ∪ B ∪ C) = n(A)+n(B)+n(C) − n(A∩B) − n(B∩C) − n(C∩A) + ___?
+৩-সংহতিৰ সূত্ৰত শেষৰ যোগ পদটো কি?",n(A ∩ B ∩ C),2 n(A ∩ B ∩ C),3 n(A ∩ B ∩ C),0,A,"Normal: By Inclusion-Exclusion Principle, we add singles, subtract pairwise overlaps, and ADD back the triple overlap n(A ∩ B ∩ C) once. ⚡ Shortcut: + Singles − Doubles + Triple.",yes
+"[Ch 01: Set Theory & Venn Diagrams] If n(A) = 10, n(B) = 12, n(C) = 15, pairwise overlaps are 4, 5, 6, and triple overlap is 2, find n(A ∪ B ∪ C).
+n(A)=10, n(B)=12, n(C)=15, দুটা-কৈ মিল ৪,৫,৬ আৰু তিনিওটাৰ মিল ২ হ’লে n(A∪B∪C):",22,24,26,28,B,Normal: (10+12+15) − (4+5+6) + 2 = 37 − 15 + 2 = 24. ⚡ Shortcut: 37 − 15 + 2 = 24.,yes
+"[Ch 01: Set Theory & Venn Diagrams] Which set is represented by the open interval (2, 5)?
+মুক্ত অন্তৰাল (2, 5) এ কোনটো সংহতি বুজায়?",{x : 2 ≤ x ≤ 5},{x : 2 < x < 5},{x : 2 ≤ x < 5},"{2, 5}",B,"Normal: Round brackets ( ) mean endpoints are NOT included (<), while square brackets [ ] mean included (≤). ⚡ Shortcut: ( ) = open (<); [ ] = closed (≤).",yes
+"[Ch 01: Set Theory & Venn Diagrams] If X = {multiples of 2} and Y = {multiples of 3} up to 30, how many elements are in X ∩ Y?
+১ৰ পৰা ৩০ লৈ ২ ৰ গুণিতক X আৰু ৩ ৰ গুণিতক Y হ’লে n(X ∩ Y) কিমান?",4,5,6,10,B,"Normal: X ∩ Y = multiples of LCM(2, 3) = 6 up to 30 = {6, 12, 18, 24, 30} → 5 elements. ⚡ Shortcut: ⌊30 / 6⌋ = 5!",yes
+"[Ch 01: Set Theory & Venn Diagrams] If n(U) = 50, n(A) = 28, n(B) = 22, and n(A ∩ B) = 10, find n(A' ∩ B').
+n(U)=50, n(A)=28, n(B)=22, n(A∩B)=10 হ’লে n(A' ∩ B') কিমান?",0,5,10,15,C,"Normal: By De Morgan's Law, n(A' ∩ B') = n((A ∪ B)') = n(U) − n(A ∪ B). Here n(A ∪ B) = 28 + 22 − 10 = 40. So 50 − 40 = 10. ⚡ Shortcut: Total − Union = 50 − 40 = 10.",yes
+"[Ch 01: Set Theory & Venn Diagrams] Two finite sets have m and n elements. If the total number of subsets of the first is 56 more than the second, find m and n.
+দুটা সংহতিৰ উপসংহতিৰ পাৰ্থক্য ৫৬ হ’লে মৌলৰ সংখ্যা (m, n) কিমান?","m=6, n=3","m=5, n=3","m=6, n=4","m=7, n=3",A,"Normal: 2ᵐ − 2ⁿ = 56 ⇒ 64 − 8 = 56 ⇒ 2⁶ − 2³ = 56 ⇒ m = 6, n = 3. ⚡ Shortcut: Check powers of 2: 64 − 8 = 56 → (6, 3)!",yes
+"[Ch 02: Quadratic Equations] Which of the following is a quadratic equation?
+তলৰ কোনটো এটা দ্বিঘাত সমীকৰণ?",x² + 2x = x² + 5,x(x + 3) = 10,x³ − x = 0,2x + 3 = 7,B,"Normal: x(x + 3) = 10 ⇒ x² + 3x − 10 = 0 (degree 2). In option A, x² cancels out! ⚡ Shortcut: Highest power MUST remain 2 after simplifying.",yes
+"[Ch 02: Quadratic Equations] For the quadratic equation 3x² − 6x + 2 = 0, what is the discriminant D?
+3x² − 6x + 2 = 0 সমীকৰণটোৰ নিশ্চায়ক D কিমান?",12,24,36,48,A,"Normal: a = 3, b = −6, c = 2. D = b² − 4ac = (−6)² − 4(3)(2) = 36 − 24 = 12. ⚡ Shortcut: 36 − 24 = 12.",yes
+"[Ch 02: Quadratic Equations] If the discriminant D < 0, the roots of the quadratic equation are:
+নিশ্চায়ক D < 0 হ’লে সমীকৰণটোৰ মূলবোৰ কেনেকুৱা হ’ব?",Real & equal,Real & distinct,No real roots (Imaginary),Always zero,C,Normal: D > 0 ⇒ real & distinct; D = 0 ⇒ real & equal; D < 0 ⇒ no real roots (imaginary). ⚡ Shortcut: Negative under √ is not real!,yes
+"[Ch 02: Quadratic Equations] Find the sum of the roots of 2x² − 7x + 5 = 0.
+2x² − 7x + 5 = 0 ৰ মূল দুটাৰ যোগফল কিমান?",−7/2,7/2,5/2,−5/2,B,Normal: α + β = −b/a = −(−7)/2 = 7/2. ⚡ Shortcut: Flip middle sign and divide by a → +7/2.,yes
+"[Ch 02: Quadratic Equations] Find the product of the roots of 3x² + 5x − 9 = 0.
+3x² + 5x − 9 = 0 ৰ মূল দুটাৰ পূৰণফল কিমান?",3,−3,5/3,−5/3,B,Normal: αβ = c/a = −9/3 = −3. ⚡ Shortcut: Keep c's sign and divide by a → −3.,yes
+"[Ch 02: Quadratic Equations] The roots of the equation x² − 7x + 12 = 0 are:
+x² − 7x + 12 = 0 সমীকৰণটোৰ মূল দুটা কিমান?","3, 4","−3, −4","−3, 4","2, 6",A,"Normal: x² − 3x − 4x + 12 = 0 ⇒ (x−3)(x−4) = 0 ⇒ x = 3, 4. ⚡ Sign Trick: Equation signs (−, +) ⇒ both roots positive (+3, +4).",yes
+"[Ch 02: Quadratic Equations] The roots of x² + 5x + 6 = 0 are:
+x² + 5x + 6 = 0 ৰ মূল দুটা কিমান?","2, 3","−2, −3","−2, 3","2, −3",B,"Normal: (x + 2)(x + 3) = 0 ⇒ x = −2, −3. ⚡ Sign Trick: Signs (+, +) ⇒ both roots negative (−2, −3).",yes
+"[Ch 02: Quadratic Equations] The roots of x² − x − 12 = 0 are:
+x² − x − 12 = 0 ৰ মূল দুটা কিমান?","4, −3","−4, 3","4, 3","−4, −3",A,"Normal: (x − 4)(x + 3) = 0 ⇒ x = 4, −3. ⚡ Sign Trick: Signs (−, −) ⇒ bigger positive (+4), smaller negative (−3).",yes
+"[Ch 02: Quadratic Equations] If 2 is a root of x² + kx − 6 = 0, find k.
+x² + kx − 6 = 0 ৰ এটা মূল 2 হ’লে k কিমান?",−1,1,2,−2,B,Normal: Put x = 2 ⇒ 4 + 2k − 6 = 0 ⇒ 2k = 2 ⇒ k = 1. ⚡ Shortcut: Other root = −6/2 = −3; sum = 2−3 = −1 = −k ⇒ k = 1.,yes
+"[Ch 02: Quadratic Equations] Find k so that kx² − 6x + 9 = 0 has real and equal roots.
+kx² − 6x + 9 = 0 ৰ মূল বাস্তৱ আৰু সমান হ’লে k কিমান?",0,1,2,3,B,Normal: D = 0 ⇒ (−6)² − 4(k)(9) = 0 ⇒ 36 − 36k = 0 ⇒ k = 1. ⚡ Shortcut: b² = 4ac ⇒ 36 = 36k ⇒ k = 1.,yes
+"[Ch 02: Quadratic Equations] For what values of k does x² + kx + 16 = 0 have equal roots?
+x² + kx + 16 = 0 ৰ মূল সমান হ’লে k ৰ মান কিমান?",±4,±6,±8,±16,C,Normal: k² − 4(1)(16) = 0 ⇒ k² = 64 ⇒ k = ±8. ⚡ Shortcut: 2√(ac) = ±2×4 = ±8.,yes
+"[Ch 02: Quadratic Equations] Form the quadratic equation whose roots are 3 and −5.
+যাৰ মূল 3 আৰু −5, সেই দ্বিঘাত সমীকৰণটো কি?",x² + 2x − 15 = 0,x² − 2x − 15 = 0,x² + 8x + 15 = 0,x² − 8x − 15 = 0,A,"Normal: S = 3 + (−5) = −2, P = 3(−5) = −15. Eq: x² − Sx + P = 0 ⇒ x² + 2x − 15 = 0. ⚡ Shortcut: Flip sum sign (+2x) & keep product (−15).",yes
+"[Ch 02: Quadratic Equations] For ax² + bx + c = 0, the condition for one root to be the reciprocal of the other is:
+ax² + bx + c = 0 ৰ মূল দুটা পৰস্পৰৰ ব্যস্তানুপাতী হ’লে চৰ্ত কি?",a = b,b = c,a = c,a = −c,C,Normal: Product α × (1/α) = 1 ⇒ c/a = 1 ⇒ a = c. ⚡ Shortcut: Reciprocal roots ⇒ FIRST = LAST (a = c)!,yes
+"[Ch 02: Quadratic Equations] Condition for the two roots of ax² + bx + c = 0 to be equal in magnitude and opposite in sign:
+মূল দুটা মানত সমান কিন্তু বিপৰীত চিনৰ হ’লে চৰ্ত কি?",a = 0,b = 0,c = 0,a = c,B,Normal: α + (−α) = 0 ⇒ −b/a = 0 ⇒ b = 0. ⚡ Shortcut: Opposite roots ⇒ MIDDLE term = 0 (b = 0)!,yes
+"[Ch 02: Quadratic Equations] The nature of the roots of x² + 4x + 5 = 0 is:
+x² + 4x + 5 = 0 ৰ মূলবোৰৰ প্ৰকৃতি কি?",Real & equal,Real & distinct,No real roots,Rational,C,Normal: D = 4² − 4(1)(5) = 16 − 20 = −4 < 0 ⇒ No real roots. ⚡ Shortcut: D = −4 < 0 ⇒ Imaginary.,yes
+"[Ch 02: Quadratic Equations] If α, β are roots of x² − 5x + 6 = 0, find α² + β².
+x² − 5x + 6 = 0 ৰ মূল α, β হ’লে α² + β² কিমান?",11,13,19,25,B,"Normal: α + β = 5, αβ = 6. α² + β² = (α+β)² − 2αβ = 25 − 12 = 13. ⚡ Shortcut: Roots are 2 & 3 ⇒ 4 + 9 = 13!",yes
+"[Ch 02: Quadratic Equations] If α, β are roots of x² − 5x + 6 = 0, find 1/α + 1/β.
+x² − 5x + 6 = 0 ৰ মূল α, β হ’লে 1/α + 1/β কিমান?",5/6,6/5,−5/6,1/6,A,Normal: (α + β)/(αβ) = (−b/a)/(c/a) = −b/c = 5/6. ⚡ Shortcut: Directly use −b / c = 5/6!,yes
+"[Ch 02: Quadratic Equations] If α, β are roots of 2x² − 8x + 3 = 0, find (α − β)².
+2x² − 8x + 3 = 0 ৰ মূল α, β হ’লে (α − β)² কিমান?",6,8,10,12,C,"Normal: α+β = 4, αβ = 3/2. (α−β)² = (α+β)² − 4αβ = 16 − 6 = 10. ⚡ Shortcut: D / a² = (64 − 24)/4 = 10!",yes
+"[Ch 02: Quadratic Equations] The product of two consecutive positive integers is 72. Find the smaller integer.
+দুটা ক্ৰমিক ধনাত্মক অখণ্ড সংখ্যাৰ পূৰণফল ৭২। সৰু সংখ্যাটো কিমান?",6,7,8,9,C,Normal: x(x+1) = 72 ⇒ x² + x − 72 = 0 ⇒ (x+9)(x−8) = 0 ⇒ x = 8. ⚡ Shortcut: 8 × 9 = 72 ⇒ smaller = 8!,yes
+"[Ch 02: Quadratic Equations] The sum of a number and its reciprocal is 10/3. Find the number.
+এটা সংখ্যা আৰু তাৰ ব্যস্তানুপাতৰ যোগফল 10/3 হ’লে সংখ্যাটো কিমান?",2,3,4,5,B,Normal: x + 1/x = 10/3 ⇒ 3x² − 10x + 3 = 0 ⇒ x = 3 or 1/3. ⚡ Shortcut: 3 + 1/3 = 10/3 ⇒ directly 3!,yes
+"[Ch 02: Quadratic Equations] If one root of 3x² − 8x + k = 0 is 7 times the other, find k.
+3x² − 8x + k = 0 ৰ এটা মূল আনটোৰ ৭ গুণ হ’লে k কিমান?",7/3,8/3,1,3,A,"Normal: α + 7α = 8α = 8/3 ⇒ α = 1/3. Product = 7α² = 7/9 = k/3 ⇒ k = 7/3. ⚡ Shortcut: Ratio 1:7, sum 8 ⇒ roots 1/3 & 7/3 ⇒ k = 3×(7/9) = 7/3.",yes
+"[Ch 02: Quadratic Equations] For a quadratic polynomial p(x) = ax² + bx + c, its graph is a:
+দ্বিঘাত বহুপদ ax² + bx + c ৰ লেখ (Graph) কেনেকুৱা?",Straight line,Circle,Parabola,Hyperbola,C,"Normal: Graph of a quadratic is always a parabola (opens upward if a > 0, downward if a < 0). ⚡ Shortcut: Quadratic = Parabola.",yes
+"[Ch 02: Quadratic Equations] What is the maximum number of real roots a quadratic equation can have?
+এটা দ্বিঘাত সমীকৰণৰ সৰ্বাধিক কেইটা বাস্তৱ মূল থাকিব পাৰে?",1,2,3,Infinite,B,Normal: A degree-n polynomial has at most n real roots. For n = 2 ⇒ at most 2 real roots. ⚡ Shortcut: Degree = max roots = 2.,yes
+"[Ch 02: Quadratic Equations] Solve: x² − 16 = 0.
+সমাধান কৰা: x² − 16 = 0।",4 only,−4 only,±4,±8,C,Normal: x² = 16 ⇒ x = ±√16 = ±4. (Never forget the minus root!) ⚡ Shortcut: Always ±4.,yes
+"[Ch 02: Quadratic Equations] Find the positive root of √(x² + 9) = 5.
+√(x² + 9) = 5 ৰ ধনাত্মক মূল কিমান?",2,3,4,5,C,"Normal: Square both sides: x² + 9 = 25 ⇒ x² = 16 ⇒ x = +4. ⚡ Shortcut: Triplet (3, 4, 5) ⇒ 4!",yes
+"[Ch 02: Quadratic Equations] If (x − 2)² = 9, find the values of x.
+(x − 2)² = 9 হ’লে x ৰ মান কিমান?","5, −1","5, 1","−5, 1","3, −3",A,"Normal: x − 2 = ±3 ⇒ x = 2 + 3 = 5 OR x = 2 − 3 = −1. ⚡ Shortcut: 2 ± 3 → 5, −1.",yes
+"[Ch 02: Quadratic Equations] If the roots of x² + px + q = 0 are 0 and 5, then p and q are:
+x² + px + q = 0 ৰ মূল 0 আৰু 5 হ’লে (p, q) কিমান?","p=5, q=0","p=−5, q=0","p=0, q=5","p=−5, q=5",B,Normal: Sum = 5 = −p ⇒ p = −5. Product = 0 = q. ⚡ Shortcut: One root 0 ⇒ constant q = 0 always!,yes
+"[Ch 02: Quadratic Equations] Area of a rectangle is 60 m² and its length is 4 m more than its breadth. Find the breadth.
+আয়তক্ষেত্ৰৰ কালি ৬০ বৰ্গ মিঃ আৰু দৈৰ্ঘ্য প্ৰস্থতকৈ ৪ মিঃ বেছি। প্ৰস্থ কিমান?",4 m,5 m,6 m,10 m,C,Normal: b(b + 4) = 60 ⇒ b² + 4b − 60 = 0 ⇒ (b+10)(b−6) = 0 ⇒ b = 6 m. ⚡ Shortcut: Factor 60 with gap 4: 6 × 10 = 60 ⇒ breadth = 6!,yes
+"[Ch 02: Quadratic Equations] The minimum value of x² − 4x + 7 is:
+x² − 4x + 7 ৰ সৰ্বনিম্ন (Minimum) মান কিমান?",1,2,3,7,C,"Normal: Complete square: (x − 2)² + 3. Since (x−2)² ≥ 0, minimum value = 3 (at x = 2). ⚡ Shortcut: Minimum at x = −b/2a = 2 ⇒ 4 − 8 + 7 = 3!",yes
+"[Ch 02: Quadratic Equations] If 1 + √2 is one root of a quadratic with rational coefficients, what is the other root?
+পৰিমেয় সহগযুক্ত দ্বিঘাত সমীকৰণৰ এটা মূল 1 + √2 হ’লে আনটো মূল কি?",1 + √2,1 − √2,−1 + √2,−1 − √2,B,"Normal: Irrational roots always occur in conjugate pairs: if a + √b is a root, then a − √b is the other root. ⚡ Shortcut: Flip the sign before √ → 1 − √2!",yes
+"[2025 P1 Q60 • REAL PYQ] Two vessels contain milk:water in ratios 4:1 and 3:2. In what ratio must they be mixed to get 5:3?
+দুটা পাত্ৰত গাখীৰ:পানী ৪:১ আৰু ৩:২। কি অনুপাতত মিহলালে ৫:৩ হ’ব?",1 : 3,2 : 5,3 : 7,1 : 7,D,"Normal: Milk fractions are 4/5, 3/5, mean 5/8. Alligation: (5/8 − 3/5) : (4/5 − 5/8) = (1/40) : (7/40) = 1 : 7. ⚡ Shortcut: Multiply all by LCM 40 → 32, 24, mean 25 ⇒ |24−25| : |32−25| = 1 : 7. Official Key: (D).",yes
+"[2025 P2 Q103 • REAL PYQ] Two candles of equal height burn completely in 8 hrs and 10 hrs. After how many hours is their height ratio 5 : 6?
+সমান উচ্চতাৰ দুডাল মমবাতি ৮ ঘঃ আৰু ১০ ঘঃত গলে। কেই ঘঃ পিছত উচ্চতাৰ অনুপাত ৫:৬ হ’ব?",2 hours,3 hours,4 hours,5 hours,C,Normal: (1 − t/8) / (1 − t/10) = 5/6 ⇒ 6(8−t)/8 = 5(10−t)/10 ⇒ 3(8−t) = 2(10−t) ⇒ 24−3t = 20−2t ⇒ t = 4 hrs. ⚡ Shortcut: Plug t = 4: (1−4/8):(1−4/10) = (1/2):(3/5) = 5:6! Official Key: (C).,yes
+"[Ch 03: Ratio, Proportion & Variation] If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.
+A : B = 2 : 3 আৰু B : C = 4 : 5 হ’লে A : B : C কিমান?",2 : 3 : 5,8 : 12 : 15,4 : 6 : 15,6 : 9 : 15,B,"Normal: Make B equal (LCM of 3, 4 = 12): A:B = 8:12, B:C = 12:15 ⇒ 8:12:15. ⚡ Neighbor-Fill: 2:3:(3) & (4):4:5 → multiply down → 8 : 12 : 15!",yes
+"[Ch 03: Ratio, Proportion & Variation] If A : B = 3 : 4 and B : C = 8 : 9, find A : C.
+A : B = 3 : 4 আৰু B : C = 8 : 9 হ’লে A : C কিমান?",1 : 3,2 : 3,3 : 4,4 : 9,B,Normal: A/C = (A/B) × (B/C) = (3/4) × (8/9) = 24/36 = 2 : 3. ⚡ Shortcut: Multiply fractions directly and cancel!,yes
+"[Ch 03: Ratio, Proportion & Variation] Find the fourth proportional to 4, 9, and 12.
+4, 9 আৰু 12 ৰ চতুৰ্থ সমানুপাতী কিমান?",18,24,27,36,C,Normal: 4/9 = 12/x ⇒ x = (9 × 12)/4 = 27. ⚡ Shortcut: 4th proportional = (b × c) / a = 108 / 4 = 27.,yes
+"[Ch 03: Ratio, Proportion & Variation] Find the third proportional to 6 and 12.
+6 আৰু 12 ৰ তৃতীয় সমানুপাতী কিমান?",18,20,24,36,C,Normal: 6/12 = 12/x ⇒ x = 144/6 = 24. ⚡ Shortcut: 3rd proportional = b² / a = 144 / 6 = 24.,yes
+"[Ch 03: Ratio, Proportion & Variation] Find the mean proportional between 9 and 25.
+9 আৰু 25 ৰ মধ্য সমানুপাতী কিমান?",12,15,17,21,B,Normal: x = √(9 × 25) = 3 × 5 = 15. ⚡ Shortcut: Take square roots separately: 3 × 5 = 15!,yes
+"[Ch 03: Ratio, Proportion & Variation] Divide ₹600 between A and B in the ratio 2 : 3. Find B's share.
+₹৬০০ ক A আৰু B ৰ মাজত ২ : ৩ অনুপাতত ভগালে B ৰ অংশ কিমান?",₹240,₹300,₹360,₹400,C,Normal: Total parts = 2 + 3 = 5. B = (3/5) × 600 = ₹360. ⚡ Shortcut: 1 part = 600/5 = 120 ⇒ B = 3 × 120 = ₹360.,yes
+"[Ch 03: Ratio, Proportion & Variation] If 2A = 3B = 4C, find A : B : C.
+2A = 3B = 4C হ’লে A : B : C কিমান?",2 : 3 : 4,4 : 3 : 2,6 : 4 : 3,3 : 4 : 6,C,"Normal: Divide by LCM(2,3,4) = 12 ⇒ A/6 = B/4 = C/3 ⇒ 6 : 4 : 3. ⚡ Cover-Up Trick: Cover 2 → 3×4=12; cover 3 → 2×4=8; cover 4 → 2×3=6 → simplify 6 : 4 : 3!",yes
+"[Ch 03: Ratio, Proportion & Variation] If a : b = 3 : 4, find (5a + 2b) : (5a − 2b).
+a : b = 3 : 4 হ’লে (5a + 2b) : (5a − 2b) কিমান?",23 : 7,7 : 23,15 : 8,17 : 7,A,"Normal: Substitute a = 3, b = 4 directly: (15 + 8) : (15 − 8) = 23 : 7. ⚡ Shortcut: Plug ratio numbers directly!",yes
+"[Ch 03: Ratio, Proportion & Variation] Two numbers are in the ratio 3 : 5 and their sum is 96. Find the larger number.
+দুটা সংখ্যাৰ অনুপাত ৩ : ৫ আৰু যোগফল ৯৬ হ’লে ডাঙৰ সংখ্যাটো কিমান?",36,48,60,72,C,Normal: 8 parts = 96 ⇒ 1 part = 12 ⇒ Larger = 5 × 12 = 60. ⚡ Shortcut: 96/8 = 12 ⇒ 5×12 = 60.,yes
+"[Ch 03: Ratio, Proportion & Variation] Two numbers are in the ratio 4 : 7 and their difference is 27. Find the smaller number.
+দুটা সংখ্যাৰ অনুপাত ৪ : ৭ আৰু পাৰ্থক্য ২৭ হ’লে সৰু সংখ্যাটো কিমান?",27,36,45,63,B,Normal: 7 − 4 = 3 parts = 27 ⇒ 1 part = 9 ⇒ Smaller = 4 × 9 = 36. ⚡ Shortcut: 27/3 = 9 ⇒ 4×9 = 36.,yes
+"[Ch 03: Ratio, Proportion & Variation] A bag has ₹1, 50p, and 25p coins in ratio 2 : 3 : 4 worth ₹180. How many 50p coins are there?
+মোনা এটাত ₹1, 50p আৰু 25p মুদ্ৰা ২:৩:৪ অনুপাতত মুঠ ₹১৮০ আছে। ৫০ পইচাৰ মুদ্ৰা কেইটা?",60,90,120,150,C,Normal: Value of 1 set = 2(1) + 3(0.5) + 4(0.25) = 2 + 1.5 + 1 = ₹4.50. Sets = 180/4.5 = 40. 50p coins = 3 × 40 = 120. ⚡ Shortcut: Convert to rupees first → 180/4.5 = 40 sets → 120 coins!,yes
+"[Ch 03: Ratio, Proportion & Variation] Ages of A and B are in ratio 3 : 4. After 6 years the ratio becomes 4 : 5. Find A's present age.
+A আৰু B ৰ বয়সৰ অনুপাত ৩ : ৪। ৬ বছৰ পিছত ৪ : ৫ হ’লে A ৰ বৰ্তমান বয়স কিমান?",12 yrs,15 yrs,18 yrs,24 yrs,C,"Normal: Ratio gap jumps +1 on both (3→4, 4→5), so 1 part = 6 years! Present age of A = 3 × 6 = 18 years. ⚡ Shortcut: Equal gap (+1) = 6 yrs ⇒ A = 3×6 = 18!",yes
+"[Ch 03: Ratio, Proportion & Variation] If x varies directly as y, and x = 12 when y = 4, find x when y = 7.
+x, y ৰ সৰল বিচৰণত (x ∝ y), x=12 হ’লে y=4। y=7 হ’লে x কিমান?",18,21,24,28,B,Normal: x/y = 12/4 = 3 (constant k). So x = 3 × 7 = 21. ⚡ Shortcut: k = 3 ⇒ 3 × 7 = 21!,yes
+"[Ch 03: Ratio, Proportion & Variation] If x varies inversely as y, and x = 10 when y = 6, find x when y = 12.
+x, y ৰ ব্যস্ত বিচৰণত (x ∝ 1/y), x=10 হ’লে y=6। y=12 হ’লে x কিমান?",4,5,8,20,B,Normal: x·y = 10 × 6 = 60 (constant). So x = 60 / 12 = 5. ⚡ Shortcut: y doubled ⇒ x halves: 10/2 = 5!,yes
+"[Ch 03: Ratio, Proportion & Variation] If 15 workers complete a job in 12 days, how many days will 20 workers take?
+১৫ জন শ্ৰমিকে ১২ দিনত কাম এটা কৰে। ২০ জন শ্ৰমিকে কেইদিনত কৰিব?",6 days,8 days,9 days,10 days,C,Normal: Inverse variation ⇒ 15 × 12 = 20 × d ⇒ d = 180 / 20 = 9 days. ⚡ Shortcut: M₁D₁ = M₂D₂ ⇒ 180/20 = 9!,yes
+"[Ch 03: Ratio, Proportion & Variation] What number must be added to each of 7 and 13 so the ratio becomes 2 : 3?
+7 আৰু 13 ৰ প্ৰতিটোৰ লগত কিমান যোগ কৰিলে অনুপাত 2 : 3 হ’ব?",3,4,5,6,C,Normal: (7+x)/(13+x) = 2/3 ⇒ 21+3x = 26+2x ⇒ x = 5. ⚡ Shortcut: Test x=5: 12/18 = 2/3!,yes
+"[Ch 03: Ratio, Proportion & Variation] The duplicate ratio of 3 : 5 is:
+3 : 5 ৰ দ্বিগুণ অনুপাত (Duplicate Ratio) কিমান?",6 : 10,9 : 25,27 : 125,√3 : √5,B,Normal: Duplicate ratio of a : b = a² : b² = 9 : 25. ⚡ Shortcut: Duplicate = square both!,yes
+"[Ch 03: Ratio, Proportion & Variation] The sub-duplicate ratio of 16 : 49 is:
+16 : 49 ৰ উপ-দ্বিগুণ অনুপাত (Sub-duplicate Ratio) কিমান?",4 : 7,8 : 24.5,2 : 7,256 : 2401,A,Normal: Sub-duplicate ratio = √a : √b = √16 : √49 = 4 : 7. ⚡ Shortcut: Take square roots!,yes
+"[Ch 03: Ratio, Proportion & Variation] The triplicate ratio of 2 : 3 is:
+2 : 3 ৰ ত্ৰিগুণ অনুপাত (Triplicate Ratio) কিমান?",4 : 9,6 : 9,8 : 27,16 : 81,C,Normal: Triplicate ratio = a³ : b³ = 2³ : 3³ = 8 : 27. ⚡ Shortcut: Cube both!,yes
+"[Ch 03: Ratio, Proportion & Variation] The compound ratio of 2 : 3 and 4 : 5 is:
+2 : 3 আৰু 4 : 5 ৰ যৌগিক অনুপাত (Compound Ratio) কিমান?",6 : 8,8 : 15,10 : 12,2 : 5,B,Normal: Multiply antecedents & consequents: (2×4) : (3×5) = 8 : 15. ⚡ Shortcut: Top×Top : Bottom×Bottom!,yes
+"[Ch 03: Ratio, Proportion & Variation] If (x + y) : (x − y) = 5 : 1, find x : y.
+(x + y) : (x − y) = 5 : 1 হ’লে x : y কিমান?",2 : 3,3 : 2,5 : 1,4 : 1,B,Normal: Componendo-Dividendo: x/y = (5+1)/(5−1) = 6/4 = 3 : 2. ⚡ Shortcut: (Sum + Diff) : (Sum − Diff) = 6 : 4 = 3 : 2!,yes
+"[Ch 03: Ratio, Proportion & Variation] Simplify the ratio 1.5 hours : 45 minutes.
+সৰল কৰা: 1.5 ঘণ্টা : 45 মিনিট।",1 : 2,2 : 1,3 : 1,1 : 3,B,Normal: Convert to same unit! 1.5 hrs = 90 min. Ratio = 90 : 45 = 2 : 1. ⚡ Trap: Always make units identical first!,yes
+"[Ch 03: Ratio, Proportion & Variation] In a 40 L mixture, milk : water = 3 : 1. How much water must be added to make the ratio 2 : 1?
+৪০ লিঃ মিশ্ৰণত গাখীৰ:পানী = ৩:১। কিমান পানী মিহলালে অনুপাত ২:১ হ’ব?",5 L,8 L,10 L,12 L,A,"Normal: Milk = 30 L, Water = 10 L. Milk stays 30 L! For 2:1, water must be 15 L. Water to add = 15 − 10 = 5 L. ⚡ Shortcut: Fix constant milk (30 L) → 2 parts = 30 ⇒ 1 part = 15 ⇒ add 5 L!",yes
+"[Ch 03: Ratio, Proportion & Variation] Which ratio is GREATER: 5 : 7 or 7 : 9?
+কোনটো অনুপাত ডাঙৰ: 5 : 7 নে 7 : 9?",5 : 7,7 : 9,Both equal,Cannot say,B,"Normal: Cross multiply: 5×9 = 45 vs 7×7 = 49. Since 49 > 45, 7 : 9 is greater! ⚡ Shortcut: Cross-multiply up!",yes
+"[Ch 03: Ratio, Proportion & Variation] If A/3 = B/4 = C/5, find (A + B + C) / C.
+A/3 = B/4 = C/5 হ’লে (A + B + C) / C কিমান?",2,2.4,3,12,B,"Normal: Let A=3, B=4, C=5 ⇒ (3+4+5)/5 = 12/5 = 2.4. ⚡ Shortcut: Plug denominators directly!",yes
+"[Ch 03: Ratio, Proportion & Variation] If ₹900 is divided between A and B in the ratio 1/2 : 1/4, find B's share.
+₹৯০০ ক 1/2 : 1/4 অনুপাতত ভগালে দ্বিতীয় অংশটো কিমান?",₹200,₹300,₹450,₹600,B,Normal: Simplify 1/2 : 1/4 by multiplying by 4 → 2 : 1. Second share = (1/3) × 900 = ₹300. ⚡ Shortcut: Multiply fraction ratio by LCM first!,yes
+"[Ch 03: Ratio, Proportion & Variation] If x ∝ y² and x = 8 when y = 2, find x when y = 3.
+x ∝ y², x=8 হ’লে y=2। y=3 হ’লে x কিমান?",12,16,18,24,C,"Normal: x = k·y² ⇒ 8 = 4k ⇒ k = 2. When y = 3, x = 2 × 9 = 18. ⚡ Shortcut: k = 8/4 = 2 ⇒ 2×9 = 18!",yes
+"[Ch 03: Ratio, Proportion & Variation] Incomes of A and B are in ratio 3 : 2 and expenditures are 5 : 3. Each saves ₹1,000. Find A's income.
+A আৰু B ৰ আয় ৩:২, খৰচ ৫:৩ আৰু প্ৰত্যেকৰে সঞ্চয় ₹১,০০০। A ৰ আয় কিমান?","₹4,000","₹5,000","₹6,000","₹8,000",C,"Normal: (3x − 1000)/(2x − 1000) = 5/3 ⇒ 9x−3000 = 10x−5000 ⇒ x = 2000. A's income = 3 × 2000 = ₹6,000. ⚡ Cross-Product: |9−10| = 1 part = |5000−3000| = 2000 ⇒ A = 3×2000 = ₹6,000!",yes
+"[Ch 04: Circle Theorems & Tangents] In a circle with centre O, if the inscribed angle ∠ACB = 42°, find the central angle ∠AOB.
+O কেন্দ্ৰীয় বৃত্তত ∠ACB = 42° হ’লে কেন্দ্ৰীয় কোণ ∠AOB কিমান?",42°,64°,84°,96°,C,"Normal: By the Central Angle Theorem, angle at the centre is double the angle at the circumference subtended by the same arc: ∠AOB = 2 × 42° = 84°. ⚡ Shortcut: Centre = 2 × Boundary!",yes
+"[Ch 04: Circle Theorems & Tangents] If the central angle ∠AOB = 130° in a circle, find the angle ∠ACB on the major arc.
+বৃত্ত এটাত কেন্দ্ৰীয় কোণ ∠AOB = 130° হ’লে মেজৰ চাপৰ ওপৰত থকা ∠ACB কিমান?",50°,65°,75°,260°,B,Normal: ∠ACB = (1/2) × ∠AOB = 130° / 2 = 65°. ⚡ Shortcut: Boundary = Centre / 2!,yes
+"[Ch 04: Circle Theorems & Tangents] The angle subtended by a diameter at any point on the circle (angle in a semicircle) is:
+বৃত্তৰ ব্যাসে পৰিধিৰ যিকোনো বিন্দুত উৎপন্ন কৰা কোণ (অৰ্ধবৃত্তস্থ কোণ) কিমান?",45°,60°,90°,180°,C,"Normal: Central angle of a diameter is 180°, so inscribed angle = 180° / 2 = 90°. ⚡ Shortcut: Always a right angle (90°)!",yes
+"[Ch 04: Circle Theorems & Tangents] Angles ∠ACB and ∠ADB lie in the same segment of a circle on chord AB. If ∠ADB = 38°, find ∠ACB.
+একে বৃত্তাংশত থকা ∠ACB আৰু ∠ADB ৰ ভিতৰত ∠ADB = 38° হ’লে ∠ACB কিমান?",19°,38°,52°,76°,B,Normal: Angles in the same segment of a circle are equal. Therefore ∠ACB = ∠ADB = 38°. ⚡ Shortcut: Same base arc → Equal angles!,yes
+"[Ch 04: Circle Theorems & Tangents] ABCD is a cyclic quadrilateral. If ∠A = 72°, find ∠C.
+ABCD এটা চক্ৰীয় চতুৰ্ভুজ। ∠A = 72° হ’লে ∠C কিমান?",72°,98°,108°,118°,C,Normal: Opposite angles of a cyclic quadrilateral are supplementary (sum = 180°). So ∠C = 180° − 72° = 108°. ⚡ Shortcut: Opposite sum = 180°!,yes
+"[Ch 04: Circle Theorems & Tangents] In a cyclic quadrilateral ABCD, side BC is extended to E. If ∠A = 68°, find the exterior angle ∠DCE.
+চক্ৰীয় চতুৰ্ভুজ ABCD ৰ BC বাহু E লৈ বঢ়োৱা হ’ল। ∠A = 68° হ’লে বহিঃস্থ কোণ ∠DCE কিমান?",68°,92°,112°,136°,A,"Normal: ∠C = 180° − 68° = 112°, so exterior ∠DCE = 180° − 112° = 68°. ⚡ Shortcut: Exterior angle of a cyclic quad = interior opposite angle (68°)!",yes
+"[Ch 04: Circle Theorems & Tangents] A circle has radius 5 cm. Find the perpendicular distance from the centre to a chord of length 8 cm.
+ব্যাসাৰ্ধ 5 cm হোৱা বৃত্ত এটাত 8 cm দৈৰ্ঘ্যৰ জ্যা এডালৰ কেন্দ্ৰৰ পৰা লম্ব দূৰত্ব কিমান?",2 cm,3 cm,4 cm,6 cm,B,Normal: Perpendicular from centre bisects the chord → half-chord = 4 cm. By Pythagoras: d = √(5² − 4²) = √(25 − 16) = 3 cm. ⚡ Shortcut: 3-4-5 Pythagorean triplet!,yes
+"[Ch 04: Circle Theorems & Tangents] In a circle of radius 13 cm, a chord is 5 cm from the centre. Find the total length of the chord.
+ব্যাসাৰ্ধ 13 cm হোৱা বৃত্তত কেন্দ্ৰৰ পৰা 5 cm দূৰত্বত থকা জ্যাডালৰ মুঠ দৈৰ্ঘ্য কিমান?",12 cm,18 cm,24 cm,26 cm,C,Normal: Half-chord = √(13² − 5²) = √(169 − 25) = √144 = 12 cm. Full chord = 2 × 12 = 24 cm. ⚡ Shortcut: 5-12-13 triplet → double 12 = 24!,yes
+"[Ch 04: Circle Theorems & Tangents] In a circle, two chords AB and CD are equal in length. If AB is 6 cm from the centre, how far is CD from the centre?
+বৃত্ত এটাত AB = CD দুডাল জ্যা। AB কেন্দ্ৰৰ পৰা 6 cm দূৰৈত হ’লে CD কিমান দূৰৈত থাকিব?",3 cm,6 cm,9 cm,12 cm,B,Normal: Equal chords of a circle are equidistant from the centre. So distance of CD = 6 cm. ⚡ Shortcut: Equal chords ↔ Equal distance!,yes
+"[Ch 04: Circle Theorems & Tangents] What is the angle between a radius OP and the tangent PT at the point of contact P?
+স্পৰ্শবিন্দু P ত ব্যাসাৰ্ধ OP আৰু স্পৰ্শক PT ৰ মাজৰ কোণ কিমান?",45°,60°,90°,180°,C,"Normal: A tangent to a circle is always perpendicular to the radius through the point of contact, so ∠OPT = 90°. ⚡ Shortcut: Radius ⊥ Tangent = 90°!",yes
+"[Ch 04: Circle Theorems & Tangents] From a point P, 13 cm from the centre O of a circle of radius 5 cm, find the length of tangent PT.
+কেন্দ্ৰ O ৰ পৰা 13 cm দূৰৈৰ P বিন্দুৰ পৰা 5 cm ব্যাসাৰ্ধৰ বৃত্তলৈ টনা স্পৰ্শক PT ৰ দৈৰ্ঘ্য কিমান?",8 cm,10 cm,12 cm,15 cm,C,"Normal: In right-angled △OPT, PT = √(OP² − OT²) = √(13² − 5²) = √144 = 12 cm. ⚡ Shortcut: 5-12-13 triplet → PT = 12!",yes
+"[Ch 04: Circle Theorems & Tangents] PA and PB are two tangents drawn from an external point P to a circle. If PA = 9 cm, find PB.
+বহিস্থ বিন্দু P ৰ পৰা বৃত্তলৈ টনা দুডাল স্পৰ্শক PA আৰু PB। PA = 9 cm হ’লে PB কিমান?",4.5 cm,9 cm,18 cm,Cannot say,B,Normal: Lengths of tangents drawn from an external point to a circle are always equal (PA = PB). So PB = 9 cm. ⚡ Shortcut: Same external point → Equal tangents!,yes
+"[Ch 04: Circle Theorems & Tangents] PA and PB are tangents from P to a circle with centre O. If ∠APB = 70°, find ∠AOB.
+O কেন্দ্ৰীয় বৃত্তত PA আৰু PB স্পৰ্শক। ∠APB = 70° হ’লে ∠AOB কিমান?",70°,100°,110°,140°,C,"Normal: In quadrilateral OAPB, ∠OAP = ∠OBP = 90°, so ∠APB + ∠AOB = 180° ⇒ ∠AOB = 180° − 70° = 110°. ⚡ Shortcut: Tangent angle + Central angle = 180°!",yes
+"[Ch 04: Circle Theorems & Tangents] Tangents PA and PB incline at 60° to each other from external point P. Find ∠AOP.
+P বিন্দুৰ পৰা টনা স্পৰ্শক PA আৰু PB ৰ মাজৰ কোণ 60° হ’লে ∠AOP কিমান?",30°,45°,60°,90°,C,"Normal: OP bisects ∠APB, so ∠APO = 60°/2 = 30°. In right △OAP (∠OAP = 90°), ∠AOP = 90° − 30° = 60°. ⚡ Shortcut: ∠AOP = 90° − (∠APB / 2)!",yes
+"[Ch 04: Circle Theorems & Tangents] PA and PB are tangents from P to a circle with centre O. If ∠AOB = 120°, find ∠OAB.
+O কেন্দ্ৰীয় বৃত্তত PA, PB স্পৰ্শক। ∠AOB = 120° হ’লে ∠OAB কিমান?",30°,45°,60°,75°,A,Normal: △OAB is isosceles because OA = OB (radii). So ∠OAB = ∠OBA = (180° − 120°) / 2 = 30°. ⚡ Shortcut: (180° − central angle) / 2!,yes
+"[Ch 04: Circle Theorems & Tangents] A chord AB makes an angle of 55° with the tangent AT at point A. Find ∠ACB in the alternate segment.
+জ্যা AB য়ে স্পৰ্শক AT ৰ লগত 55° কোণ কৰিলে একান্তৰ বৃত্তাংশত থকা ∠ACB কিমান?",35°,55°,110°,125°,B,"Normal: By the Alternate Segment Theorem, the angle between a chord and tangent equals the angle in the alternate segment. So ∠ACB = 55°. ⚡ Shortcut: Alternate segment angles are equal!",yes
+"[Ch 04: Circle Theorems & Tangents] Chords AB and CD intersect internally at P. If PA = 4 cm, PB = 9 cm, and PC = 6 cm, find PD.
+জ্যা AB আৰু CD বৃত্তৰ ভিতৰত P ত কটা-কটি কৰে। PA=4, PB=9, PC=6 হ’লে PD কিমান?",4 cm,5 cm,6 cm,8 cm,C,Normal: Intersecting Chords Theorem: PA × PB = PC × PD ⇒ 4 × 9 = 6 × PD ⇒ PD = 36 / 6 = 6 cm. ⚡ Shortcut: PA·PB = PC·PD!,yes
+"[Ch 04: Circle Theorems & Tangents] Secants PAB and PCD intersect externally at P. If PA = 3 cm, AB = 9 cm, and PC = 4 cm, find CD.
+ছেদক PAB আৰু PCD বাহিৰত P ত মিলিত হয়। PA=3, AB=9, PC=4 হ’লে CD কিমান?",3 cm,5 cm,6 cm,9 cm,B,"Normal: PB = PA + AB = 3 + 9 = 12 cm. By theorem: PA × PB = PC × PD ⇒ 3 × 12 = 4 × PD ⇒ PD = 9 cm. So CD = PD − PC = 9 − 4 = 5 cm. ⚡ Trap: Always multiply PA by FULL PB, not AB!",yes
+"[Ch 04: Circle Theorems & Tangents] Tangent PT and secant PAB are drawn from external point P. If PA = 4 cm and AB = 5 cm, find PT.
+বহিস্থ P বিন্দুৰ পৰা স্পৰ্শক PT আৰু ছেদক PAB টনা হ’ল। PA=4 cm, AB=5 cm হ’লে PT কিমান?",4.5 cm,5 cm,6 cm,9 cm,C,Normal: PB = PA + AB = 4 + 5 = 9 cm. Tangent-Secant Theorem: PT² = PA × PB = 4 × 9 = 36 ⇒ PT = 6 cm. ⚡ Shortcut: PT = √(PA × PB)!,yes
+"[Ch 04: Circle Theorems & Tangents] Two circles of radii 9 cm and 4 cm touch externally. Find the length of their direct common tangent.
+9 cm আৰু 4 cm ব্যাসাৰ্ধৰ দুটা বৃত্তই বাহিৰৰ পৰা স্পৰ্শ কৰিলে সৰল উমৈহতীয়া স্পৰ্শকৰ দৈৰ্ঘ্য কিমান?",6 cm,10 cm,12 cm,13 cm,C,"Normal: When two circles touch externally, direct common tangent = 2√(R × r) = 2√(9 × 4) = 2 × 6 = 12 cm. ⚡ Shortcut: Touch externally ⇒ DCT = 2√(Rr)!",yes
+"[Ch 04: Circle Theorems & Tangents] Two circles of radii 8 cm and 5 cm touch externally. Find the distance between their centres.
+8 cm আৰু 5 cm ব্যাসাৰ্ধৰ দুটা বৃত্তই বাহিৰৰ পৰা স্পৰ্শ কৰিলে কেন্দ্ৰ দুটাৰ মাজৰ দূৰত্ব কিমান?",3 cm,10 cm,13 cm,40 cm,C,Normal: External touch ⇒ distance between centres = R + r = 8 + 5 = 13 cm. ⚡ Shortcut: External = ADD!,yes
+"[Ch 04: Circle Theorems & Tangents] Two circles of radii 10 cm and 4 cm touch internally. Find the distance between their centres.
+10 cm আৰু 4 cm ব্যাসাৰ্ধৰ দুটা বৃত্তই ভিতৰৰ পৰা স্পৰ্শ কৰিলে কেন্দ্ৰ দুটাৰ মাজৰ দূৰত্ব কিমান?",4 cm,6 cm,7 cm,14 cm,B,Normal: Internal touch ⇒ distance between centres = R − r = 10 − 4 = 6 cm. ⚡ Shortcut: Internal = SUBTRACT!,yes
+"[Ch 04: Circle Theorems & Tangents] How many common tangents can be drawn to two circles that do NOT touch or intersect each other (outside each other)?
+পৰস্পৰক স্পৰ্শ বা ছেদ নকৰা (বাহিৰত থকা) দুটা বৃত্তৰ মুঠ উমৈহতীয়া স্পৰ্শক কেইডাল?",1,2,3,4,D,"Normal: Two separate circles have 2 direct + 2 transverse = 4 common tangents. ⚡ Memory Aid: Disjoint = 4, External touch = 3, Intersect = 2, Internal touch = 1, Concentric = 0!",yes
+"[Ch 04: Circle Theorems & Tangents] How many common tangents do two circles touching externally have?
+বাহিৰৰ পৰা স্পৰ্শ কৰা দুটা বৃত্তৰ মুঠ উমৈহতীয়া স্পৰ্শক কেইডাল?",1,2,3,4,C,Normal: Two circles touching externally have 2 direct + 1 transverse (at point of contact) = 3 common tangents. ⚡ Shortcut: External touch → 3!,yes
+"[Ch 04: Circle Theorems & Tangents] How many common tangents can be drawn to two intersecting circles?
+পৰস্পৰক ছেদ কৰা দুটা বৃত্তৰ মুঠ উমৈহতীয়া স্পৰ্শক কেইডাল?",0,1,2,3,C,Normal: Intersecting circles have only 2 direct common tangents (no transverse tangents). ⚡ Shortcut: Intersecting → 2!,yes
+"[Ch 04: Circle Theorems & Tangents] How many common tangents do two circles touching internally have?
+ভিতৰৰ পৰা স্পৰ্শ কৰা দুটা বৃত্তৰ মুঠ উমৈহতীয়া স্পৰ্শক কেইডাল?",0,1,2,3,B,Normal: Only 1 common tangent can be drawn at the single point of internal contact. ⚡ Shortcut: Internal touch → 1!,yes
+"[Ch 04: Circle Theorems & Tangents] A cyclic parallelogram is always a:
+এটা চক্ৰীয় সামান্তৰিক সদায় এটা:",Rhombus (ৰম্বাছ),Rectangle (আয়তক্ষেত্ৰ),Trapezium (ট্ৰেপিজিয়াম),Kite,B,"Normal: Opposite angles of a parallelogram are equal (∠A = ∠C). Being cyclic, ∠A + ∠C = 180° ⇒ each angle = 90°, which makes it a Rectangle! ⚡ Shortcut: Cyclic Parallelogram = Rectangle!",yes
+"[Ch 04: Circle Theorems & Tangents] A cyclic rhombus is always a:
+এটা চক্ৰীয় ৰম্বাছ সদায় এটা:",Rectangle (আয়তক্ষেত্ৰ),Square (বৰ্গক্ষেত্ৰ),Triangle (ত্ৰিভুজ),Pentagon,B,"Normal: A rhombus has all 4 sides equal. Being cyclic forces opposite equal angles to sum to 180°, so every angle = 90° → Square! ⚡ Shortcut: Cyclic Rhombus = Square!",yes
+"[Ch 04: Circle Theorems & Tangents] How many tangents can be drawn to a circle from a point lying outside the circle?
+বৃত্তৰ বাহিৰত থকা এটা বিন্দুৰ পৰা বৃত্তটোলৈ সৰ্বাধিক কেইডাল স্পৰ্শক টানিব পাৰি?",0,1,2,Infinite,C,"Normal: Exactly 2 tangents can be drawn from an external point (1 from a point on the circle, 0 from inside). ⚡ Shortcut: Outside = 2, On = 1, Inside = 0!",yes
+"[Ch 04: Circle Theorems & Tangents] Two parallel chords of lengths 16 cm and 12 cm lie on opposite sides of the centre of a circle of radius 10 cm. Find the distance between them.
+10 cm ব্যাসাৰ্ধৰ বৃত্তত কেন্দ্ৰৰ বিপৰীত দিশত থকা 16 cm আৰু 12 cm দৈৰ্ঘ্যৰ সমান্তৰাল জ্যা দুডালৰ মাজৰ দূৰত্ব কিমান?",2 cm,10 cm,14 cm,20 cm,C,"Normal: For 16 cm chord (half=8): d₁ = √(10² − 8²) = 6 cm. For 12 cm chord (half=6): d₂ = √(10² − 6²) = 8 cm. Opposite sides ⇒ distance = 6 + 8 = 14 cm. ⚡ Shortcut: Opposite = ADD (6+8=14), Same side = SUBTRACT (8−6=2)!",yes
+"[Ch 05: Similar Triangles & Pythagoras] In △ABC, DE ∥ BC with D on AB and E on AC. If AD = 2 cm, DB = 3 cm, and AE = 4 cm, find EC.
+△ABC ত DE ∥ BC। AD=2 cm, DB=3 cm আৰু AE=4 cm হ’লে EC কিমান?",5 cm,6 cm,8 cm,9 cm,B,"Normal: By BPT (Thales Theorem), AD/DB = AE/EC ⇒ 2/3 = 4/EC ⇒ EC = (3 × 4)/2 = 6 cm. ⚡ Shortcut: AE is 2× AD, so EC = 2× DB = 6 cm!",yes
+"[Ch 05: Similar Triangles & Pythagoras] In △ABC, DE ∥ BC. If AD = 3 cm, DB = 6 cm, and BC = 12 cm, find DE.
+△ABC ত DE ∥ BC। AD=3 cm, DB=6 cm আৰু BC=12 cm হ’লে DE কিমান?",3 cm,4 cm,6 cm,8 cm,B,"Normal: AB = AD + DB = 3 + 6 = 9 cm. Since △ADE ~ △ABC, DE/BC = AD/AB ⇒ DE/12 = 3/9 = 1/3 ⇒ DE = 4 cm. ⚡ Trap: Always use FULL side AB, not DB!",yes
+"[Ch 05: Similar Triangles & Pythagoras] If the ratio of corresponding sides of two similar triangles is 2 : 3, find the ratio of their perimeters.
+দুটা সদৃশ ত্ৰিভুজৰ অনুৰূপ বাহুৰ অনুপাত 2 : 3 হ’লে সিহঁতৰ পৰিসীমাৰ অনুপাত কিমান?",2 : 3,4 : 9,√2 : √3,8 : 27,A,"Normal: Perimeter ratio equals side ratio = 2 : 3. ⚡ Shortcut: Length, Perimeter, Altitude, Median — all have the SAME ratio!",yes
+"[Ch 05: Similar Triangles & Pythagoras] If the ratio of corresponding sides of two similar triangles is 3 : 5, find the ratio of their areas.
+দুটা সদৃশ ত্ৰিভুজৰ অনুৰূপ বাহুৰ অনুপাত 3 : 5 হ’লে সিহঁতৰ কালিৰ অনুপাত কিমান?",3 : 5,6 : 10,9 : 25,27 : 125,C,Normal: Area ratio = (side ratio)² = 3² : 5² = 9 : 25. ⚡ Shortcut: Area = Square the side ratio!,yes
+"[Ch 05: Similar Triangles & Pythagoras] The areas of two similar triangles are in the ratio 16 : 49. Find the ratio of their corresponding sides.
+দুটা সদৃশ ত্ৰিভুজৰ কালিৰ অনুপাত 16 : 49 হ’লে বাহুৰ অনুপাত কিমান?",2 : 7,4 : 7,8 : 24.5,16 : 49,B,Normal: Side ratio = √(16 : 49) = 4 : 7. ⚡ Shortcut: Side = Square root of area ratio!,yes
+"[Ch 05: Similar Triangles & Pythagoras] If the areas of two similar triangles are 36 cm² and 25 cm², find the ratio of their corresponding altitudes.
+দুটা সদৃশ ত্ৰিভুজৰ কালি 36 cm² আৰু 25 cm² হ’লে উচ্চতাৰ অনুপাত কিমান?",6 : 5,5 : 6,12 : 10,36 : 25,A,Normal: Altitude ratio = side ratio = √(36/25) = 6 : 5. ⚡ Shortcut: Square root gives altitude/median/perimeter ratio!,yes
+"[Ch 05: Similar Triangles & Pythagoras] If △ABC ~ △DEF, AB = 4 cm, DE = 6 cm, and BC = 8 cm, find EF.
+△ABC ~ △DEF ত AB=4 cm, DE=6 cm আৰু BC=8 cm হ’লে EF কিমান?",10 cm,12 cm,14 cm,16 cm,B,"Normal: AB/DE = BC/EF ⇒ 4/6 = 8/EF ⇒ EF = (8 × 6)/4 = 12 cm. ⚡ Shortcut: BC is 2× AB, so EF = 2× DE = 12 cm!",yes
+"[Ch 05: Similar Triangles & Pythagoras] Which of the following is NOT a valid similarity criterion for two triangles?
+তলৰ কোনটো দুটা ত্ৰিভুজ সদৃশ হোৱাৰ চৰ্ত নহয়?",AA (কোন-কোন),SSS (বাহু-বাহু-বাহু),SAS (বাহু-কোণ-বাহু),SSA (বাহু-বাহু-কোণ),D,"Normal: Valid similarity criteria are AA/AAA, SSS, and SAS (included angle). SSA is NOT valid. ⚡ Shortcut: Angle must be BETWEEN the two sides (SAS)!",yes
+"[Ch 05: Similar Triangles & Pythagoras] If △ABC ~ △PQR, ∠A = 50°, and ∠B = 60°, find ∠R.
+△ABC ~ △PQR ত ∠A = 50° আৰু ∠B = 60° হ’লে ∠R কিমান?",50°,60°,70°,80°,C,"Normal: ∠C = 180° − (50° + 60°) = 70°. Since △ABC ~ △PQR, ∠R = ∠C = 70°. ⚡ Shortcut: Corresponding angles are equal!",yes
+"[Ch 05: Similar Triangles & Pythagoras] △ABC ~ △DEF with areas 64 cm² and 121 cm². If EF = 15.4 cm, find BC.
+△ABC ~ △DEF ৰ কালি 64 cm² আৰু 121 cm²। EF = 15.4 cm হ’লে BC কিমান?",10.2 cm,11.2 cm,12.4 cm,13.2 cm,B,Normal: BC/EF = √(64/121) = 8/11 ⇒ BC = (8/11) × 15.4 = 8 × 1.4 = 11.2 cm. ⚡ Shortcut: 15.4 ÷ 11 = 1.4 → 1.4 × 8 = 11.2!,yes
+"[Ch 05: Similar Triangles & Pythagoras] D and E are the midpoints of sides AB and AC of △ABC. If BC = 14 cm, find DE.
+△ABC ৰ AB আৰু AC বাহুৰ মধ্যবিন্দু D আৰু E। BC = 14 cm হ’লে DE কিমান?",6 cm,7 cm,10 cm,28 cm,B,"Normal: By the Midpoint Theorem, DE ∥ BC and DE = (1/2) × BC = 14 / 2 = 7 cm. ⚡ Shortcut: Midpoint segment = Half the base!",yes
+"[Ch 05: Similar Triangles & Pythagoras] D, E, F are midpoints of the sides of △ABC. If Area(△ABC) = 40 cm², find Area(△DEF).
+△ABC ৰ বাহুৰ মধ্যবিন্দু D, E, F। কালি(△ABC) = 40 cm² হ’লে কালি(△DEF) কিমান?",8 cm²,10 cm²,15 cm²,20 cm²,B,Normal: Joining midpoints divides △ABC into 4 congruent equal-area triangles. Area(△DEF) = 40 / 4 = 10 cm². ⚡ Shortcut: Always divide by 4!,yes
+"[Ch 05: Similar Triangles & Pythagoras] In △ABC, AD is the internal bisector of ∠A meeting BC at D. If AB = 6 cm, AC = 9 cm, and BD = 4 cm, find DC.
+△ABC ত ∠A ৰ সমদ্বিখণ্ডক AD য়ে BC ক D ত লগ পাইছে। AB=6, AC=9, BD=4 হ’লে DC কিমান?",4 cm,5 cm,6 cm,8 cm,C,"Normal: By Angle Bisector Theorem, BD/DC = AB/AC ⇒ 4/DC = 6/9 = 2/3 ⇒ DC = (4 × 3)/2 = 6 cm. ⚡ Shortcut: Sides ratio = Segments ratio (6:9 = 4:6)!",yes
+"[Ch 05: Similar Triangles & Pythagoras] A 1.5 m stick casts a 2 m shadow. At the same time, a tree casts a 10 m shadow. Find the height of the tree.
+1.5 m মাৰি এডালৰ ছাঁ 2 m। একে সময়তে গছ এজোপাৰ ছাঁ 10 m হ’লে গছজোপাৰ উচ্চতা কিমান?",6 m,7.5 m,8 m,9 m,B,"Normal: By AA similarity, h/10 = 1.5/2 ⇒ h = (1.5 × 10)/2 = 7.5 m. ⚡ Shortcut: Shadow is 5× bigger (10/2), so height = 5 × 1.5 = 7.5 m!",yes
+"[Ch 05: Similar Triangles & Pythagoras] In a right-angled triangle, the two perpendicular sides are 6 cm and 8 cm. Find the hypotenuse.
+সমকোণী ত্ৰিভুজ এটাৰ লম্ব বাহু দুটা 6 cm আৰু 8 cm হ’লে অতিভুজ কিমান?",9 cm,10 cm,12 cm,14 cm,B,Normal: h = √(6² + 8²) = √(36 + 64) = √100 = 10 cm. ⚡ Shortcut: 3-4-5 triplet doubled → 6-8-10!,yes
+"[Ch 05: Similar Triangles & Pythagoras] The hypotenuse of a right-angled triangle is 13 cm and one side is 5 cm. Find the other side.
+সমকোণী ত্ৰিভুজ এটাৰ অতিভুজ 13 cm আৰু এটা বাহু 5 cm হ’লে আনটো বাহু কিমান?",8 cm,10 cm,11 cm,12 cm,D,Normal: b = √(13² − 5²) = √(169 − 25) = √144 = 12 cm. ⚡ Shortcut: 5-12-13 Pythagorean triplet!,yes
+"[Ch 05: Similar Triangles & Pythagoras] Find the length of the diagonal of a rectangle of length 12 cm and breadth 5 cm.
+দীঘ 12 cm আৰু প্ৰস্থ 5 cm হোৱা আয়তক্ষেত্ৰ এটাৰ কৰ্ণৰ দৈৰ্ঘ্য কিমান?",13 cm,14 cm,15 cm,17 cm,A,Normal: d = √(12² + 5²) = √(144 + 25) = √169 = 13 cm. ⚡ Shortcut: 5-12-13 triplet!,yes
+"[Ch 05: Similar Triangles & Pythagoras] Find the length of the diagonal of a square of side 6 cm.
+6 cm বাহুৰ বৰ্গক্ষেত্ৰ এটাৰ কৰ্ণৰ দৈৰ্ঘ্য কিমান?",6 cm,6√2 cm,12 cm,6√3 cm,B,Normal: d = √(6² + 6²) = √72 = 6√2 cm. ⚡ Shortcut: Square diagonal = a√2!,yes
+"[Ch 05: Similar Triangles & Pythagoras] The diagonal of a square is 10√2 cm. Find the length of its side.
+বৰ্গক্ষেত্ৰ এটাৰ কৰ্ণ 10√2 cm হ’লে তাৰ বাহুৰ দৈৰ্ঘ্য কিমান?",5 cm,10 cm,10√2 cm,20 cm,B,Normal: a√2 = 10√2 ⇒ a = 10 cm. ⚡ Shortcut: Drop √2!,yes
+"[Ch 05: Similar Triangles & Pythagoras] Find the height (altitude) of an equilateral triangle of side 8 cm.
+8 cm বাহুৰ সমবাহু ত্ৰিভুজ এটাৰ উচ্চতা কিমান?",4 cm,4√2 cm,4√3 cm,8√3 cm,C,Normal: Height h = (√3 / 2) × a = (√3 / 2) × 8 = 4√3 cm. ⚡ Shortcut: Half the side × √3!,yes
+"[Ch 05: Similar Triangles & Pythagoras] Which of the following triplets forms a right-angled triangle?
+তলৰ কোনটো জোৰাই এটা সমকোণী ত্ৰিভুজ গঠন কৰে?","5, 6, 8","7, 10, 12","8, 15, 17","6, 9, 11",C,"Normal: Check 8² + 15² = 64 + 225 = 289 = 17². Exact match! ⚡ Shortcut: Memorize triplets: (3,4,5), (5,12,13), (7,24,25), (8,15,17)!",yes
+"[Ch 05: Similar Triangles & Pythagoras] A 15 m long ladder reaches a window 12 m high. Find the distance of the foot of the ladder from the wall.
+15 m দীঘল জখলা এডাল 12 m ওখ খিৰিকীত লাগিছে। দেৱালৰ পৰা জখলাৰ তলৰ দূৰত্ব কিমান?",6 m,8 m,9 m,10 m,C,Normal: d = √(15² − 12²) = √(225 − 144) = √81 = 9 m. ⚡ Shortcut: 3-4-5 triplet × 3 → 9-12-15!,yes
+"[Ch 05: Similar Triangles & Pythagoras] A man walks 9 km North and then 12 km East. How far is he from the starting point?
+মানুহ এজনে 9 km উত্তৰলৈ গৈ 12 km পূবলৈ গ’ল। আৰম্ভণিৰ বিন্দুৰ পৰা তেওঁ কিমান দূৰত?",14 km,15 km,18 km,21 km,B,Normal: Distance = √(9² + 12²) = √(81 + 144) = √225 = 15 km. ⚡ Shortcut: 3-4-5 triplet × 3 → 9-12-15!,yes
+"[Ch 05: Similar Triangles & Pythagoras] In right △ABC (∠B = 90°), BD ⊥ AC. If AD = 4 cm and DC = 9 cm, find BD.
+সমকোণী △ABC (∠B = 90°) ত BD ⊥ AC। AD=4 cm আৰু DC=9 cm হ’লে BD কিমান?",5 cm,6 cm,6.5 cm,7 cm,B,Normal: Altitude to hypotenuse theorem: BD² = AD × DC = 4 × 9 = 36 ⇒ BD = 6 cm. ⚡ Shortcut: BD = √(AD × DC)!,yes
+"[Ch 05: Similar Triangles & Pythagoras] In right △ABC (∠B = 90°), AB = 6 cm, BC = 8 cm, AC = 10 cm, and BD ⊥ AC. Find BD.
+সমকোণী △ABC (∠B=90°) ত AB=6, BC=8, AC=10 আৰু BD ⊥ AC হ’লে BD কিমান?",4.2 cm,4.8 cm,5 cm,5.4 cm,B,Normal: Equate area: (1/2) × AB × BC = (1/2) × AC × BD ⇒ BD = (6 × 8)/10 = 4.8 cm. ⚡ Shortcut: Altitude = (Leg₁ × Leg₂) / Hypotenuse!,yes
+"[Ch 05: Similar Triangles & Pythagoras] The diagonals of a rhombus are 12 cm and 16 cm. Find the length of each side of the rhombus.
+ৰম্বাছ এটাৰ কৰ্ণ দুটা 12 cm আৰু 16 cm হ’লে প্ৰতিটো বাহুৰ দৈৰ্ঘ্য কিমান?",8 cm,10 cm,12 cm,14 cm,B,Normal: Diagonals of a rhombus bisect at 90° → half-diagonals are 6 cm & 8 cm. Side = √(6² + 8²) = 10 cm. ⚡ Shortcut: Half-diagonals 6-8 → triplet 10!,yes
+"[Ch 05: Similar Triangles & Pythagoras] A triangle has sides 5 cm, 6 cm, and 7 cm. What type of triangle is it?
+5 cm, 6 cm আৰু 7 cm বাহুৰ ত্ৰিভুজটো কি প্ৰকাৰৰ?",Acute-angled (সূক্ষ্মকোণী),Right-angled (সমকোণী),Obtuse-angled (স্থূলকোণী),Equilateral (সমবাহু),A,"Normal: Compare a² + b² with c²: 5² + 6² = 25 + 36 = 61 > 7² = 49. Since a² + b² > c², it is Acute-angled! ⚡ Shortcut: Sum > c² → Acute!",yes
+"[Ch 05: Similar Triangles & Pythagoras] A triangle has sides 4 cm, 5 cm, and 7 cm. What type of triangle is it?
+4 cm, 5 cm আৰু 7 cm বাহুৰ ত্ৰিভুজটো কি প্ৰকাৰৰ?",Acute-angled (সূক্ষ্মকোণী),Right-angled (সমকোণী),Obtuse-angled (স্থূলকোণী),Isosceles (সমদ্বিবাহু),C,"Normal: 4² + 5² = 16 + 25 = 41 < 7² = 49. Since a² + b² < c², it is Obtuse-angled! ⚡ Shortcut: Sum < c² → Obtuse!",yes
+"[Ch 05: Similar Triangles & Pythagoras] Two congruent triangles are always similar. What is the ratio of their areas?
+দুটা সৰ্বসম ত্ৰিভুজ সদায় সদৃশ। সিহঁতৰ কালিৰ অনুপাত কিমান?",1 : 1,1 : 2,2 : 1,1 : 4,A,"Normal: Congruent triangles have equal corresponding sides (ratio 1:1), so area ratio = 1² : 1² = 1 : 1. ⚡ Shortcut: Congruent = Identical size & shape!",yes
+"[Ch 05: Similar Triangles & Pythagoras] Two similar triangles have areas in the ratio 4 : 9. If the perimeter of the smaller triangle is 18 cm, find the perimeter of the larger.
+দুটা সদৃশ ত্ৰিভুজৰ কালিৰ অনুপাত 4 : 9। সৰুটোৰ পৰিসীমা 18 cm হ’লে ডাঙৰটোৰ পৰিসীমা কিমান?",24 cm,27 cm,36 cm,40.5 cm,B,Normal: Side/perimeter ratio = √(4/9) = 2/3. So 2 parts = 18 ⇒ 1 part = 9 ⇒ Larger perimeter = 3 × 9 = 27 cm. ⚡ Shortcut: √(4:9)=2:3 ⇒ 18×(3/2)=27!,yes
+"[2025 P1 Q53 • REAL PYQ] In quadrilateral ABCD, ∠D = 60° and ∠C = 100°. The bisectors of ∠A and ∠B meet at P. Find ∠APB.
+চতুৰ্ভুজ ABCD ত ∠D = 60° আৰু ∠C = 100°। ∠A আৰু ∠B ৰ সমদ্বিখণ্ডক দুটা P ত লগ লাগিলে ∠APB কিমান?",60°,80°,100°,160°,B,"Normal: ∠A + ∠B = 360° − (60° + 100°) = 200°. Bisectors give (∠A + ∠B)/2 = 100°. In △APB, ∠APB = 180° − 100° = 80°. ⚡ Shortcut: ∠APB = (∠C + ∠D) / 2 = (100° + 60°) / 2 = 80°! Official Key: (B).",yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of a point moving at a constant distance r from a fixed point O is a:
+এটা স্থিৰ বিন্দু O ৰ পৰা সদায় r দূৰত্বত থকা বিন্দুৰ সঞ্চাৰপথ (Locus) কি?",Straight line (সৰলৰেখা),Circle (বৃত্ত),Parabola (অধিবৃত্ত),Angle bisector (কোণৰ সমদ্বিখণ্ডক),B,Normal: Every point on a circle lies at a constant distance (radius r) from its fixed centre O. ⚡ Shortcut: Fixed point + constant distance = Circle!,yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of a point equidistant from two fixed points A and B is:
+দুটা স্থিৰ বিন্দু A আৰু B ৰ পৰা সমদূৰৱৰ্তী বিন্দুৰ সঞ্চাৰপথ কি?",Circle with diameter AB,Line AB,Perpendicular bisector of AB,Parallel line to AB,C,Normal: Any point on the perpendicular bisector of AB is at equal distance from A and B. ⚡ Shortcut: 2 fixed points → Perpendicular bisector!,yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of a point equidistant from two intersecting straight lines is:
+কটা-কটি কৰা দুডাল সৰলৰেখাৰ পৰা সমদূৰৱৰ্তী বিন্দুৰ সঞ্চাৰপথ কি?",A single line,A pair of angle bisectors,A circle,A pair of parallel lines,B,Normal: Points equidistant from two intersecting lines lie on the two perpendicular angle bisectors of the angles formed by them. ⚡ Shortcut: 2 intersecting lines → Angle bisectors!,yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of a point equidistant from two parallel straight lines is:
+দুডাল সমান্তৰাল সৰলৰেখাৰ পৰা সমদূৰৱৰ্তী বিন্দুৰ সঞ্চাৰপথ কি?",A perpendicular line,"A line parallel to both, midway between them",A circle,Two intersecting lines,B,Normal: The midway line parallel to both lines keeps equal perpendicular distance from each line. ⚡ Shortcut: 2 parallel lines → Middle parallel line!,yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of a point at a fixed distance d from a given straight line is:
+এডাল সৰলৰেখাৰ পৰা সদায় d দূৰত্বত থকা বিন্দুৰ সঞ্চাৰপথ কি?",One parallel line,A pair of parallel lines (one on each side),A circle,A perpendicular line,B,"Normal: Points at distance d exist on BOTH sides of the line, forming a pair of parallel lines. ⚡ Trap: It is a PAIR of lines (2 lines), not just 1!",yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of the centre of a wheel of radius r rolling along a straight flat road is:
+সৰল ৰাস্তাত বাগৰি যোৱা r ব্যাসাৰ্ধৰ চকা এটাৰ কেন্দ্ৰৰ সঞ্চাৰপথ কি?",A circle,A line parallel to the road at height r,A curved wave,A perpendicular line,B,"Normal: The centre always stays at height r above the straight road, tracing a parallel line. ⚡ Shortcut: Centre height never changes → Parallel line!",yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of the centre of a circle passing through two fixed points A and B is:
+দুটা স্থিৰ বিন্দু A আৰু B ৰ মাজেৰে যোৱা বৃত্তৰ কেন্দ্ৰৰ সঞ্চাৰপথ কি?",Chord AB,Perpendicular bisector of AB,Tangent at A,Circle with diameter AB,B,"Normal: OA = OB (both are radii), so centre O is equidistant from A and B → lies on the perpendicular bisector of AB. ⚡ Shortcut: Equidistant from A and B!",yes
+"[Ch 06: Locus, Symmetry & Construction] The locus of a point P such that ∠APB = 90° for two fixed points A and B is:
+দুটা স্থিৰ বিন্দু A আৰু B ৰ বাবে ∠APB = 90° হোৱা P বিন্দুৰ সঞ্চাৰপথ কি?",Perpendicular bisector of AB,Line parallel to AB,Circle with AB as diameter,Two straight lines,C,"Normal: By the converse of 'angle in a semicircle is 90°', P moves on the circle with AB as diameter (excluding A, B). ⚡ Shortcut: 90° angle → Semicircle / Circle on AB!",yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does an equilateral triangle have?
+সমবাহু ত্ৰিভুজ এটাৰ প্ৰতিসম্য ৰেখা (Lines of Symmetry) কেইডাল?",1,2,3,6,C,Normal: Each of the 3 medians/altitudes divides an equilateral triangle into two mirror halves. ⚡ Shortcut: Regular n-gon has n lines of symmetry (n = 3)!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does an isosceles triangle have?
+সমদ্বিবাহু ত্ৰিভুজ এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",0,1,2,3,B,Normal: Only the altitude/median from the vertex between the two equal sides divides it symmetrically. ⚡ Shortcut: Isosceles triangle = 1!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a scalene triangle have?
+বিষমবাহু ত্ৰিভুজ এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",0,1,2,3,A,"Normal: All three sides and angles are different, so there is no line of symmetry. ⚡ Shortcut: Scalene = 0!",yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a square have?
+বৰ্গক্ষেত্ৰ এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",2,3,4,8,C,Normal: 2 lines joining midpoints of opposite sides + 2 diagonals = 4 lines of symmetry. ⚡ Shortcut: Regular 4-gon → 4!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a non-square rectangle have?
+বৰ্গ নোহোৱা আয়তক্ষেত্ৰ এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",1,2,4,0,B,Normal: Only the 2 lines passing through midpoints of opposite sides (diagonals are NOT lines of symmetry!). ⚡ Trap: Diagonals of a rectangle do NOT fold identically!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a non-square rhombus have?
+বৰ্গ নোহোৱা ৰম্বাছ এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",0,1,2,4,C,Normal: Its 2 diagonals act as lines of symmetry (midpoint lines do not). ⚡ Shortcut: Rhombus = 2 diagonals!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a general parallelogram have?
+সাধাৰণ সামান্তৰিক এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",0,1,2,4,A,Normal: A general parallelogram has 0 lines of symmetry (only rotational symmetry of order 2). ⚡ Exam Favourite: Parallelogram = 0 line symmetry!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a kite have?
+চিলা (Kite) আকৃতিৰ চতুৰ্ভুজৰ প্ৰতিসম্য ৰেখা কেইডাল?",0,1,2,4,B,Normal: Only the main diagonal connecting the vertices between equal adjacent sides is a line of symmetry. ⚡ Shortcut: Kite = 1!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does an isosceles trapezium have?
+সমদ্বিবাহু ট্ৰেপিজিয়াম এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",0,1,2,4,B,Normal: The single vertical line joining the midpoints of the two parallel sides divides it symmetrically. ⚡ Shortcut: Isosceles trapezium = 1!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a regular hexagon have?
+সুষম ষড়ভুজ (Regular Hexagon) এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",3,4,6,12,C,Normal: A regular hexagon has 6 lines of symmetry (3 through opposite vertices + 3 through midpoints of opposite sides). ⚡ Shortcut: Regular n-gon → n = 6!,yes
+"[Ch 06: Locus, Symmetry & Construction] How many lines of symmetry does a circle have?
+বৃত্ত এটাৰ প্ৰতিসম্য ৰেখা কেইডাল?",2,4,8,Infinite (অসীম),D,"Normal: Every diameter of a circle divides it into two equal mirror-image semicircles, so there are infinitely many lines of symmetry. ⚡ Shortcut: Circle = Infinite!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the order of rotational symmetry of a rectangle?
+আয়তক্ষেত্ৰ এটাৰ ঘূৰ্ণন প্ৰতিসম্যৰ ক্ৰম (Order of Rotational Symmetry) কিমান?",1,2,3,4,B,Normal: A rectangle matches itself at 180° and 360° rotations → order = 2. ⚡ Shortcut: Rectangle → 2!,yes
+"[Ch 06: Locus, Symmetry & Construction] What is the order of rotational symmetry of a square?
+বৰ্গক্ষেত্ৰ এটাৰ ঘূৰ্ণন প্ৰতিসম্যৰ ক্ৰম কিমান?",2,3,4,8,C,"Normal: A square matches itself at 90°, 180°, 270°, and 360° → order = 4. ⚡ Shortcut: Regular n-gon → rotational order = n!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the angle of rotational symmetry of an equilateral triangle?
+সমবাহু ত্ৰিভুজ এটাৰ ঘূৰ্ণন প্ৰতিসম্যৰ কোণ কিমান?",60°,90°,120°,180°,C,"Normal: Order = 3, so angle of rotation = 360° / 3 = 120°. ⚡ Shortcut: Angle = 360° / Order!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the order of rotational symmetry of a parallelogram?
+সামান্তৰিক এটাৰ ঘূৰ্ণন প্ৰতিসম্যৰ ক্ৰম কিমান?",0,1,2,4,C,"Normal: Although it has 0 line symmetry, rotating a parallelogram by 180° maps it onto itself → order = 2. ⚡ Shortcut: Line = 0, Rotational = 2!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the angle of rotational symmetry of a regular pentagon?
+সুষম পঞ্চভুজ এটাৰ ঘূৰ্ণন প্ৰতিসম্যৰ কোণ কিমান?",60°,72°,90°,108°,B,Normal: Order = 5 ⇒ angle of rotation = 360° / 5 = 72°. ⚡ Shortcut: 360° ÷ 5 = 72°!,yes
+"[Ch 06: Locus, Symmetry & Construction] Which of the following capital English letters has BOTH a horizontal and a vertical line of symmetry?
+তলৰ কোনটো ইংৰাজী বৰ্ণমালাৰ ডাঙৰ আখৰত আনুভূমিক আৰু উলম্ব দুয়োডাল প্ৰতিসম্য ৰেখা আছে?",A,E,H,M,C,"Normal: A and M have only vertical; E has only horizontal; H has BOTH horizontal and vertical lines of symmetry (along with I, O, X). ⚡ Shortcut: Remember H, I, O, X!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the minimum number of independent measurements required to construct a unique general quadrilateral?
+এটা নিৰ্দিষ্ট সাধাৰণ চতুৰ্ভুজ আঁকিবলৈ কমেও কেইটা জোখৰ প্ৰয়োজন?",3,4,5,6,C,"Normal: A general quadrilateral requires 5 independent measurements (e.g., 4 sides+1 diagonal, 3 sides+2 diagonals, 2 adjacent sides+3 angles, etc.). ⚡ Shortcut: Triangle = 3, Quadrilateral = 5!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the minimum number of measurements required to construct a unique rectangle?
+এটা নিৰ্দিষ্ট আয়তক্ষেত্ৰ আঁকিবলৈ কমেও কেইটা জোখ লাগে?",1,2,3,4,B,"Normal: Since all angles are fixed at 90° and opposite sides are equal, only 2 measurements (length and breadth) suffice. ⚡ Shortcut: Rectangle = 2 (L & B)!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the minimum number of measurements required to construct a unique square?
+এটা নিৰ্দিষ্ট বৰ্গক্ষেত্ৰ আঁকিবলৈ কমেও কেইটা জোখ লাগে?",1,2,3,4,A,"Normal: All 4 sides are equal and all angles are 90°, so just 1 measurement (either side or diagonal) uniquely defines a square. ⚡ Shortcut: Square = 1!",yes
+"[Ch 06: Locus, Symmetry & Construction] What is the sum of the four interior angles of any quadrilateral?
+যিকোনো চতুৰ্ভুজৰ চাৰিটা অন্তঃস্থ কোণৰ যোগফল কিমান?",180°,270°,360°,540°,C,Normal: Formula = (n − 2) × 180°. For n = 4: (4 − 2) × 180° = 360°. ⚡ Shortcut: Always 360° (2 triangles)!,yes
+"[Ch 07: Coordinate Geometry] Find the distance of the point (3, 4) from the origin (0, 0).
+মূলবিন্দু (0, 0) ৰ পৰা (3, 4) বিন্দুৰ দূৰত্ব কিমান?",4,5,6,7,B,Normal: d = √(x² + y²) = √(3² + 4²) = √(9 + 16) = √25 = 5. ⚡ Shortcut: 3-4-5 Pythagorean triplet!,yes
+"[Ch 07: Coordinate Geometry] Find the distance between the points A(2, 3) and B(5, 7).
+A(2, 3) আৰু B(5, 7) বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান?",3,4,5,7,C,"Normal: d = √((5−2)² + (7−3)²) = √(3² + 4²) = √25 = 5. ⚡ Shortcut: Δx = 3, Δy = 4 → triplet 5!",yes
+"[Ch 07: Coordinate Geometry] Find the distance between (−1, 2) and (3, 5).
+(−1, 2) আৰু (3, 5) বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান?",4,5,6,√17,B,"Normal: Δx = 3 − (−1) = 4, Δy = 5 − 2 = 3. d = √(4² + 3²) = √25 = 5. ⚡ Shortcut: 3-4-5 triplet!",yes
+"[Ch 07: Coordinate Geometry] Find the distance between (a, b) and (−a, −b).
+(a, b) আৰু (−a, −b) বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান?",√(a² + b²),2(a + b),2√(a² + b²),4(a² + b²),C,Normal: d = √((−2a)² + (−2b)²) = √(4a² + 4b²) = 2√(a² + b²). ⚡ Shortcut: Double the distance from origin!,yes
+"[Ch 07: Coordinate Geometry] Find the midpoint of the line segment joining (2, 4) and (6, 8).
+(2, 4) আৰু (6, 8) সংযোগী ৰেখাখণ্ডৰ মধ্যবিন্দু কি?","(3, 5)","(4, 6)","(4, 5)","(5, 6)",B,"Normal: M = ((2+6)/2, (4+8)/2) = (8/2, 12/2) = (4, 6). ⚡ Shortcut: Average of x's, average of y's!",yes
+"[Ch 07: Coordinate Geometry] Find the midpoint of (−3, 5) and (7, −1).
+(−3, 5) আৰু (7, −1) ৰ মধ্যবিন্দু কি?","(2, 2)","(5, 3)","(2, 3)","(4, 2)",A,"Normal: M = ((−3+7)/2, (5−1)/2) = (4/2, 4/2) = (2, 2). ⚡ Shortcut: Careful with minus signs!",yes
+"[Ch 07: Coordinate Geometry] If the midpoint of (2, y) and (6, 4) is (4, 5), find y.
+(2, y) আৰু (6, 4) ৰ মধ্যবিন্দু (4, 5) হ’লে y কিমান?",4,5,6,7,C,Normal: (y + 4)/2 = 5 ⇒ y + 4 = 10 ⇒ y = 6. ⚡ Shortcut: y = 2×Mid − Other = 10 − 4 = 6!,yes
+"[Ch 07: Coordinate Geometry] In which quadrant does the point (−4, 5) lie?
+(−4, 5) বিন্দুটো কোনটো চৰণত (Quadrant) অৱস্থিত?",Quadrant I,Quadrant II,Quadrant III,Quadrant IV,B,"Normal: x 0 lies in Quadrant II. ⚡ Sign Aid: I (+,+), II (−,+), III (−,−), IV (+,−)!",yes
+"[Ch 07: Coordinate Geometry] In which quadrant does the point (−3, −7) lie?
+(−3, −7) বিন্দুটো কোনটো চৰণত অৱস্থিত?",Quadrant I,Quadrant II,Quadrant III,Quadrant IV,C,"Normal: Both x and y are negative (−, −) ⇒ Quadrant III. ⚡ Shortcut: (−, −) = Q3!",yes
+"[Ch 07: Coordinate Geometry] Where does the point (0, −6) lie?
+(0, −6) বিন্দুটো ক’ত অৱস্থিত?",x-axis,y-axis,Quadrant III,Quadrant IV,B,"Normal: Since x-coordinate = 0, the point lies on the y-axis (negative direction). ⚡ Shortcut: x = 0 ⇒ y-axis!",yes
+"[Ch 07: Coordinate Geometry] Where does the point (5, 0) lie?
+(5, 0) বিন্দুটো ক’ত অৱস্থিত?",x-axis,y-axis,Quadrant I,Origin,A,"Normal: Since y-coordinate = 0, the point lies on the x-axis. ⚡ Shortcut: y = 0 ⇒ x-axis!",yes
+"[Ch 07: Coordinate Geometry] Find the perpendicular distance of the point (3, −4) from the x-axis.
+x-অক্ষৰ পৰা (3, −4) বিন্দুৰ লম্ব দূৰত্ব কিমান?",3,4,5,−4,B,Normal: Distance from x-axis is |y| = |−4| = 4 units (distance is always positive). ⚡ Shortcut: From x-axis → |y|!,yes
+"[Ch 07: Coordinate Geometry] Find the perpendicular distance of the point (−5, 12) from the y-axis.
+y-অক্ষৰ পৰা (−5, 12) বিন্দুৰ লম্ব দূৰত্ব কিমান?",5,12,13,−5,A,Normal: Distance from y-axis is |x| = |−5| = 5 units. ⚡ Shortcut: From y-axis → |x|!,yes
+"[Ch 07: Coordinate Geometry] Find the centroid of the triangle with vertices (0, 0), (6, 0), and (0, 9).
+(0, 0), (6, 0) আৰু (0, 9) শীৰ্ষবিন্দুৰ ত্ৰিভুজটোৰ ভৰকেন্দ্ৰ কি?","(2, 3)","(3, 2)","(3, 4.5)","(2, 4.5)",A,"Normal: G = ((0+6+0)/3, (0+0+9)/3) = (2, 3). ⚡ Shortcut: Sum of coordinates ÷ 3!",yes
+"[Ch 07: Coordinate Geometry] Find the centroid of the triangle with vertices (1, 2), (4, 5), and (7, 2).
+(1, 2), (4, 5) আৰু (7, 2) শীৰ্ষবিন্দুৰ ত্ৰিভুজটোৰ ভৰকেন্দ্ৰ কি?","(3, 3)","(4, 3)","(4, 2)","(6, 4.5)",B,"Normal: x = (1+4+7)/3 = 12/3 = 4; y = (2+5+2)/3 = 9/3 = 3 ⇒ G = (4, 3). ⚡ Shortcut: Average of all 3 vertices!",yes
+"[Ch 07: Coordinate Geometry] Find the coordinates of the point dividing (2, 3) and (6, 7) internally in the ratio 1 : 1.
+(2, 3) আৰু (6, 7) ক অন্তৰ্ভাগতে 1 : 1 অনুপাতত বিভক্ত কৰা বিন্দুটো কি?","(3, 4)","(4, 5)","(4, 4)","(5, 5)",B,"Normal: Ratio 1:1 is simply the midpoint! ((2+6)/2, (3+7)/2) = (4, 5). ⚡ Shortcut: 1:1 = Midpoint!",yes
+"[Ch 07: Coordinate Geometry] Find the point dividing (1, 2) and (5, 6) internally in the ratio 1 : 3.
+(1, 2) আৰু (5, 6) ক 1 : 3 অনুপাতত অন্তৰ্ভুক্তভাৱে ভাগ কৰা বিন্দুটো কি?","(2, 3)","(3, 4)","(2, 4)","(4, 5)",A,"Normal: x = (1×5 + 3×1)/(1+3) = 8/4 = 2; y = (1×6 + 3×2)/(1+3) = 12/4 = 3 ⇒ (2, 3). ⚡ Shortcut: Cross-multiply ratio with opposite points!",yes
+"[Ch 07: Coordinate Geometry] In what ratio does the x-axis divide the line joining (2, −3) and (5, 6)?
+x-অক্ষই (2, −3) আৰু (5, 6) সংযোগী ৰেখাডাল কি অনুপাতত বিভক্ত কৰে?",1 : 2,2 : 1,1 : 3,2 : 5,A,"Normal: On x-axis, y = 0 ⇒ ratio = −y₁ : y₂ = 3 : 6 = 1 : 2 (internally). ⚡ Shortcut: x-axis ratio = |y₁| : |y₂|!",yes
+"[Ch 07: Coordinate Geometry] In what ratio does the y-axis divide the line joining (−2, 4) and (6, 8)?
+y-অক্ষই (−2, 4) আৰু (6, 8) সংযোগী ৰেখাডাল কি অনুপাতত বিভক্ত কৰে?",1 : 2,1 : 3,2 : 3,3 : 1,B,"Normal: On y-axis, x = 0 ⇒ ratio = −x₁ : x₂ = 2 : 6 = 1 : 3 (internally). ⚡ Shortcut: y-axis ratio = |x₁| : |x₂|!",yes
+"[Ch 07: Coordinate Geometry] Find the slope (gradient) of the line passing through (1, 2) and (3, 6).
+(1, 2) আৰু (3, 6) বিন্দুৰ মাজেৰে যোৱা ৰেখাডালৰ প্ৰৱণতা (Slope) কিমান?",1/2,1,2,4,C,Normal: m = (y₂ − y₁)/(x₂ − x₁) = (6 − 2)/(3 − 1) = 4/2 = 2. ⚡ Shortcut: Rise / Run = 4 / 2 = 2!,yes
+"[Ch 07: Coordinate Geometry] Find the slope of the straight line 3x + 4y = 12.
+3x + 4y = 12 সৰলৰেখাডালৰ প্ৰৱণতা কিমান?",3/4,−3/4,4/3,−4/3,B,"Normal: Rearrange: 4y = −3x + 12 ⇒ y = (−3/4)x + 3. So slope m = −3/4. ⚡ Shortcut: For ax + by + c = 0, m = −a / b!",yes
+"[Ch 07: Coordinate Geometry] What is the slope of a line parallel to the x-axis?
+x-অক্ষৰ সমান্তৰাল ৰেখা এডালৰ প্ৰৱণতা কিমান?",0,1,−1,Undefined,A,"Normal: A horizontal line has no vertical rise (Δy = 0), so slope m = 0. ⚡ Shortcut: Horizontal = 0!",yes
+"[Ch 07: Coordinate Geometry] What is the slope of a line parallel to the y-axis?
+y-অক্ষৰ সমান্তৰাল ৰেখা এডালৰ প্ৰৱণতা কিমান?",0,1,−1,Undefined (অসংজ্ঞায়িত),D,"Normal: A vertical line has Δx = 0, and dividing by 0 is undefined. ⚡ Shortcut: Vertical = Undefined (∞)!",yes
+"[Ch 07: Coordinate Geometry] Two non-vertical lines with slopes m₁ and m₂ are parallel if:
+m₁ আৰু m₂ প্ৰৱণতাৰ দুডাল ৰেখা সমান্তৰাল হোৱাৰ চৰ্ত কি?",m₁ = m₂,m₁ × m₂ = −1,m₁ + m₂ = 0,m₁ = −m₂,A,"Normal: Parallel lines make the same angle with the x-axis, so m₁ = m₂. ⚡ Shortcut: Parallel → Equal slopes!",yes
+"[Ch 07: Coordinate Geometry] Two lines with slopes m₁ and m₂ are perpendicular if:
+m₁ আৰু m₂ প্ৰৱণতাৰ দুডাল ৰেখা লম্ব হোৱাৰ চৰ্ত কি?",m₁ = m₂,m₁ × m₂ = 1,m₁ × m₂ = −1,m₁ + m₂ = 1,C,Normal: Two lines are perpendicular when the product of their slopes is −1 (m₁·m₂ = −1). ⚡ Shortcut: Negative reciprocal!,yes
+"[Ch 07: Coordinate Geometry] Find the slope of a line perpendicular to y = 2x + 5.
+y = 2x + 5 ৰেখাডালৰ লম্ব হোৱা ৰেখাৰ প্ৰৱণতা কিমান?",2,−2,1/2,−1/2,D,"Normal: Given slope m₁ = 2. For perpendicular, m₂ = −1 / m₁ = −1/2. ⚡ Shortcut: Flip and change sign: 2 → −1/2!",yes
+"[Ch 07: Coordinate Geometry] Find the y-intercept of the line y = 3x − 7.
+y = 3x − 7 ৰেখাডালৰ y-ছেদক (y-intercept) কিমান?",3,−3,7,−7,D,Normal: Compare with y = mx + c ⇒ c = −7 (or put x = 0 → y = −7). ⚡ Shortcut: y-intercept = constant term c!,yes
+"[Ch 07: Coordinate Geometry] Find the area of the triangle formed by (0, 0), (4, 0), and (0, 6).
+(0, 0), (4, 0) আৰু (0, 6) বিন্দুৰে গঠিত ত্ৰিভুজটোৰ কালি কিমান?",10 sq units,12 sq units,20 sq units,24 sq units,B,"Normal: Base = 4 on x-axis, height = 6 on y-axis ⇒ Area = (1/2) × 4 × 6 = 12 sq units. ⚡ Shortcut: Right triangle with axes → |ab|/2!",yes
+"[Ch 07: Coordinate Geometry] The three points (1, 2), (2, 4), and (3, 6) are:
+(1, 2), (2, 4) আৰু (3, 6) বিন্দু তিনিটা কেনেকুৱা?",Collinear (সমৰেখীয়),Vertices of right triangle,Vertices of equilateral triangle,None of these,A,Normal: Slope of first pair = (4−2)/(2−1) = 2. Slope of second pair = (6−4)/(3−2) = 2. Equal slopes ⇒ Collinear! ⚡ Shortcut: Same pattern y = 2x!,yes
+"[Ch 07: Coordinate Geometry] If the distance between (x, 0) and (0, 0) is 5, find all possible values of x.
+(x, 0) আৰু (0, 0) ৰ দূৰত্ব 5 হ’লে x ৰ সম্ভৱ মান কি?",5 only,−5 only,±5,0,C,Normal: √(x² + 0²) = 5 ⇒ x² = 25 ⇒ x = ±5. ⚡ Trap: Both +5 and −5 are at distance 5 from origin!,yes
+"[2025 P1 Q8 • REAL PYQ] Tea @ ₹47.75/kg is mixed with 8 kg tea @ ₹54.50/kg and sold @ ₹55/kg at 10% gain. How much of the first tea was used?
+₹47.75/kg চাহপাত 8 kg ₹54.50/kg চাহপাতৰ লগত মিহলাই ₹55/kg দৰত বেচিলে 10% লাভ হয়। প্ৰথম চাহপাত কিমান আছিল?",12 kg,16 kg,18 kg,20 kg,B,"Normal: CP of mixture = 55 / 1.10 = ₹50/kg. By Alligation: (54.50 − 50) : (50 − 47.75) = 4.50 : 2.25 = 2 : 1. Since 1 part = 8 kg, 2 parts = 16 kg. ⚡ Shortcut: 2 : 1 ⇒ 2 × 8 = 16 kg! Official Key: (B).",yes
+"[2025 P1 Q60 • REAL PYQ] Two vessels contain milk:water in ratios 4:1 and 3:2. In what ratio must they be mixed to get 5:3?
+দুটা পাত্ৰত গাখীৰ:পানী ৪:১ আৰু ৩:২। কি অনুপাতত মিহলালে ৫:৩ হ’ব?",1 : 3,2 : 5,3 : 7,1 : 7,D,"Normal: Milk fractions: 4/5, 3/5, mean 5/8. Alligation: (5/8 − 3/5) : (4/5 − 5/8) = 1/40 : 7/40 = 1 : 7. ⚡ Shortcut: Multiply by LCM 40 → 32, 24, mean 25 ⇒ 1 : 7! Official Key: (D).",yes
+"[2025 P1 Q124 • REAL PYQ] What is the equivalent discount percentage for a 'Buy 6, Get 3 Free' offer?
+'৬টা কিনিলে ৩টা বিনামূলীয়া' (Buy 6, Get 3 Free) অফাৰত ৰেহাইৰ শতকৰা হাৰ কিমান?",25%,30%,33.33%,50%,C,Normal: Total items = 6 + 3 = 9; Free items = 3. Discount % = (3 / 9) × 100 = 33.33%. ⚡ Shortcut: Free / Total × 100! Official Key: (C).,yes
+"[2025 P1 Q137 • REAL PYQ] Price of potatoes rises by 20%. If expenditure rises by only 5%, by what % must consumption be reduced?
+আলুৰ দাম ২০% বাঢ়িল। খৰচ মাত্ৰ ৫% বঢ়াবলৈ ব্যৱহাৰ কিমান % কমাব লাগিব?",12.5%,15%,16.67%,10%,A,Normal: New qty factor = 1.05 / 1.20 = 7/8 = 0.875. Reduction = (1 − 7/8) × 100 = 12.5%. ⚡ Shortcut: (120 − 105) / 120 × 100 = 15/120 × 100 = 12.5%! Official Key: (A).,yes
+"[2025 P2 Q14 • REAL PYQ] In an election, 10% didn't vote and 3,300 voted NOTA. The winner got 60% of valid votes and won by 6,000 votes. Find total voters.
+নিৰ্বাচনত ১০% য়ে ভোট নিদিলে আৰু ৩,৩০০ টা NOTA পৰিল। বিজয়ীয়ে বৈধ ভোটৰ ৬০% পাই ৬,০০০ ভোটত জিকিলে। মুঠ ভোটাৰ কিমান?","37,000","35,000","40,000","42,000",A,"Normal: Margin = 60% − 40% = 20% of valid = 6,000 ⇒ Valid = 30,000. Total polled = 30,000 + 3,300 = 33,300 = 90% of total ⇒ Total = 33,300 / 0.9 = 37,000. ⚡ Shortcut: Start from margin → 6000×5 + 3300 = 33300 ÷ 0.9 = 37,000! Official Key: (A).",yes
+"[2025 P2 Q24 • REAL PYQ] A milkman adds 5 L of free water to 25 L of pure milk @ ₹63/L and sells at cost price. Find his profit %.
+২৫ লিঃ গাখীৰত ৫ লিঃ বিনামূলীয়া পানী মিহলাই ক্ৰয় মূল্যতে বেচিলে লাভৰ হাৰ কিমান?",16.67%,18%,20%,25%,C,"Normal: Since sold at CP, profit comes purely from free water: (5 / 25) × 100 = 20%. (₹63/L is extra info!) ⚡ Shortcut: Water / Milk × 100 = 5/25 × 100 = 20%! Official Key: (C).",yes
+"[2025 P2 Q79 • REAL PYQ] Profit on selling an item for ₹600 is 10 times the loss on selling it for ₹270. Find SP for 20% profit.
+₹৬০০ ত বেচিলে হোৱা লাভ ₹২৭০ ত বেচিলে হোৱা লোকচানৰ ১০ গুণ। ২০% লাভৰ বাবে বিক্ৰী মূল্য কিমান?",₹320,₹330,₹350,₹360,D,Normal: (600 − CP) = 10(CP − 270) ⇒ 11 CP = 3300 ⇒ CP = ₹300. SP for 20% profit = 300 × 1.20 = ₹360. ⚡ Shortcut: Gap 330 split in 10:1 → loss = 30 ⇒ CP = 270+30 = 300 → SP = 360! Official Key: (D).,yes
+"[2025 P2 Q108 • REAL PYQ] Compound interest on ₹15,625 in 9 months compounded quarterly is ₹1,951. Find the annual rate %.
+₹১৫,৬২৫ ৰ ৯ মাহত (ত্ৰৈমাসিক) চক্ৰবৃদ্ধি সূত ₹১,৯৫১ হ’লে বাৰ্ষিক সূতৰ হাৰ কিমান?",12%,16%,20%,8%,B,"Normal: Amount = 15,625 + 1,951 = 17,576. 9 mo = 3 quarters. A/P = 17576/15625 = (26/25)³ ⇒ quarterly rate = 1/25 = 4%. Annual = 4 × 4 = 16%. ⚡ Shortcut: Cube root ratio 26:25 → 4%×4 = 16%! Official Key: (B).",yes
+"[Ch 08: Commercial Arithmetic] Find the Simple Interest on ₹5,000 at 8% p.a. for 3 years.
+₹5,000 ৰ বাৰ্ষিক 8% হাৰত 3 বছৰৰ সৰল সূত কিমান?",₹800,"₹1,000","₹1,200","₹1,500",C,"Normal: SI = (P × R × T) / 100 = (5000 × 8 × 3) / 100 = ₹1,200. ⚡ Shortcut: Total rate = 24% → 24 × 50 = ₹1,200!",yes
+"[Ch 08: Commercial Arithmetic] What principal yields ₹900 Simple Interest at 6% p.a. in 3 years?
+6% হাৰত 3 বছৰত ₹900 সৰল সূত পাবলৈ মূলধন কিমান হ’ব লাগিব?","₹4,000","₹4,500","₹5,000","₹6,000",C,"Normal: P = (SI × 100) / (R × T) = (900 × 100) / 18 = ₹5,000. ⚡ Shortcut: 18% = 900 ⇒ 1% = 50 ⇒ 100% = ₹5,000!",yes
+"[Ch 08: Commercial Arithmetic] At what rate % p.a. will a sum of money double itself in 10 years at Simple Interest?
+সৰল সূতত এটা মূলধন 10 বছৰত দুগুণ হ’বলৈ বাৰ্ষিক সূতৰ হাৰ কিমান হ’ব লাগিব?",5%,8%,10%,20%,C,Normal: Interest earned = 100% of P. Rate = 100% / 10 = 10% p.a. ⚡ Shortcut: Double in T yrs ⇒ R = 100 / T!,yes
+"[Ch 08: Commercial Arithmetic] Find the final Amount on ₹10,000 at 10% p.a. Compound Interest for 2 years.
+₹10,000 ৰ বাৰ্ষিক 10% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি মূল (Amount) কিমান?","₹12,000","₹12,100","₹12,200","₹11,000",B,"Normal: A = P(1 + R/100)² = 10,000 × (1.1)² = 10,000 × 1.21 = ₹12,100. ⚡ Shortcut: 10% + 10% + 1% = 21% ⇒ ₹12,100!",yes
+"[Ch 08: Commercial Arithmetic] Find the difference between CI and SI on ₹5,000 at 10% p.a. for 2 years.
+₹5,000 ৰ বাৰ্ষিক 10% হাৰত 2 বছৰৰ CI আৰু SI ৰ পাৰ্থক্য কিমান?",₹25,₹50,₹75,₹100,B,Normal: Diff (2 yrs) = P × (R/100)² = 5000 × (10/100)² = 5000 × 0.01 = ₹50. ⚡ Shortcut: CI − SI = P(R/100)²!,yes
+"[Ch 08: Commercial Arithmetic] If CI − SI for 2 years at 6% p.a. is ₹18, find the Principal.
+6% হাৰত 2 বছৰৰ CI আৰু SI ৰ পাৰ্থক্য ₹18 হ’লে মূলধন কিমান?","₹3,000","₹4,000","₹5,000","₹6,000",C,"Normal: 18 = P × (6/100)² = P × 36/10000 ⇒ P = (18 × 10000)/36 = ₹5,000. ⚡ Shortcut: 0.36% = 18 ⇒ 100% = ₹5,000!",yes
+"[Ch 08: Commercial Arithmetic] A man deposits ₹500 per month in a Recurring Deposit (RD) for 12 months at 10% p.a. Find the interest earned.
+আৱৰ্তী আমানতত (RD) মাহে ₹500 কৈ 12 মাহৰ বাবে 10% হাৰত জমা কৰিলে মুঠ সূত কিমান?",₹300,₹325,₹350,₹600,B,Normal: RD Interest = P × [n(n+1)/(2×12)] × (R/100) = 500 × (12×13/24) × 0.10 = 500 × 6.5 × 0.10 = ₹325. ⚡ Shortcut: Cancel 12 with 24 → 6.5 × 50 = ₹325!,yes
+"[Ch 08: Commercial Arithmetic] What is the Maturity Value of the RD above (₹500/month for 12 months, interest = ₹325)?
+ওপৰৰ RD একাউণ্টৰ পূৰ্ণতাৰ মূল্য (Maturity Value) কিমান?","₹6,000","₹6,150","₹6,325","₹6,500",C,"Normal: Maturity Value = (Monthly Deposit × Months) + Interest = (500 × 12) + 325 = ₹6,325. ⚡ Shortcut: Total deposited + Interest!",yes
+"[Ch 08: Commercial Arithmetic] On a Savings Account average balance of ₹20,000 at 4% p.a., what is the annual interest earned?
+সঞ্চয় একাউণ্টত ₹20,000 ৰ বাৰ্ষিক 4% হাৰত 1 বছৰৰ সূত কিমান?",₹400,₹600,₹800,"₹1,000",C,"Normal: Interest = (20,000 × 4 × 1) / 100 = ₹800. ⚡ Shortcut: 4 × 200 = ₹800!",yes
+"[Ch 08: Commercial Arithmetic] An article costs ₹1,000 before GST. If GST is 18%, find the total bill amount.
+GST ৰ আগত বস্তু এটাৰ দাম ₹1,000। GST 18% হ’লে মুঠ বিল কিমান হ’ব?","₹1,018","₹1,090","₹1,180","₹1,200",C,"Normal: GST = 18% of 1000 = ₹180. Total = 1000 + 180 = ₹1,180. ⚡ Shortcut: 1000 × 1.18 = ₹1,180!",yes
+"[Ch 08: Commercial Arithmetic] The final bill of a product including 12% GST is ₹1,120. Find its original price before GST.
+12% GST সহ বিল ₹1,120 হ’লে GST ৰ আগৰ মূল দাম কিমান?",₹985,"₹1,000","₹1,020","₹1,050",B,"Normal: 112% of Original = 1,120 ⇒ Original = 1,120 / 1.12 = ₹1,000. ⚡ Shortcut: Divide by (1 + GST%/100)!",yes
+"[Ch 08: Commercial Arithmetic] If the total GST rate on an intra-state sale is 18%, what are CGST and SGST?
+ৰাজ্যৰ ভিতৰৰ বিক্ৰীত মুঠ GST 18% হ’লে CGST আৰু SGST কিমানকৈ?",18% each,9% each,12% and 6%,6% each,B,"Normal: For intra-state supply, GST is split equally into CGST and SGST: 18% ÷ 2 = 9% each. ⚡ Shortcut: Half goes to Centre, half to State!",yes
+"[Ch 08: Commercial Arithmetic] Marked price of a jacket is ₹800 and Sales Tax/VAT is 5%. Find the amount to be paid.
+জেকেট এটাৰ লিখিত মূল্য ₹800 আৰু VAT 5%। মুঠ কিমান টকা দিব লাগিব?",₹805,₹820,₹840,₹850,C,Normal: VAT = 5% of 800 = ₹40. Total = 800 + 40 = ₹840. ⚡ Shortcut: 10% = 80 ⇒ 5% = 40 ⇒ ₹840!,yes
+"[Ch 08: Commercial Arithmetic] Find the single equivalent discount for two successive discounts of 20% and 10%.
+২০% আৰু ১০% ৰ দুটা ক্ৰমিক ৰেহাইৰ সমতুল্য একক ৰেহাই কিমান?",25%,28%,30%,32%,B,Normal: Effective discount = a + b − (ab/100) = 20 + 10 − (200/100) = 30 − 2 = 28%. ⚡ Trap: Never just add 20+10=30%!,yes
+"[Ch 08: Commercial Arithmetic] Marked price of a book is ₹1,200. If a 15% discount is given, find the Selling Price.
+কিতাপ এখনৰ লিখিত মূল্য ₹1,200। 15% ৰেহাই দিলে বিক্ৰী মূল্য কিমান?",₹980,"₹1,000","₹1,020","₹1,080",C,"Normal: Discount = 15% of 1200 = ₹180. SP = 1200 − 180 = ₹1,020. ⚡ Shortcut: 10% (120) + 5% (60) = 180 off → ₹1,020!",yes
+"[Ch 08: Commercial Arithmetic] An item costing ₹400 is marked up by 25% and then sold at a 10% discount. Find the profit %.
+₹400 ৰ বস্তু এটাৰ দাম 25% বঢ়াই লিখি 10% ৰেহাইত বেচিলে লাভ কিমান %?",10%,12.5%,15%,17.5%,B,Normal: MP = 400 × 1.25 = ₹500. SP = 500 × 0.90 = ₹450. Profit = ₹50 ⇒ (50/400) × 100 = 12.5%. ⚡ Shortcut: +25 − 10 − 2.5 = +12.5%!,yes
+"[Ch 08: Commercial Arithmetic] A chair is sold for ₹600 at a profit of 20%. Find its Cost Price.
+চকী এখন ₹600 ত বেচিলে 20% লাভ হয়। চকীখনৰ ক্ৰয় মূল্য কিমান?",₹450,₹480,₹500,₹520,C,Normal: 120% of CP = 600 ⇒ CP = (600 / 120) × 100 = ₹500. ⚡ Shortcut: 600 ÷ 1.2 = ₹500!,yes
+"[Ch 08: Commercial Arithmetic] If the Cost Price of 15 articles equals the Selling Price of 12 articles, find the profit %.
+১৫টা বস্তুৰ ক্ৰয় মূল্য ১২টা বস্তুৰ বিক্ৰী মূল্যৰ সমান হ’লে লাভ কিমান %?",20%,25%,30%,33.33%,B,Normal: Profit % = [(CP count − SP count) / SP count] × 100 = [(15 − 12) / 12] × 100 = 3/12 × 100 = 25%. ⚡ Shortcut: Divide by SP count (12)!,yes
+"[Ch 08: Commercial Arithmetic] A dishonest dealer sells goods at Cost Price but uses an 800 g weight instead of 1 kg. Find his profit %.
+অসৎ ব্যৱসায়ী এজনে ক্ৰয় মূল্যতে বেচে কিন্তু 1 kg ৰ সলনি 800 g ওজন দিয়ে। লাভৰ হাৰ কিমান?",20%,22.5%,25%,30%,C,Normal: Error = 200 g; True weight given = 800 g. Profit % = (200 / 800) × 100 = 25%. ⚡ Shortcut: Error / Weight given × 100!,yes
+"[Ch 08: Commercial Arithmetic] A number is increased by 20% and then decreased by 20%. Find the net % change.
+সংখ্যা এটা ২০% বঢ়াই পুনৰ ২০% কমালে মুঠ শতকৰা পৰিৱৰ্তন কিমান?",No change,2% decrease,4% decrease,4% increase,C,Normal: Net change = −x²/100 = −(20²/100) = −4% (4% decrease). ⚡ Shortcut: +x% then −x% is ALWAYS −x²/100%!,yes
+"[Ch 08: Commercial Arithmetic] If A's income is 25% more than B's, by what % is B's income less than A's?
+A ৰ আয় B তকৈ 25% বেছি হ’লে B ৰ আয় A তকৈ কিমান % কম?",16.67%,20%,22.5%,25%,B,Normal: Let B = 100 ⇒ A = 125. Less % = (25 / 125) × 100 = 20%. ⚡ Shortcut: x / (100 + x) × 100 = 25/125 = 20%!,yes
+"[Ch 08: Commercial Arithmetic] A sum of money becomes 4 times in 6 years at Compound Interest. In how many years will it become 16 times?
+চক্ৰবৃদ্ধি সূতত এটা ধন 6 বছৰত 4 গুণ হয়। কিমান বছৰত ই 16 গুণ হ’ব?",10 years,12 years,18 years,24 years,B,"Normal: 16 = 4². Since power doubles (1 → 2), time doubles: 2 × 6 = 12 years. ⚡ Shortcut: Write new multiple as power of old multiple → multiply time by power!",yes
+"[Ch 09: Trigonometry] If sin θ = 3/5 (θ acute), find cos θ.
+sin θ = 3/5 হ’লে cos θ কিমান?",3/4,4/5,5/4,5/3,B,"Normal: cos θ = √(1 − sin²θ) = √(1 − 9/25) = √(16/25) = 4/5. ⚡ Shortcut: 3-4-5 triplet → B = 4, H = 5 ⇒ 4/5!",yes
+"[Ch 09: Trigonometry] If tan θ = 5/12 (θ acute), find sin θ.
+tan θ = 5/12 হ’লে sin θ কিমান?",5/13,12/13,13/5,5/12,A,"Normal: P = 5, B = 12 ⇒ H = √(25 + 144) = 13. So sin θ = P/H = 5/13. ⚡ Shortcut: 5-12-13 triplet!",yes
+"[Ch 09: Trigonometry] If sin θ = 1/2 (θ acute), find θ.
+sin θ = 1/2 (সূক্ষ্মকোণ) হ’লে θ কিমান?",0°,30°,45°,60°,B,"Normal: From standard value table, sin 30° = 1/2 ⇒ θ = 30°. ⚡ Shortcut: sin 30° = 1/2, sin 60° = √3/2!",yes
+"[Ch 09: Trigonometry] Find the value of tan 45° + cot 45°.
+tan 45° + cot 45° ৰ মান কিমান?",0,1,2,√2,C,Normal: tan 45° = 1 and cot 45° = 1 ⇒ 1 + 1 = 2. ⚡ Shortcut: 1 + 1 = 2!,yes
+"[Ch 09: Trigonometry] Find the value of sin²30° + cos²30°.
+sin²30° + cos²30° ৰ মান কিমান?",0,1/2,1,2,C,"Normal: By Pythagorean identity, sin²θ + cos²θ = 1 for ANY angle θ! ⚡ Shortcut: Always 1!",yes
+"[Ch 09: Trigonometry] Evaluate: sin 60° cos 30° + cos 60° sin 30°.
+মান উলিওৱা: sin 60° cos 30° + cos 60° sin 30°।",0,1/2,√3/2,1,D,Normal: (√3/2)(√3/2) + (1/2)(1/2) = 3/4 + 1/4 = 1. ⚡ Shortcut: sin(A+B) = sin(60°+30°) = sin 90° = 1!,yes
+"[Ch 09: Trigonometry] Evaluate: 2 tan 30° / (1 + tan²30°).
+মান উলিওৱা: 2 tan 30° / (1 + tan²30°)।",sin 30°,cos 30° (√3/2),tan 60°,1,B,Normal: tan 30° = 1/√3. Numerator = 2/√3; Denominator = 1 + 1/3 = 4/3. Ratio = (2/√3)×(3/4) = √3/2 = sin 60° = cos 30°. ⚡ Shortcut: 2tanθ/(1+tan²θ) = sin 2θ = sin 60° = √3/2!,yes
+"[Ch 09: Trigonometry] Evaluate: (1 − tan²45°) / (1 + tan²45°).
+মান উলিওৱা: (1 − tan²45°) / (1 + tan²45°)।",0,1,1/2,−1,A,Normal: tan 45° = 1 ⇒ (1 − 1) / (1 + 1) = 0 / 2 = 0. ⚡ Shortcut: cos 2θ = cos 90° = 0!,yes
+"[Ch 09: Trigonometry] Find the value of sec²60° − tan²60°.
+sec²60° − tan²60° ৰ মান কিমান?",0,1,2,3,B,Normal: Identity: sec²θ − tan²θ = 1 for any valid angle θ. (Check: 2² − (√3)² = 4 − 3 = 1). ⚡ Shortcut: Always 1!,yes
+"[Ch 09: Trigonometry] Find the value of cosec²45° − cot²45°.
+cosec²45° − cot²45° ৰ মান কিমান?",0,1,2,−1,B,Normal: Identity: cosec²θ − cot²θ = 1. (Check: (√2)² − 1² = 2 − 1 = 1). ⚡ Shortcut: Always 1!,yes
+"[Ch 09: Trigonometry] If tan A = cot B (where A and B are acute angles), then A + B =
+tan A = cot B (সূক্ষ্মকোণ) হ’লে A + B কিমান?",45°,60°,90°,180°,C,Normal: cot B = tan(90° − B) ⇒ A = 90° − B ⇒ A + B = 90°. ⚡ Shortcut: Complementary pairs sum to 90°!,yes
+"[Ch 09: Trigonometry] Find the value of sin 18° / cos 72°.
+sin 18° / cos 72° ৰ মান কিমান?",0,1/2,1,2,C,Normal: sin 18° = cos(90° − 18°) = cos 72°. Ratio = cos 72° / cos 72° = 1. ⚡ Shortcut: 18° + 72° = 90° ⇒ Ratio = 1!,yes
+"[Ch 09: Trigonometry] Find the value of tan 26° / cot 64°.
+tan 26° / cot 64° ৰ মান কিমান?",0,1,2,√3,B,Normal: tan 26° = cot(90° − 26°) = cot 64° ⇒ Ratio = 1. ⚡ Shortcut: Complementary angles → 1!,yes
+"[Ch 09: Trigonometry] Find the value of cos 48° − sin 42°.
+cos 48° − sin 42° ৰ মান কিমান?",−1,0,1,1/2,B,Normal: cos 48° = sin(90° − 48°) = sin 42° ⇒ sin 42° − sin 42° = 0. ⚡ Shortcut: 48° + 42° = 90° ⇒ Diff = 0!,yes
+"[Ch 09: Trigonometry] Find the value of tan 1° · tan 2° · tan 3° · ... · tan 89°.
+tan 1° · tan 2° · ... · tan 89° ৰ মান কিমান?",0,1,89,Undefined,B,"Normal: Pair tan 1°·tan 89° = 1, tan 2°·tan 88° = 1, ..., and middle term tan 45° = 1. Product = 1. ⚡ Shortcut: Every pair cancels to 1!",yes
+"[Ch 09: Trigonometry] If sin θ = cos θ (0° ≤ θ ≤ 90°), find θ.
+sin θ = cos θ হ’লে θ কিমান?",0°,30°,45°,60°,C,Normal: Divide by cos θ ⇒ tan θ = 1 ⇒ θ = 45°. ⚡ Shortcut: Equal at 45° (both = 1/√2)!,yes
+"[Ch 09: Trigonometry] If 2 cos θ = 1 (θ acute), find θ.
+2 cos θ = 1 হ’লে θ কিমান?",30°,45°,60°,90°,C,Normal: cos θ = 1/2 ⇒ θ = 60°. ⚡ Shortcut: cos 60° = 1/2!,yes
+"[Ch 09: Trigonometry] If √3 tan θ = 1 (θ acute), find θ.
+√3 tan θ = 1 হ’লে θ কিমান?",30°,45°,60°,90°,A,Normal: tan θ = 1/√3 ⇒ θ = 30°. ⚡ Shortcut: tan 30° = 1/√3!,yes
+"[Ch 09: Trigonometry] Simplify: (1 − cos²θ) · cosec²θ.
+সৰল কৰা: (1 − cos²θ) · cosec²θ।",0,1,sin²θ,cos²θ,B,Normal: 1 − cos²θ = sin²θ. Multiply by cosec²θ = 1/sin²θ ⇒ 1. ⚡ Shortcut: Plug θ = 30°!,yes
+"[Ch 09: Trigonometry] Simplify: (sec²θ − 1) · cot²θ.
+সৰল কৰা: (sec²θ − 1) · cot²θ।",0,1,tan²θ,sec²θ,B,Normal: sec²θ − 1 = tan²θ. And tan²θ · cot²θ = 1. ⚡ Shortcut: Always 1!,yes
+"[Ch 09: Trigonometry] If sin A + cosec A = 2, find sin²A + cosec²A.
+sin A + cosec A = 2 হ’লে sin²A + cosec²A কিমান?",1,2,4,8,B,Normal: Square both sides: sin²A + cosec²A + 2 = 4 ⇒ sin²A + cosec²A = 2. ⚡ Shortcut: x + 1/x = 2 ⇒ x = 1 ⇒ 1 + 1 = 2!,yes
+"[Ch 09: Trigonometry] If tan θ + cot θ = 2, find tan¹⁰θ + cot¹⁰θ.
+tan θ + cot θ = 2 হ’লে tan¹⁰θ + cot¹⁰θ কিমান?",1,2,10,20,B,Normal: tan θ + 1/tan θ = 2 holds only when tan θ = 1 (θ = 45°). So 1¹⁰ + 1¹⁰ = 2. ⚡ Shortcut: Always 2!,yes
+"[Ch 09: Trigonometry] What is the maximum value of sin θ for any real angle θ?
+যিকোনো বাস্তৱ কোণ θ ৰ বাবে sin θ ৰ সৰ্বোচ্চ মান কিমান?",0,1,2,∞,B,"Normal: Range of sin θ is [−1, +1], so its maximum value is 1 (at 90°). ⚡ Shortcut: −1 ≤ sin θ ≤ 1!",yes
+"[Ch 09: Trigonometry] What is the value of sin²θ + cos²θ for θ = 73°?
+θ = 73° ৰ বাবে sin²θ + cos²θ ৰ মান কিমান?",0,1/2,1,73,C,Normal: Fundamental identity sin²θ + cos²θ = 1 holds for every angle θ. ⚡ Shortcut: Always 1!,yes
+"[Ch 09: Trigonometry] Evaluate: 9 sec²A − 9 tan²A.
+মান উলিওৱা: 9 sec²A − 9 tan²A।",0,1,8,9,D,Normal: Factor out 9: 9(sec²A − tan²A) = 9(1) = 9. ⚡ Shortcut: Coefficient of identity = 9!,yes
+"[Ch 09: Trigonometry] Evaluate: (1 + tan θ + sec θ)(1 + cot θ − cosec θ).
+মান উলিওৱা: (1 + tan θ + sec θ)(1 + cot θ − cosec θ)।",0,1,2,−1,C,Normal: Plug θ = 45°: (1 + 1 + √2)(1 + 1 − √2) = (2 + √2)(2 − √2) = 4 − 2 = 2. ⚡ Value-Plug Shortcut: θ = 45° solves it in 5 seconds!,yes
+"[Ch 09: Trigonometry] If cos A = 4/5 (A acute), find tan A.
+cos A = 4/5 হ’লে tan A কিমান?",3/4,4/3,3/5,5/3,A,"Normal: B = 4, H = 5 ⇒ P = 3. So tan A = P/B = 3/4. ⚡ Shortcut: 3-4-5 triplet!",yes
+"[Ch 09: Trigonometry] If sec θ = 13/5 (θ acute), find cot θ.
+sec θ = 13/5 হ’লে cot θ কিমান?",5/12,12/5,5/13,12/13,A,Normal: sec θ = H/B = 13/5 ⇒ P = 12. So cot θ = B/P = 5/12. ⚡ Shortcut: 5-12-13 triplet!,yes
+"[Ch 09: Trigonometry] Find the value of sin 0° + cos 0° + tan 45°.
+sin 0° + cos 0° + tan 45° ৰ মান কিমান?",0,1,2,3,C,"Normal: sin 0° = 0, cos 0° = 1, tan 45° = 1 ⇒ 0 + 1 + 1 = 2. ⚡ Shortcut: 0 + 1 + 1 = 2!",yes
+"[Ch 09: Trigonometry] If sin(A − B) = 1/2 and cos(A + B) = 1/2 (acute), find A and B.
+sin(A − B) = 1/2 আৰু cos(A + B) = 1/2 হ’লে A আৰু B কিমান?","A=45°, B=15°","A=60°, B=30°","A=30°, B=15°","A=45°, B=30°",A,"Normal: A − B = 30° and A + B = 60°. Add: 2A = 90° ⇒ A = 45°; B = 60° − 45° = 15°. ⚡ Shortcut: A = (60+30)/2 = 45°, B = (60−30)/2 = 15°!",yes
+"[Ch 10: Heights & Distances] If the height of a vertical tower equals the length of its shadow, find the sun's angle of elevation.
+টাৱাৰ এটাৰ উচ্চতা তাৰ ছাঁৰ দৈৰ্ঘ্যৰ সমান হ’লে সূৰ্যৰ উন্নতি কোণ কিমান?",30°,45°,60°,90°,B,Normal: tan θ = Height / Shadow = 1 ⇒ θ = 45°. ⚡ Shortcut: Equal height & shadow = 45°!,yes
+"[Ch 10: Heights & Distances] If the shadow of a pole is √3 times its height, find the angle of elevation of the sun.
+খুঁটা এটাৰ ছাঁ তাৰ উচ্চতাৰ √3 গুণ হ’লে সূৰ্যৰ উন্নতি কোণ কিমান?",30°,45°,60°,15°,A,Normal: tan θ = h / (h√3) = 1/√3 ⇒ θ = 30°. ⚡ Shortcut: Longer shadow (√3×) → smaller angle 30°!,yes
+"[Ch 10: Heights & Distances] If the height of a tree is √3 times its shadow, find the angle of elevation.
+গছ এজোপাৰ উচ্চতা তাৰ ছাঁৰ √3 গুণ হ’লে উন্নতি কোণ কিমান?",30°,45°,60°,75°,C,Normal: tan θ = (s√3) / s = √3 ⇒ θ = 60°. ⚡ Shortcut: Taller height (√3×) → bigger angle 60°!,yes
+"[Ch 10: Heights & Distances] A 20 m tall tower casts a shadow of 20√3 m. Find the angle of elevation of the sun.
+20 m ওখ টাৱাৰ এটাৰ ছাঁ 20√3 m হ’লে সূৰ্যৰ উন্নতি কোণ কিমান?",30°,45°,60°,90°,A,Normal: tan θ = 20 / (20√3) = 1/√3 ⇒ θ = 30°. ⚡ Shortcut: 1 : √3 ratio → 30°!,yes
+"[Ch 10: Heights & Distances] From a point 15 m from the foot of a tower, the angle of elevation of its top is 45°. Find the tower's height.
+টাৱাৰৰ গুৰিৰ পৰা 15 m দূৰৈৰ বিন্দুৰ পৰা শীৰ্ষৰ উন্নতি কোণ 45° হ’লে উচ্চতা কিমান?",7.5 m,15 m,15√2 m,15√3 m,B,"Normal: h = 15 × tan 45° = 15 × 1 = 15 m. ⚡ Shortcut: At 45°, Height = Base!",yes
+"[Ch 10: Heights & Distances] From a point 30 m from the base of a tower, the angle of elevation is 30°. Find the height of the tower.
+টাৱাৰৰ গুৰিৰ পৰা 30 m দূৰৈৰ পৰা উন্নতি কোণ 30° হ’লে উচ্চতা কিমান?",10 m,10√3 m,15√3 m,30√3 m,B,Normal: h = 30 × tan 30° = 30 / √3 = 10√3 m. ⚡ Shortcut: 30-60-90 ratio → divide base by √3!,yes
+"[Ch 10: Heights & Distances] From a point 10 m from the foot of a building, the angle of elevation is 60°. Find the height of the building.
+ঘৰৰ গুৰিৰ পৰা 10 m দূৰৈৰ পৰা উন্নতি কোণ 60° হ’লে উচ্চতা কিমান?",10/√3 m,10 m,10√3 m,20 m,C,"Normal: h = 10 × tan 60° = 10√3 m. ⚡ Shortcut: At 60°, Height = Base × √3!",yes
+"[Ch 10: Heights & Distances] A tower is 50√3 m high. Find the distance from its foot where the angle of elevation is 60°.
+50√3 m ওখ টাৱাৰৰ শীৰ্ষৰ উন্নতি কোণ 60° হোৱা বিন্দুটো গুৰিৰ পৰা কিমান দূৰৈত?",25 m,50 m,50√3 m,100 m,B,Normal: d = (50√3) / tan 60° = (50√3) / √3 = 50 m. ⚡ Shortcut: Cancel √3!,yes
+"[Ch 10: Heights & Distances] Find the shadow length of a 10 m pole when the sun's angle of elevation is 30°.
+সূৰ্যৰ উন্নতি কোণ 30° হ’লে 10 m ওখ খুঁটা এটাৰ ছাঁৰ দৈৰ্ঘ্য কিমান?",10/√3 m,10 m,10√2 m,10√3 m,D,"Normal: shadow = 10 / tan 30° = 10√3 m. ⚡ Shortcut: At 30°, Shadow = Height × √3!",yes
+"[Ch 10: Heights & Distances] A kite flies with a 100 m taut string making 30° with the ground. Find its vertical height.
+100 m দীঘল সূতাৰে উৰা চিলা এখনে ভূমিৰ লগত 30° কোণ কৰিলে তাৰ উচ্চতা কিমান?",50 m,50√2 m,50√3 m,100√3 m,A,"Normal: h = 100 × sin 30° = 100 × (1/2) = 50 m. ⚡ Shortcut: In 30-60-90, opp 30° = Hyp / 2!",yes
+"[Ch 10: Heights & Distances] A kite flies on a 40√2 m string inclined at 45° to the ground. Find its height.
+40√2 m সূতাত 45° কোণত উৰা চিলা এখনৰ উচ্চতা কিমান?",20 m,40 m,40√2 m,80 m,B,Normal: h = 40√2 × sin 45° = 40√2 × (1/√2) = 40 m. ⚡ Shortcut: Drop √2!,yes
+"[Ch 10: Heights & Distances] A kite flies at a height of 60 m with string inclined at 60° to the ground. Find the length of the string.
+60 m উচ্চতাত 60° কোণত উৰা চিলা এখনৰ সূতাৰ দৈৰ্ঘ্য কিমান?",30√3 m,40√3 m,60√3 m,120 m,B,Normal: sin 60° = 60 / L ⇒ L = 60 / (√3/2) = 120 / √3 = 40√3 m. ⚡ Shortcut: 120/√3 = (120/3)√3 = 40√3!,yes
+"[Ch 10: Heights & Distances] A 15 m ladder leans against a wall making 60° with the ground. Find the distance of its foot from the wall.
+15 m দীঘল জখলা এডালে মাটিৰ লগত 60° কোণ কৰি দেৱালত লাগিছে। গুৰিৰ পৰা দেৱালৰ দূৰত্ব কিমান?",5 m,7.5 m,7.5√3 m,10 m,B,Normal: d = 15 × cos 60° = 15 × (1/2) = 7.5 m. ⚡ Shortcut: Adjacent to 60° = Hyp / 2!,yes
+"[Ch 10: Heights & Distances] A 10 m ladder leans against a wall making 30° with the ground. How high up the wall does it reach?
+10 m দীঘল জখলা এডালে মাটিৰ লগত 30° কোণ কৰিলে দেৱালত কিমান ওখলৈ পাব?",5 m,5√2 m,5√3 m,8 m,A,Normal: h = 10 × sin 30° = 10 × (1/2) = 5 m. ⚡ Shortcut: Opposite 30° = Hyp / 2!,yes
+"[Ch 10: Heights & Distances] A tree breaks due to storm; the top touches the ground 8 m from its base at 30°. Find the original height of the tree.
+ধুমুহাত ভগা গছ এজোপাৰ আগটো গুৰিৰ পৰা 8 m দূৰত 30° কোণত মাটিত লাগিল। গছজোপাৰ মুঠ উচ্চতা কিমান?",8√3 m,12 m,16 m,16√3 m,A,"Normal: Upright h = 8 tan 30° = 8/√3; Broken part L = 8/cos 30° = 16/√3. Total = 24/√3 = 8√3 m. ⚡ Shortcut: At 30°, Total height = Base × √3!",yes
+"[Ch 10: Heights & Distances] A broken tree's top touches the ground 10 m away at 45°. Find the original height of the tree.
+ভগা গছ এজোপাৰ আগটো গুৰিৰ পৰা 10 m দূৰত 45° কোণত মাটিত লাগিল। মুঠ উচ্চতা কিমান?",10√2 m,20 m,10(1 + √2) m,10√3 m,C,"Normal: Upright = 10 m, Broken = 10√2 m. Total = 10 + 10√2 = 10(1 + √2) m. ⚡ Shortcut: At 45°, Total = d(1 + √2)!",yes
+"[Ch 10: Heights & Distances] From the top of a 25 m building, the angle of depression to a car on the ground is 45°. Find the car's distance.
+25 m ওখ ঘৰৰ ওপৰৰ পৰা গাড়ী এখনৰ অৱনতি কোণ 45° হ’লে গাড়ীখনৰ দূৰত্ব কিমান?",12.5 m,25 m,25√2 m,25√3 m,B,"Normal: Depression = Elevation = 45°. Distance = 25 / tan 45° = 25 m. ⚡ Shortcut: At 45°, Distance = Height!",yes
+"[Ch 10: Heights & Distances] From a 60 m lighthouse, the angle of depression of a boat is 30°. Find the boat's distance from the base.
+60 m ওখ লাইটহাউছৰ পৰা নাও এখনৰ অৱনতি কোণ 30° হ’লে নাওখনৰ দূৰত্ব কিমান?",20√3 m,60 m,60√2 m,60√3 m,D,"Normal: d = 60 / tan 30° = 60√3 m. ⚡ Shortcut: At 30°, Base = Height × √3!",yes
+"[Ch 10: Heights & Distances] From a 30√3 m high cliff, the angle of depression to a boat is 60°. Find the boat's distance.
+30√3 m ওখ পাহাৰৰ পৰা নাও এখনৰ অৱনতি কোণ 60° হ’লে নাওখনৰ দূৰত্ব কিমান?",15 m,30 m,30√3 m,90 m,B,Normal: d = (30√3) / tan 60° = (30√3) / √3 = 30 m. ⚡ Shortcut: Cancel √3!,yes
+"[Ch 10: Heights & Distances] Between any two points A (lower) and B (higher), the angle of elevation from A to B and depression from B to A are:
+A (তলত) আৰু B (ওপৰত) বিন্দুৰ মাজৰ উন্নতি কোণ আৰু অৱনতি কোণ:",Complementary,Supplementary,Equal,Unrelated,C,"Normal: Because horizontal lines of sight are parallel, alternate interior angles are equal. ⚡ Shortcut: Elevation = Depression!",yes
+"[Ch 10: Heights & Distances] A 1.5 m tall observer stands 28.5 m from a chimney. The elevation to the top is 45°. Find the chimney's height.
+1.5 m ওখ মানুহ এজন চিমনিৰ পৰা 28.5 m দূৰত থিয় হৈ আছে। উন্নতি কোণ 45° হ’লে চিমনিৰ উচ্চতা কিমান?",27 m,28.5 m,30 m,31.5 m,C,Normal: Height above eye = 28.5 × tan 45° = 28.5 m. Add observer height: 28.5 + 1.5 = 30 m. ⚡ Trap: Don't forget to add eye height (1.5 m)!,yes
+"[Ch 10: Heights & Distances] A 1.6 m observer stands 20 m from a tower with angle of elevation 45°. Find the tower's total height.
+1.6 m ওখ মানুহ এজন টাৱাৰৰ পৰা 20 m দূৰত থিয় হৈ আছে। উন্নতি কোণ 45° হ’লে টাৱাৰৰ উচ্চতা কিমান?",18.4 m,20 m,21.6 m,22.6 m,C,"Normal: Tower height = 20 + 1.6 = 21.6 m. ⚡ Shortcut: At 45°, Total = d + observer height!",yes
+"[Ch 10: Heights & Distances] A tower's shadow shortens by 20 m when sun's elevation rises from 30° to 60°. Find the tower's height.
+সূৰ্যৰ উন্নতি কোণ 30° ৰ পৰা 60° লৈ বাঢ়োতে টাৱাৰৰ ছাঁ 20 m কমিল। টাৱাৰৰ উচ্চতা কিমান?",10 m,10√3 m,20 m,20√3 m,B,Normal: d = h(cot 30° − cot 60°) ⇒ 20 = h(√3 − 1/√3) = h(2/√3) ⇒ h = 10√3 m. ⚡ Shortcut: 30°→60° gap d ⇒ h = (d√3) / 2!,yes
+"[Ch 10: Heights & Distances] A tower's shadow lengthens by 10 m when elevation drops from 45° to 30°. Find the tower's height.
+উন্নতি কোণ 45° ৰ পৰা 30° লৈ কমাতে টাৱাৰৰ ছাঁ 10 m বাঢ়িল। উচ্চতা কিমান?",5(√3 − 1) m,5(√3 + 1) m,10√3 m,10(√3 + 1) m,B,Normal: 10 = h(√3 − 1) ⇒ h = 10/(√3 − 1) = 10(√3 + 1)/2 = 5(√3 + 1) m. ⚡ Shortcut: 45°→30° ⇒ h = d(√3 + 1)/2!,yes
+"[Ch 10: Heights & Distances] Two poles of equal height stand on opposite sides of an 80 m road. Elevations from a point between them are 60° and 30°. Find each pole's height.
+80 m বহল ৰাস্তাৰ দুয়োকাষে সমান উচ্চতাৰ দুটা খুঁটা আছে। এটা বিন্দুৰ পৰা উন্নতি কোণ 60° আৰু 30° হ’লে খুঁটাৰ উচ্চতা কিমান?",20 m,20√3 m,40 m,40√3 m,B,Normal: 80 = h(cot 60° + cot 30°) = h(1/√3 + √3) = h(4/√3) ⇒ h = 20√3 m. ⚡ Shortcut: Opposite 30°/60° ⇒ h = (Road × √3) / 4!,yes
+"[Ch 10: Heights & Distances] In Q25 above (80 m road, 60° and 30°), find the distance of the point from the closer (60°) pole.
+ওপৰৰ Q25 ত (80 m ৰাস্তা, 60° আৰু 30°), ওচৰৰ (60°) খুঁটাটোৰ পৰা বিন্দুটোৰ দূৰত্ব কিমান?",20 m,30 m,40 m,60 m,A,Normal: x = h / tan 60° = (20√3) / √3 = 20 m (and from 30° pole = 60 m). ⚡ Shortcut: Split 80 in ratio 1 : 3 → 20 m & 60 m!,yes
+"[Ch 10: Heights & Distances] From the top of a 10 m building, elevation to a tower's top is 45° and depression to its foot is 45°. Find tower height.
+10 m ওখ ঘৰৰ ওপৰৰ পৰা টাৱাৰৰ শীৰ্ষৰ উন্নতি কোণ 45° আৰু গুৰিৰ অৱনতি কোণ 45° হ’লে টাৱাৰৰ উচ্চতা কিমান?",10 m,15 m,20 m,25 m,C,Normal: Distance between them = 10 / tan 45° = 10 m. Height above building = 10 tan 45° = 10 m. Total = 10 + 10 = 20 m. ⚡ Shortcut: Both 45° ⇒ Tower = 2 × Building!,yes
+"[Ch 10: Heights & Distances] Two ships are on the SAME side of a 100 m lighthouse with angles of depression 30° and 45°. Find the distance between them.
+100 m লাইটহাউছৰ একেটা ফালে থকা দুখন জাহাজৰ অৱনতি কোণ 30° আৰু 45° হ’লে সিহঁতৰ মাজৰ দূৰত্ব কিমান?",100√3 m,100(√3 − 1) m,100(√3 + 1) m,200 m,B,"Normal: d₁ = 100√3 m, d₂ = 100 m. Same side ⇒ subtract: 100√3 − 100 = 100(√3 − 1) m. ⚡ Shortcut: Same side = SUBTRACT!",yes
+"[Ch 10: Heights & Distances] Two ships are on OPPOSITE sides of a 100 m lighthouse, each with angle of depression 45°. Find the distance between them.
+100 m লাইটহাউছৰ বিপৰীত ফালে থকা দুখন জাহাজৰ অৱনতি কোণ 45° কৈ হ’লে সিহঁতৰ দূৰত্ব কিমান?",100 m,100√2 m,200 m,200√2 m,C,Normal: Each ship is 100 m away. Opposite sides ⇒ add: 100 + 100 = 200 m. ⚡ Shortcut: Opposite sides = ADD!,yes
+"[Ch 10: Heights & Distances] As the angle of elevation of the sun increases from 30° to 60°, the length of a pole's shadow:
+সূৰ্যৰ উন্নতি কোণ 30° ৰ পৰা 60° লৈ বাঢ়িলে খুঁটা এটাৰ ছাঁৰ দৈৰ্ঘ্য:",Increases (বাঢ়ে),Decreases (কমে),Remains same (একে থাকে),Becomes zero (শূন্য হয়),B,"Normal: Shadow = h / tan θ. As θ rises from 30° to 60°, tan θ increases, so shadow decreases! ⚡ Shortcut: Higher sun → shorter shadow!",yes
+"[2025 P1 Q12 • REAL PYQ] A batsman's average in 84 innings is 45. Highest score A exceeds lowest score B by 120. Excluding A & B, avg of 82 innings is 43. Find A.
+৮৪ ইনিংছত বেটছমেনৰ গড় ৪৫। সৰ্বোচ্চ A আৰু সৰ্বনিম্ন B ৰ পাৰ্থক্য ১২০। A, B বাদ দি ৮২ ইনিংছৰ গড় ৪৩ হ’লে A কিমান?",175,181,187,192,C,Normal: A + B = (84×45) − (82×43) = 3780 − 3526 = 254. Given A − B = 120. Add both: 2A = 374 ⇒ A = 187. ⚡ Shortcut: Gap method: 2×45 + 82×2 = 90 + 164 = 254 ⇒ A = (254+120)/2 = 187! Official Key: (C).,yes
+"[2025 P2 Q16 • REAL PYQ] Avg age of 24 students is 14y 3m. When 6 new join, avg of 30 becomes 13y 4m. If one new student is 12y 7m, find avg age of the other 5.
+২৪ জনৰ গড় বয়স ১৪ বছৰ ৩ মাহ। ৬ জন নতুন যোগ দিলে ৩০ জনৰ গড় ১৩ বছৰ ৪ মাহ হয়। এজনৰ বয়স ১২ বছৰ ৭ মাহ হ’লে বাকী ৫ জনৰ গড় কিমান?",8 yrs 7 mo,8 yrs 11 mo,9 yrs 3 mo,9 yrs 1 mo,D,Normal: In months: 24×171 = 4104; 30×160 = 4800. Sum of 6 new = 4800 − 4104 = 696 mo. Subtract 12y 7m (151 mo) = 545 mo. Avg of 5 = 545 / 5 = 109 mo = 9 yrs 1 mo. ⚡ Shortcut: Work purely in months! Official Key: (D).,yes
+"[Ch 11: Statistics, Average & Probability] Find the arithmetic mean of 10, 20, 30, 40, and 50.
+10, 20, 30, 40 আৰু 50 ৰ গাণিতিক গড় কিমান?",25,30,35,40,B,"Normal: Sum = 150, count = 5 ⇒ Mean = 150 / 5 = 30. ⚡ Shortcut: In an AP (equal gap), Mean = Middle term = 30!",yes
+"[Ch 11: Statistics, Average & Probability] Find the mean of the first 10 natural numbers (1 to 10).
+প্ৰথম ১০টা স্বাভাৱিক সংখ্যাৰ (1–10) গড় কিমান?",5,5.5,6,55,B,Normal: Sum = 10×11/2 = 55 ⇒ Mean = 55/10 = 5.5. ⚡ Shortcut: (First + Last) / 2 = (1 + 10)/2 = 5.5!,yes
+"[Ch 11: Statistics, Average & Probability] Find the mean of the first 5 prime numbers.
+প্ৰথম ৫টা মৌলিক সংখ্যাৰ গড় কিমান?",5.2,5.4,5.6,5.8,C,"Normal: First 5 primes = 2, 3, 5, 7, 11 (1 is NOT prime!). Sum = 28 ⇒ Mean = 28 / 5 = 5.6. ⚡ Trap: Always start primes at 2!",yes
+"[Ch 11: Statistics, Average & Probability] If the mean of 5, 8, x, 12, and 15 is 10, find x.
+5, 8, x, 12 আৰু 15 ৰ গড় 10 হ’লে x কিমান?",8,9,10,11,C,Normal: Total sum = 5 × 10 = 50. Known sum = 5+8+12+15 = 40 ⇒ x = 50 − 40 = 10. ⚡ Shortcut: Target×Count − Known!,yes
+"[Ch 11: Statistics, Average & Probability] The mean of 6 numbers is 15. If each number is increased by 4, find the new mean.
+6টা সংখ্যাৰ গড় 15। প্ৰতিটো সংখ্যা 4 বঢ়ালে নতুন গড় কিমান হ’ব?",15,19,24,39,B,Normal: Adding a constant k to every value shifts the mean by +k: 15 + 4 = 19. ⚡ Shortcut: Same operation applies to the mean!,yes
+"[Ch 11: Statistics, Average & Probability] The mean of 5 numbers is 12. If each number is multiplied by 3, find the new mean.
+5টা সংখ্যাৰ গড় 12। প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰিলে নতুন গড় কিমান?",15,24,36,48,C,Normal: Multiplying every value by 3 multiplies the mean by 3: 12 × 3 = 36. ⚡ Shortcut: 12 × 3 = 36!,yes
+"[Ch 11: Statistics, Average & Probability] Find the median of: 3, 7, 2, 9, 5.
+মধ্যমা (Median) উলিওৱা: 3, 7, 2, 9, 5।",3,5,7,9,B,"Normal: Sort ascending: 2, 3, 5, 7, 9. For n = 5 (odd), middle 3rd term = 5. ⚡ Trap: ALWAYS sort the data first!",yes
+"[Ch 11: Statistics, Average & Probability] Find the median of: 4, 8, 2, 10, 6, 12.
+মধ্যমা (Median) উলিওৱা: 4, 8, 2, 10, 6, 12।",6,7,8,9,B,"Normal: Sort: 2, 4, 6, 8, 10, 12. For n = 6 (even), average of middle two: (6 + 8)/2 = 7. ⚡ Shortcut: Avg of 3rd & 4th sorted terms!",yes
+"[Ch 11: Statistics, Average & Probability] Find the mode of: 2, 4, 3, 4, 5, 4, 2, 6.
+বহুলক (Mode) উলিওৱা: 2, 4, 3, 4, 5, 4, 2, 6।",2,3,4,5,C,"Normal: 4 appears 3 times (most frequently), so Mode = 4. ⚡ Shortcut: Mode = Most repeated value!",yes
+"[Ch 11: Statistics, Average & Probability] Find the range of: 12, 5, 19, 8, 25, 10.
+পৰিসৰ (Range) উলিওৱা: 12, 5, 19, 8, 25, 10।",15,18,20,25,C,Normal: Range = Maximum − Minimum = 25 − 5 = 20. ⚡ Shortcut: Biggest − Smallest!,yes
+"[Ch 11: Statistics, Average & Probability] Which empirical formula connects Mean, Median, and Mode?
+গড়, মধ্যমা আৰু বহুলকৰ মাজৰ সঠিক সম্পৰ্কটো কি?",Mode = 2 Median − 3 Mean,Mode = 3 Median − 2 Mean,Mode = 3 Mean − 2 Median,Mean = 3 Median − 2 Mode,B,Normal: Empirical relationship: Mode = 3 × Median − 2 × Mean. ⚡ Memory Aid: Alphabetical trick — Mo = 3Me − 2M!,yes
+"[Ch 11: Statistics, Average & Probability] If Mean = 20 and Median = 22, find the Mode using the empirical formula.
+গড় = 20 আৰু মধ্যমা = 22 হ’লে বহুলক কিমান?",24,25,26,28,C,Normal: Mode = 3(22) − 2(20) = 66 − 40 = 26. ⚡ Shortcut: 66 − 40 = 26!,yes
+"[Ch 11: Statistics, Average & Probability] Cumulative frequency (CF) in a grouped frequency table is mainly used to find the:
+বৰ্গীকৃত বাৰংবাৰতা তালিকাত সঞ্চয়ী বাৰংবাৰতা (CF) মূলতঃ কি উলিয়াবলৈ ব্যৱহাৰ কৰা হয়?",Mean (গড়),Median (মধ্যমা),Mode (বহুলক),Range (পৰিসৰ),B,Normal: Cumulative frequency locates the median class where N/2 falls. ⚡ Shortcut: CF → Median!,yes
+"[Ch 11: Statistics, Average & Probability] A batsman scores 50 runs in his 11th inning and raises his average by 2 runs. What is his new average?
+১১ সংখ্যক ইনিংছত ৫০ ৰাণ কৰি বেটছমেনৰ গড় ২ বাঢ়িল। নতুন গড় কিমান?",28,30,32,34,B,Normal: Let old avg = x. 10x + 50 = 11(x + 2) ⇒ 10x + 50 = 11x + 22 ⇒ x = 28. New avg = 28 + 2 = 30. ⚡ Shortcut: New Avg = 50 − (10 × 2) = 30!,yes
+"[Ch 11: Statistics, Average & Probability] Average weight of 10 boys increases by 1.5 kg when a 40 kg boy is replaced by a new boy. Find the new boy's weight.
+40 kg ওজনৰ ল’ৰা এজনৰ ঠাইত নতুন ল’ৰা আহোতে ১০ জনৰ গড় ওজন 1.5 kg বাঢ়িল। নতুন ল’ৰাজনৰ ওজন কিমান?",45 kg,50 kg,55 kg,60 kg,C,Normal: Total weight gain = 10 × 1.5 = 15 kg. New boy's weight = 40 + 15 = 55 kg. ⚡ Shortcut: Replaced + (n × increase)!,yes
+"[Ch 11: Statistics, Average & Probability] The average of 3 numbers is 20 and the average of 2 other numbers is 15. Find the combined average of all 5.
+3টা সংখ্যাৰ গড় 20 আৰু আন 2টাৰ গড় 15। 5টা সংখ্যাৰ মুঠ গড় কিমান?",17,17.5,18,18.5,C,Normal: Total sum = (3 × 20) + (2 × 15) = 60 + 30 = 90. Combined avg = 90 / 5 = 18. ⚡ Shortcut: Weighted mean = 90/5 = 18!,yes
+"[Ch 11: Statistics, Average & Probability] What is the probability of an impossible event?
+অসম্ভৱ ঘটনা এটাৰ সম্ভাৱিতা কিমান?",−1,0,0.5,1,B,"Normal: An impossible event has 0 favourable outcomes, so P = 0. ⚡ Shortcut: Impossible = 0, Sure = 1!",yes
+"[Ch 11: Statistics, Average & Probability] What is the probability of a sure (certain) event?
+নিশ্চিত ঘটনা এটাৰ সম্ভাৱিতা কিমান?",0,0.5,1,100,C,"Normal: All outcomes are favourable, so P = 1 (i.e., 100%, written as 1 in probability). ⚡ Shortcut: Sure = 1!",yes
+"[Ch 11: Statistics, Average & Probability] If P(E) = 0.35, find P(not E).
+P(E) = 0.35 হ’লে P(E নহয়) কিমান?",0.35,0.55,0.65,0.75,C,Normal: P(not E) = 1 − P(E) = 1 − 0.35 = 0.65. ⚡ Shortcut: Complement sum = 1!,yes
+"[Ch 11: Statistics, Average & Probability] Which of the following values CANNOT be the probability of an event?
+তলৰ কোনটো মান কোনো ঘটনাৰ সম্ভাৱিতা হ’ব নোৱাৰে?",0,0.45,2/3,1.2,D,"Normal: Probability always satisfies 0 ≤ P(E) ≤ 1. Since 1.2 > 1, it is impossible! ⚡ Shortcut: Never 1!",yes
+"[Ch 11: Statistics, Average & Probability] A fair coin is tossed once. Find the probability of getting a Head.
+মুদ্ৰা এটা এবাৰ টছ কৰিলে হেড (Head) পোৱাৰ সম্ভাৱিতা কিমান?",1/4,1/2,3/4,1,B,"Normal: Outcomes = {H, T} (2 total), favourable = {H} (1) ⇒ P = 1/2. ⚡ Shortcut: 1/2!",yes
+"[Ch 11: Statistics, Average & Probability] Two fair coins are tossed together. Find the probability of getting EXACTLY one Head.
+দুটা মুদ্ৰা একেলগে টছ কৰিলে ঠিক এটা হেড পোৱাৰ সম্ভাৱিতা কিমান?",1/4,1/2,3/4,1,B,"Normal: Sample space = {HH, HT, TH, TT} (4). Exactly one Head = {HT, TH} (2) ⇒ P = 2/4 = 1/2. ⚡ Shortcut: 2 out of 4 = 1/2!",yes
+"[Ch 11: Statistics, Average & Probability] Two fair coins are tossed together. Find the probability of getting AT LEAST one Head.
+দুটা মুদ্ৰা একেলগে টছ কৰিলে কমেও এটা হেড পোৱাৰ সম্ভাৱিতা কিমান?",1/4,1/2,3/4,1,C,Normal: P(at least 1 H) = 1 − P(no H) = 1 − P(TT) = 1 − 1/4 = 3/4. ⚡ Shortcut: Subtract 'all tails' from 1!,yes
+"[Ch 11: Statistics, Average & Probability] A fair die is thrown once. Find the probability of getting an even number.
+লুডু গুটি এটা এবাৰ দলিয়ালে যুগ্ম সংখ্যা পোৱাৰ সম্ভাৱিতা কিমান?",1/6,1/3,1/2,2/3,C,"Normal: Even faces = {2, 4, 6} (3) out of 6 ⇒ P = 3/6 = 1/2. ⚡ Shortcut: Half of 1–6 are even!",yes
+"[Ch 11: Statistics, Average & Probability] A fair die is thrown once. Find the probability of getting a prime number.
+লুডু গুটি এটা এবাৰ দলিয়ালে মৌলিক সংখ্যা পোৱাৰ সম্ভাৱিতা কিমান?",1/6,1/3,1/2,2/3,C,"Normal: Prime faces = {2, 3, 5} (3 out of 6; 1 is NOT prime!). P = 3/6 = 1/2. ⚡ Trap: 1 is NOT prime!",yes
+"[Ch 11: Statistics, Average & Probability] Two fair dice are thrown together. Find the probability that the sum is 7.
+দুটা লুডু গুটি একেলগে দলিয়ালে যোগফল 7 হোৱাৰ সম্ভাৱিতা কিমান?",1/12,1/9,1/6,5/36,C,"Normal: Total outcomes = 36. Sum = 7 pairs: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) → 6 pairs. P = 6/36 = 1/6. ⚡ Shortcut: Sum 7 is the MOST likely sum (6/36 = 1/6)!",yes
+"[Ch 11: Statistics, Average & Probability] A bag contains 3 red, 5 blue, and 2 green balls. One ball is drawn at random. Find P(blue).
+মোনা এটাত 3টা ৰঙা, 5টা নীলা আৰু 2টা সেউজীয়া বল আছে। এটা বল তুলিলে নীলা হোৱাৰ সম্ভাৱিতা কিমান?",3/10,1/2,1/5,2/5,B,Normal: Total balls = 3 + 5 + 2 = 10. Blue = 5 ⇒ P(blue) = 5/10 = 1/2. ⚡ Shortcut: 5 out of 10 = 1/2!,yes
+"[Ch 11: Statistics, Average & Probability] One card is drawn from a standard deck of 52 playing cards. Find the probability of getting a King.
+52 খন তাচপাতৰ পৰা এখন পাত তুলিলে ৰজা (King) হোৱাৰ সম্ভাৱিতা কিমান?",1/52,1/26,1/13,4/13,C,Normal: There are 4 Kings in 52 cards ⇒ P(King) = 4/52 = 1/13. ⚡ Shortcut: Any single rank = 4/52 = 1/13!,yes
+"[2025 P1 Q44 • REAL PYQ] If the length of a rectangle is increased by 10% and width is decreased by 10%, its area will:
+আয়তক্ষেত্ৰ এটাৰ দীঘ ১০% বঢ়াই প্ৰস্থ ১০% কমালে কালিৰ কি পৰিৱৰ্তন হ’ব?",Remain unchanged,Increase by 1%,Decrease by 1%,Decrease by 2%,C,Normal: 1.10 × 0.90 = 0.99 = 99% ⇒ 1% decrease. ⚡ Shortcut: +x% and −x% ALWAYS gives −x²/100 = −10²/100 = −1%! Official Key: (C).,yes
+"[Ch 12: Mensuration 2D & 3D] Find the perimeter of a rectangle of length 12 cm and breadth 8 cm.
+দীঘ 12 cm আৰু প্ৰস্থ 8 cm হোৱা আয়তক্ষেত্ৰৰ পৰিসীমা কিমান?",20 cm,32 cm,40 cm,96 cm,C,Normal: P = 2(l + b) = 2(12 + 8) = 40 cm. ⚡ Shortcut: Sum × 2 = 20 × 2 = 40!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a square of side 9 cm.
+9 cm বাহুৰ বৰ্গক্ষেত্ৰ এটাৰ কালি কিমান?",36 cm²,72 cm²,81 cm²,90 cm²,C,Normal: Area = a² = 9² = 81 cm². ⚡ Shortcut: Square the side!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a square whose diagonal is 10 cm.
+10 cm কৰ্ণ থকা বৰ্গক্ষেত্ৰ এটাৰ কালি কিমান?",25 cm²,50 cm²,100 cm²,200 cm²,B,Normal: Area = d² / 2 = 10² / 2 = 100 / 2 = 50 cm². ⚡ Shortcut: Half of diagonal squared!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a triangle with base 14 cm and height 9 cm.
+ভূমি 14 cm আৰু উচ্চতা 9 cm হোৱা ত্ৰিভুজ এটাৰ কালি কিমান?",56 cm²,63 cm²,72 cm²,126 cm²,B,Normal: Area = (1/2) × b × h = (1/2) × 14 × 9 = 63 cm². ⚡ Shortcut: 7 × 9 = 63!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of an equilateral triangle of side 6 cm.
+6 cm বাহুৰ সমবাহু ত্ৰিভুজ এটাৰ কালি কিমান?",6√3 cm²,9√3 cm²,12√3 cm²,18√3 cm²,B,Normal: Area = (√3 / 4) × a² = (√3 / 4) × 36 = 9√3 cm². ⚡ Shortcut: (√3/4)a²!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a parallelogram with base 15 cm and height 8 cm.
+ভূমি 15 cm আৰু উচ্চতা 8 cm হোৱা সামান্তৰিকৰ কালি কিমান?",60 cm²,90 cm²,120 cm²,150 cm²,C,Normal: Area = base × height = 15 × 8 = 120 cm². ⚡ Shortcut: No 1/2 factor for parallelogram!,yes
+"[Ch 12: Mensuration 2D & 3D] The diagonals of a rhombus are 10 cm and 14 cm. Find its area.
+10 cm আৰু 14 cm কৰ্ণ থকা ৰম্বাছৰ কালি কিমান?",35 cm²,70 cm²,100 cm²,140 cm²,B,Normal: Area = (1/2) × d₁ × d₂ = (1/2) × 10 × 14 = 70 cm². ⚡ Shortcut: 5 × 14 = 70!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a trapezium with parallel sides 12 cm and 8 cm and height 5 cm.
+সমান্তৰাল বাহু 12 cm, 8 cm আৰু উচ্চতা 5 cm হোৱা ট্ৰেপিজিয়ামৰ কালি কিমান?",40 cm²,48 cm²,50 cm²,100 cm²,C,Normal: Area = (1/2) × (a + b) × h = (1/2) × 20 × 5 = 50 cm². ⚡ Shortcut: Average of parallel sides × height = 10 × 5 = 50!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the circumference of a circle of radius 7 cm (use π = 22/7).
+7 cm ব্যাসাৰ্ধৰ বৃত্তৰ পৰিধি কিমান? (π = 22/7)",22 cm,44 cm,88 cm,154 cm,B,"Normal: C = 2πr = 2 × (22/7) × 7 = 44 cm. ⚡ Magic 7 Table: r=7 ⇒ C=44, Area=154!",yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a circle of radius 7 cm (use π = 22/7).
+7 cm ব্যাসাৰ্ধৰ বৃত্তৰ কালি কিমান? (π = 22/7)",44 cm²,88 cm²,154 cm²,308 cm²,C,Normal: A = πr² = (22/7) × 7 × 7 = 154 cm². ⚡ Magic 7 Table: r=7 ⇒ A=154!,yes
+"[Ch 12: Mensuration 2D & 3D] If the radius of a circle is doubled, its area becomes:
+বৃত্ত এটাৰ ব্যাসাৰ্ধ দুগুণ কৰিলে তাৰ কালি কিমান গুণ হ’ব?",2 times,3 times,4 times,8 times,C,Normal: A ∝ r² ⇒ (2r)² = 4r² ⇒ 4 times! ⚡ Shortcut: Area scales as k²!,yes
+"[Ch 12: Mensuration 2D & 3D] If the radius of a circle is doubled, its circumference becomes:
+বৃত্ত এটাৰ ব্যাসাৰ্ধ দুগুণ কৰিলে তাৰ পৰিধি কিমান গুণ হ’ব?",2 times,3 times,4 times,Same,A,Normal: C ∝ r ⇒ doubling r doubles C (2 times). ⚡ Shortcut: Length scales as k!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the perimeter of a semicircle of radius 7 cm (π = 22/7).
+7 cm ব্যাসাৰ্ধৰ অৰ্ধবৃত্ত এটাৰ পৰিসীমা কিমান? (π = 22/7)",22 cm,29 cm,36 cm,44 cm,C,Normal: Perimeter = πr + 2r = 22 + 14 = 36 cm. ⚡ Trap: Don't forget the diameter (2r = 14)!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a circular ring with outer radius 10 cm and inner radius 6 cm.
+বাহিৰৰ ব্যাসাৰ্ধ 10 cm আৰু ভিতৰৰ 6 cm হোৱা বৃত্তাকাৰ আঙঠিৰ কালি কিমান?",16π cm²,36π cm²,64π cm²,100π cm²,C,Normal: Area = π(R² − r²) = π(100 − 36) = 64π cm². ⚡ Shortcut: π(R+r)(R−r) = π(16)(4) = 64π!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the length of an arc of a circle of radius 7 cm subtending an angle of 90° at the centre.
+7 cm ব্যাসাৰ্ধৰ বৃত্তত 90° কেন্দ্ৰীয় কোণৰ চাপৰ (Arc) দৈৰ্ঘ্য কিমান?",7 cm,11 cm,22 cm,38.5 cm,B,Normal: Arc = (θ/360°) × 2πr = (1/4) × 44 = 11 cm. ⚡ Shortcut: Quarter circle = 44 / 4 = 11!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of a sector of a circle of radius 7 cm and central angle 90°.
+7 cm ব্যাসাৰ্ধৰ বৃত্তত 90° কোণৰ বৃত্তকলাৰ (Sector) কালি কিমান?",11 cm²,22 cm²,38.5 cm²,77 cm²,C,Normal: Sector Area = (90°/360°) × πr² = (1/4) × 154 = 38.5 cm². ⚡ Shortcut: Quarter circle = 154 / 4 = 38.5!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the volume of a cube of edge 5 cm.
+5 cm বাহুৰ ঘনক (Cube) এটাৰ আয়তন কিমান?",25 cm³,75 cm³,125 cm³,150 cm³,C,Normal: V = a³ = 5³ = 125 cm³. ⚡ Shortcut: Cube the edge!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the Total Surface Area (TSA) of a cube of edge 4 cm.
+4 cm বাহুৰ ঘনক এটাৰ মুঠ পৃষ্ঠকালি (TSA) কিমান?",64 cm²,80 cm²,96 cm²,128 cm²,C,Normal: TSA = 6a² = 6 × 16 = 96 cm². ⚡ Shortcut: 6 square faces!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the length of the longest diagonal of a cube of edge 6 cm.
+6 cm বাহুৰ ঘনক এটাৰ আটাইতকৈ দীঘল কৰ্ণৰ দৈৰ্ঘ্য কিমান?",6 cm,6√2 cm,6√3 cm,12 cm,C,"Normal: Space diagonal = a√3 = 6√3 cm. ⚡ Shortcut: Face diag = a√2, Space diag = a√3!",yes
+"[Ch 12: Mensuration 2D & 3D] Find the volume of a cuboid of dimensions 10 cm × 6 cm × 4 cm.
+10 cm × 6 cm × 4 cm জোখৰ আয়তীয় ঘনকৰ আয়তন কিমান?",120 cm³,180 cm³,240 cm³,280 cm³,C,Normal: V = l × b × h = 10 × 6 × 4 = 240 cm³. ⚡ Shortcut: Multiply all three!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the length of the longest rod that can be placed in a room 12 m × 4 m × 3 m.
+12 m × 4 m × 3 m জোখৰ কোঠা এটাত ৰাখিব পৰা আটাইতকৈ দীঘল মাৰিডালৰ দৈৰ্ঘ্য কিমান?",12 m,13 m,14 m,15 m,B,"Normal: d = √(12² + 4² + 3²) = √(144 + 16 + 9) = √169 = 13 m. ⚡ Shortcut: 3-4-5 → 5, then 5-12-13!",yes
+"[Ch 12: Mensuration 2D & 3D] Find the area of the four walls (LSA) of a room of length 10 m, breadth 6 m, and height 5 m.
+10 m দীঘ, 6 m প্ৰস্থ আৰু 5 m উচ্চতাৰ কোঠা এটাৰ চাৰিওখন বেৰৰ কালি কিমান?",120 m²,150 m²,160 m²,300 m²,C,Normal: Area of 4 walls = 2(l + b)h = 2(16)(5) = 160 m². ⚡ Shortcut: Perimeter × Height!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7).
+7 cm ব্যাসাৰ্ধ আৰু 10 cm উচ্চতাৰ চুঙা (Cylinder) এটাৰ আয়তন কিমান?",440 cm³,770 cm³,"1,540 cm³","3,080 cm³",C,"Normal: V = πr²h = 154 × 10 = 1,540 cm³. ⚡ Shortcut: Base area (154) × height (10)!",yes
+"[Ch 12: Mensuration 2D & 3D] Find the Curved Surface Area (CSA) of a cylinder of radius 7 cm and height 10 cm (π = 22/7).
+7 cm ব্যাসাৰ্ধ আৰু 10 cm উচ্চতাৰ চুঙা এটাৰ বক্ৰ পৃষ্ঠকালি (CSA) কিমান?",220 cm²,440 cm²,748 cm²,"1,540 cm²",B,Normal: CSA = 2πrh = 2 × (22/7) × 7 × 10 = 440 cm². ⚡ Shortcut: Circumference (44) × height (10)!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the volume of a cone of radius 7 cm and height 9 cm (π = 22/7).
+7 cm ব্যাসাৰ্ধ আৰু 9 cm উচ্চতাৰ শংকু (Cone) এটাৰ আয়তন কিমান?",154 cm³,308 cm³,462 cm³,"1,386 cm³",C,Normal: V = (1/3)πr²h = (1/3) × 154 × 9 = 154 × 3 = 462 cm³. ⚡ Shortcut: 1/3 of cylinder!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the slant height (l) of a cone of radius 6 cm and vertical height 8 cm.
+6 cm ব্যাসাৰ্ধ আৰু 8 cm উচ্চতাৰ শংকু এটাৰ তিৰ্যক উচ্চতা (Slant height) কিমান?",9 cm,10 cm,12 cm,14 cm,B,Normal: l = √(r² + h²) = √(6² + 8²) = √100 = 10 cm. ⚡ Shortcut: 6-8-10 triplet!,yes
+"[Ch 12: Mensuration 2D & 3D] What is the ratio of the volume of a cone to a cylinder having the same base radius and height?
+একে ব্যাসাৰ্ধ আৰু উচ্চতাৰ শংকু আৰু চুঙা এটাৰ আয়তনৰ অনুপাত কিমান?",1 : 2,1 : 3,2 : 3,3 : 1,B,Normal: V(cone) = (1/3)πr²h and V(cylinder) = πr²h ⇒ ratio = 1 : 3. ⚡ Shortcut: 3 cones fill 1 cylinder!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the volume of a sphere of radius 3 cm (in terms of π).
+3 cm ব্যাসাৰ্ধৰ গোলক (Sphere) এটাৰ আয়তন কিমান (π ৰ ৰূপত)?",12π cm³,24π cm³,36π cm³,108π cm³,C,Normal: V = (4/3)πr³ = (4/3)π(27) = 4π(9) = 36π cm³. ⚡ Shortcut: Cancel one 3!,yes
+"[Ch 12: Mensuration 2D & 3D] Find the Total Surface Area (TSA) of a solid hemisphere of radius 7 cm (π = 22/7).
+7 cm ব্যাসাৰ্ধৰ এটা গোটা অৰ্ধগোলকৰ মুঠ পৃষ্ঠকালি (TSA) কিমান?",154 cm²,308 cm²,462 cm²,616 cm²,C,"Normal: Solid hemisphere TSA = 2πr² (curved) + πr² (flat base) = 3πr² = 3 × 154 = 462 cm². ⚡ Trap: Solid hemisphere is 3πr², NOT 2πr²!",yes
+"[2025 P1 Q14 • REAL PYQ] 8 boys and 15 girls finish a work in 3 days; 6 boys and 5 girls finish it in 6 days. In how many days can 1 girl alone finish it?
+৮ জন ল’ৰা আৰু ১৫ জনী ছোৱালীয়ে ৩ দিনত কাম এটা কৰে; ৬ জন ল’ৰা আৰু ৫ জনী ছোৱালীয়ে ৬ দিনত কৰে। ১ জনী ছোৱালীয়ে অকলে কেইদিনত কৰিব?",60 days,75 days,80 days,90 days,B,Normal: 3(8b+15g) = 6(6b+5g) ⇒ 24b+45g = 36b+30g ⇒ 12b = 15g ⇒ 4b = 5g ⇒ 8b = 10g. So (10g+15g) = 25g take 3 days ⇒ 1 girl takes 25 × 3 = 75 days. ⚡ Shortcut: Convert all to girls! Official Key: (B).,yes
+"[2025 P1 Q65 • REAL PYQ] At stop 1, half the passengers got off and 18 boarded. At stop 2, one-third got off and 16 boarded. Final count equaled the initial count. Find the initial count.
+প্ৰথম ষ্টপত আধা যাত্ৰী নামি ১৮ জন উঠিল। দ্বিতীয় ষ্টপত ১/৩ অংশ নামি ১৬ জন উঠিল। শেষত আৰম্ভণিৰ সমান যাত্ৰী হ’ল। আৰম্ভণিতে কিমান আছিল?",42,36,48,54,A,Normal: After stop 1: x/2 + 18. After stop 2: (2/3)(x/2 + 18) + 16 = x ⇒ x/3 + 12 + 16 = x ⇒ 2x/3 = 28 ⇒ x = 42. ⚡ Shortcut: Plug 42: 42→21+18=39→26+16=42! Official Key: (A).,yes
+"[2025 P1 Q81 • REAL PYQ] An inlet pipe fills a tank in 6 hours. Due to a leak (outlet), it takes 7 hours to fill. In how many hours can the outlet empty the full tank?
+ইনলেট নলীয়ে টেংকি ৬ ঘণ্টাত ভৰায়। ফুটা থকাৰ বাবে ৭ ঘণ্টা লাগে। অকল ফুটাটোৱে ভৰ্তি টেংকি কেই ঘণ্টাত খালী কৰিব?",42 hrs,36 hrs,30 hrs,28 hrs,A,Normal: Leak rate = 1/6 − 1/7 = 1/42 ⇒ 42 hours. ⚡ Shortcut: (a × b) / (b − a) = (6 × 7) / 1 = 42 hrs! Official Key: (A).,yes
+"[2025 P1 Q99 • REAL PYQ] Walking at 5/7 of his usual speed, a man takes 21 hours. How much time would he save at his usual speed?
+সাধাৰণ গতিৰ 5/7 গতিত গ’লে ২১ ঘণ্টা লাগে। সাধাৰণ গতিত গ’লে কিমান সময় ৰাহি হ’ব?",4 hrs,5 hrs,7 hrs,6 hrs,D,Normal: Speed ratio 5:7 ⇒ Time ratio 7:5. 7 parts = 21 hrs ⇒ 1 part = 3 hrs. Time saved = 2 parts = 6 hrs! ⚡ Shortcut: Difference (7−5=2) × 3 = 6 hrs! Official Key: (D).,yes
+"[2025 P1 Q121 • REAL PYQ] If x = 29, find the value of x⁵ − 30x⁴ + 30x³ − 30x² + 30x.
+x = 29 হ’লে x⁵ − 30x⁴ + 30x³ − 30x² + 30x ৰ মান কিমান?",0,1,30,29,D,"Normal: Replace 30 with (x + 1): x⁵ − (x+1)x⁴ + (x+1)x³ − (x+1)x² + (x+1)x. Every pair cancels, leaving only +x = 29! ⚡ Shortcut: Last remaining term = +x = 29! Official Key: (D).",yes
+"[2025 P1 Q130 • REAL PYQ] Evaluate: 1/2 + 1/6 + 1/12 + ... + 1/156.
+মান উলিওৱা: 1/2 + 1/6 + 1/12 + ... + 1/156।",11/12,12/13,13/14,1/13,B,Normal: Write as 1/(1·2) + 1/(2·3) + ... + 1/(12·13) = (1−1/2) + (1/2−1/3) + ... + (1/12−1/13) = 1 − 1/13 = 12/13. ⚡ Shortcut: First − Last = 1 − 1/13 = 12/13! Official Key: (B).,yes
+"[2025 P1 Q136 • REAL PYQ] Find the unit digit of 2⁵⁷.
+2⁵⁷ ৰ একক স্থানৰ অংকটো কি?",2,4,6,8,A,"Normal: Cycle of 2's unit digit repeats every 4 powers (2, 4, 8, 6). 57 ÷ 4 leaves remainder 1 ⇒ 2¹ = 2. ⚡ Shortcut: Divide power by 4 → rem 1 → 2¹ = 2! Official Key: (A).",yes
+"[2025 P2 Q8 • REAL PYQ] A+B finish a work in 12 days, B+C in 15 days, and C+A in 20 days. In how many days can C alone finish it?
+A+B ১২ দিনত, B+C ১৫ দিনত আৰু C+A ২০ দিনত কাম কৰে। C য়ে অকলে কেইদিনত কৰিব?",30 days,40 days,50 days,60 days,D,"Normal: LCM(12,15,20) = 60 units. Rates: A+B=5, B+C=4, C+A=3. Add: 2(A+B+C)=12 ⇒ A+B+C=6. C = 6 − 5 = 1 unit/day ⇒ 60/1 = 60 days. ⚡ Shortcut: LCM Method! Official Key: (D).",yes
+"[2025 P2 Q20 • REAL PYQ] If x + 1/x = 1, find x²⁵ + 1/x²⁵.
+x + 1/x = 1 হ’লে x²⁵ + 1/x²⁵ কিমান?",−1,1,0,2,B,Normal: x² − x + 1 = 0 ⇒ (x+1)(x²−x+1) = 0 ⇒ x³ = −1. So x²⁵ = (x³)⁸ · x = (−1)⁸ · x = x. Thus x²⁵ + 1/x²⁵ = x + 1/x = 1! ⚡ Shortcut: x+1/x=1 ⇒ x³=−1! Official Key: (B).,yes
+"[2025 P2 Q29 • REAL PYQ] An inlet fills at 10 L/hr. An outlet alone empties a full tank in 12 hrs. With both open, a full tank empties in 20 hrs. Find tank capacity.
+ইনলেটে ১০ লিঃ/ঘঃ ভৰায়। ফুটাই অকলে ১২ ঘঃত খালী কৰে। দুয়োটা খোলা থাকিলে ২০ ঘঃত খালী হয়। টেংকিৰ ধাৰণক্ষমতা কিমান?",240 L,300 L,360 L,400 L,B,Normal: Net emptying rate = 1/20. So 1/12 − inlet = 1/20 ⇒ inlet = 1/12 − 1/20 = 2/60 = 1/30 tank/hr. 1/30 = 10 L/hr ⇒ capacity = 300 L! ⚡ Shortcut: 10 × 30 = 300 L! Official Key: (B).,yes
+"[2025 P2 Q31 • REAL PYQ] If a² + b² = c², find (a⁶ + b⁶ − c⁶) / (a²b²c²).
+a² + b² = c² হ’লে (a⁶ + b⁶ − c⁶) / (a²b²c²) কিমান?",3,1,−3,−1,C,"Normal: Cube both sides: a⁶ + b⁶ + 3a²b²(a²+b²) = c⁶ ⇒ a⁶ + b⁶ − c⁶ = −3a²b²c². Divide by a²b²c² ⇒ −3! ⚡ Shortcut: Plug 3, 4, 5 or cube directly! Official Key: (C).",yes
+"[2025 P2 Q51 • REAL PYQ] LCM of two numbers is 12 times their HCF, and HCF + LCM = 403. If both numbers are smaller than the LCM, find their sum.
+দুটা সংখ্যাৰ ল.সা.গু. গ.সা.গু.ৰ ১২ গুণ আৰু যোগফল ৪০৩। দুয়োটা সংখ্যা ল.সা.গু.তকৈ সৰু হ’লে সিহঁতৰ যোগফল কিমান?",186,217,248,279,B,Normal: 13×HCF = 403 ⇒ HCF = 31. Coprime factors of 12 (both < 12) are 3 & 4. Numbers = 31×3 = 93 & 31×4 = 124. Sum = 93 + 124 = 217! ⚡ Shortcut: 31 × (3 + 4) = 217! Official Key: (B).,yes
+"[2025 P2 Q129 • REAL PYQ] Evaluate: 1² − 2² + 3² − 4² + ... + 99².
+মান উলিওৱা: 1² − 2² + 3² − 4² + ... + 99²।",4850,4950,5050,4900,B,"Normal: Group as 1 + (3²−2²) + (5²−4²) + ... + (99²−98²) = 1 + 5 + 9 + ... + 197 (50 terms) = (50/2)×(1+197) = 25×198 = 4950! ⚡ Shortcut: For odd ending n, result = n(n+1)/2 = 99×100/2 = 4950! Official Key: (B).",yes
+"[Ch 01 • Set Theory] If n(A) = 18, n(B) = 12, and n(A ∩ B) = 5, find n(A ∪ B).
+n(A)=18, n(B)=12 আৰু n(A∩B)=5 হ’লে n(A∪B) কিমান?",23,25,27,30,B,"Normal: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 18 + 12 − 5 = 25. ⚡ Shortcut: Add both, subtract overlap!",yes
+"[Ch 01 • Set Theory] How many proper subsets does a set with 4 elements have?
+4টা উপাদান থকা সংহতি এটাৰ প্ৰকৃত উপসংহতি কেইটা?",8,14,15,16,C,Normal: Total subsets = 2⁴ = 16. Proper subsets = 2⁴ − 1 = 15 (excluding the set itself). ⚡ Shortcut: 2ⁿ − 1!,yes
+"[Ch 02 • Quadratic] Find the sum of the roots of 2x² − 10x + 9 = 0.
+2x² − 10x + 9 = 0 ৰ মূল দুটাৰ যোগফল কিমান?",−5,4.5,5,10,C,Normal: α + β = −b / a = −(−10) / 2 = 5. ⚡ Shortcut: −b / a!,yes
+"[Ch 02 • Quadratic] If x² − 6x + k = 0 has two equal real roots, find k.
+x² − 6x + k = 0 ৰ মূল দুটা সমান হ’লে k কিমান?",6,8,9,12,C,"Normal: Discriminant D = b² − 4ac = 0 ⇒ (−6)² − 4(1)(k) = 0 ⇒ 4k = 36 ⇒ k = 9. ⚡ Shortcut: For monic x²+bx+c=0, c = (b/2)² = 3² = 9!",yes
+"[Ch 03 • Ratio] If A : B = 5 : 6 and B : C = 3 : 4, find A : B : C.
+A:B = 5:6 আৰু B:C = 3:4 হ’লে A:B:C কিমান?",5 : 6 : 4,5 : 6 : 8,15 : 18 : 20,10 : 12 : 15,B,Normal: Multiply B:C by 2 → 6 : 8. Combine with A:B = 5:6 ⇒ 5 : 6 : 8. ⚡ Shortcut: Double the second ratio!,yes
+"[Ch 03 • Variation] If 8 men build a wall in 15 days, how many days will 12 men take?
+8 জনে 15 দিনত দেৱাল এখন বান্ধে। 12 জনে কেইদিনত বান্ধিব?",8 days,9 days,10 days,12 days,C,Normal: Inverse variation: M₁D₁ = M₂D₂ ⇒ 8 × 15 = 12 × d ⇒ d = 120 / 12 = 10 days. ⚡ Shortcut: 120 ÷ 12 = 10!,yes
+"[Ch 04 • Circles] Two concentric circles have radii 10 cm and 6 cm. Find the length of a chord of the outer circle touching the inner circle.
+10 cm আৰু 6 cm ব্যাসাৰ্ধৰ দুটা সমকেন্দ্ৰীয় বৃত্তত সৰু বৃত্তক স্পৰ্শ কৰা ডাঙৰ বৃত্তৰ জ্যাডালৰ দৈৰ্ঘ্য কিমান?",8 cm,12 cm,16 cm,20 cm,C,Normal: Half-chord = √(10² − 6²) = √64 = 8 cm. Full chord = 2 × 8 = 16 cm. ⚡ Shortcut: 6-8-10 triplet → double 8 = 16!,yes
+"[Ch 04 • Circles] In a cyclic quadrilateral ABCD, if ∠B = 95°, find ∠D.
+চক্ৰীয় চতুৰ্ভুজ ABCD ত ∠B = 95° হ’লে ∠D কিমান?",75°,85°,95°,105°,B,Normal: Opposite angles sum to 180° ⇒ ∠D = 180° − 95° = 85°. ⚡ Shortcut: 180° − 95° = 85°!,yes
+"[Ch 05 • Similar △] Two similar triangles have areas 25 cm² and 81 cm². Find the ratio of their perimeters.
+দুটা সদৃশ ত্ৰিভুজৰ কালি 25 cm² আৰু 81 cm²। পৰিসীমাৰ অনুপাত কিমান?",5 : 9,25 : 81,9 : 5,10 : 18,A,Normal: Perimeter ratio = √(Area ratio) = √(25 : 81) = 5 : 9. ⚡ Shortcut: Take square roots!,yes
+"[Ch 05 • Pythagoras] A man walks 8 km South and then 15 km West. Find his shortest distance from the start.
+মানুহ এজনে 8 km দক্ষিণলৈ গৈ 15 km পশ্চিমলৈ গ’ল। আৰম্ভণিৰ পৰা সৰ্বনিম্ন দূৰত্ব কিমান?",16 km,17 km,19 km,23 km,B,Normal: d = √(8² + 15²) = √(64 + 225) = √289 = 17 km. ⚡ Shortcut: 8-15-17 triplet!,yes
+"[Ch 06 • Locus] The locus of a point equidistant from two intersecting walls of a room is:
+কোঠাৰ দুখন সংযুক্ত দেৱালৰ পৰা সমদূৰৱৰ্তী বিন্দুৰ সঞ্চাৰপথ কি?",A circle,A line parallel to one wall,The angle bisector of the corner,A diagonal,C,Normal: Points equidistant from two intersecting lines lie on the angle bisector between them. ⚡ Shortcut: 2 intersecting lines → Angle bisector!,yes
+"[Ch 06 • Symmetry] What is the order of rotational symmetry of a regular hexagon?
+সুষম ষড়ভুজ এটাৰ ঘূৰ্ণন প্ৰতিসম্যৰ ক্ৰম কিমান?",3,4,6,12,C,"Normal: A regular n-gon has rotational symmetry of order n (here n = 6, every 60°). ⚡ Shortcut: Order = Number of sides (6)!",yes
+"[Ch 07 • Coord Geo] Find the distance between (−2, 1) and (4, 9).
+(−2, 1) আৰু (4, 9) বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান?",8,10,12,14,B,"Normal: Δx = 4−(−2) = 6, Δy = 9−1 = 8 ⇒ d = √(6² + 8²) = 10. ⚡ Shortcut: 6-8-10 triplet!",yes
+"[Ch 07 • Coord Geo] If the midpoint of (a, 3) and (5, b) is (4, 6), find (a, b).
+(a, 3) আৰু (5, b) ৰ মধ্যবিন্দু (4, 6) হ’লে (a, b) কিমান?","(3, 9)","(2, 9)","(3, 8)","(4, 9)",A,Normal: (a+5)/2 = 4 ⇒ a = 3; (3+b)/2 = 6 ⇒ b = 9. ⚡ Shortcut: 2×Mid − Other!,yes
+"[Ch 08 • Commercial] Find the Compound Interest on ₹8,000 at 10% p.a. for 2 years.
+₹8,000 ৰ বাৰ্ষিক 10% হাৰত 2 বছৰৰ চক্ৰবৃদ্ধি সূত (CI) কিমান?","₹1,600","₹1,640","₹1,680","₹1,800",C,"Normal: Effective 2-yr rate = 10 + 10 + 1 = 21%. CI = 21% of 8,000 = ₹1,680. ⚡ Shortcut: 21 × 80 = ₹1,680!",yes
+"[Ch 08 • Commercial] An item costs ₹2,000 before GST. With 18% GST, find the final bill.
+বস্তু এটাৰ দাম ₹2,000। 18% GST সহ মুঠ বিল কিমান?","₹2,180","₹2,300","₹2,360","₹2,400",C,"Normal: GST = 18% of 2,000 = ₹360. Total = ₹2,360. ⚡ Shortcut: 2000 × 1.18 = ₹2,360!",yes
+"[Ch 08 • Commercial] A shopkeeper buys a bag for ₹400 and sells it for ₹500. Find the profit %.
+₹400 ত কিনি ₹500 ত বেচিলে লাভ কিমান %?",20%,25%,30%,100%,B,Normal: Profit = ₹100; Profit % = (100 / 400) × 100 = 25%. ⚡ Shortcut: 1/4 = 25%!,yes
+"[Ch 08 • Commercial] A sum doubles in 8 years at Simple Interest. In how many years will it triple at the same rate?
+সৰল সূতত এটা ধন 8 বছৰত দুগুণ হয়। একে হাৰত কিমান বছৰত তিনিগুণ হ’ব?",12 years,14 years,16 years,24 years,C,Normal: To double = +100% interest (8 yrs). To triple = +200% interest = 2 × 8 = 16 years! ⚡ Shortcut: (n₂−1)/(n₁−1) × T = (2/1)×8 = 16 yrs!,yes
+"[Ch 09 • Trig] Evaluate: (sin 30° + cos 60°) × tan 45°.
+মান উলিওৱা: (sin 30° + cos 60°) × tan 45°।",0,1/2,1,2,C,Normal: (1/2 + 1/2) × 1 = 1 × 1 = 1. ⚡ Shortcut: (0.5+0.5)×1 = 1!,yes
+"[Ch 09 • Trig] If cos θ = 7/25 (θ acute), find sin θ.
+cos θ = 7/25 হ’লে sin θ কিমান?",7/24,24/25,18/25,25/24,B,Normal: sin θ = √(1 − 49/625) = √(576/625) = 24/25. ⚡ Shortcut: 7-24-25 Pythagorean triplet!,yes
+"[Ch 10 • H&D] A 12 m pole casts a 12 m shadow. Find the sun's angle of elevation.
+12 m খুঁটাৰ ছাঁ 12 m হ’লে সূৰ্যৰ উন্নতি কোণ কিমান?",30°,45°,60°,90°,B,Normal: tan θ = 12/12 = 1 ⇒ θ = 45°. ⚡ Shortcut: Equal = 45°!,yes
+"[Ch 10 • H&D] From a point 40 m from a tower, the angle of elevation is 60°. Find the tower's height.
+টাৱাৰৰ গুৰিৰ পৰা 40 m দূৰৈৰ পৰা উন্নতি কোণ 60° হ’লে উচ্চতা কিমান?",40/√3 m,40 m,40√3 m,80 m,C,"Normal: h = 40 × tan 60° = 40√3 m. ⚡ Shortcut: At 60°, Height = Base × √3!",yes
+"[Ch 11 • Stats] The average of 5 consecutive odd numbers is 19. Find the largest number.
+৫টা ক্ৰমিক অযুগ্ম সংখ্যাৰ গড় ১৯ হ’লে আটাইতকৈ ডাঙৰ সংখ্যাটো কি?",21,23,25,27,B,"Normal: Middle 3rd number = 19. The 5 numbers are 15, 17, 19, 21, 23 ⇒ Largest = 23! ⚡ Shortcut: Middle = 19 → +2, +2 = 23!",yes
+"[Ch 11 • Prob] Two fair dice are thrown. Find the probability of getting a sum of 12.
+দুটা লুডু গুটি দলিয়ালে যোগফল 12 হোৱাৰ সম্ভাৱিতা কিমান?",1/36,1/18,1/12,1/6,A,"Normal: Only (6, 6) gives sum 12 (1 favourable out of 36) ⇒ P = 1/36. ⚡ Shortcut: 1/36!",yes
+"[Ch 11 • Prob] One card is drawn from a 52-card deck. Find the probability of getting a red card.
+52 খন তাচপাতৰ পৰা এখন তুলিলে ৰঙা পাত পোৱাৰ সম্ভাৱিতা কিমান?",1/4,1/2,3/4,1/13,B,Normal: 13 hearts + 13 diamonds = 26 red cards ⇒ 26/52 = 1/2. ⚡ Shortcut: Half of deck is red!,yes
+"[Ch 12 • Mensuration] Find the volume of a cylinder of radius 7 cm and height 5 cm (π = 22/7).
+7 cm ব্যাসাৰ্ধ আৰু 5 cm উচ্চতাৰ চুঙাৰ আয়তন কিমান?",385 cm³,770 cm³,"1,540 cm³","2,200 cm³",B,Normal: V = πr²h = 154 × 5 = 770 cm³. ⚡ Magic 7 Shortcut: 154 × 5 = 770!,yes
+"[Ch 12 • Mensuration] The volume of a cube is 27 cm³. Find its Total Surface Area (TSA).
+ঘনক এটাৰ আয়তন 27 cm³ হ’লে মুঠ পৃষ্ঠকালি (TSA) কিমান?",36 cm²,45 cm²,54 cm²,72 cm²,C,Normal: a³ = 27 ⇒ a = 3 cm. TSA = 6a² = 6 × 9 = 54 cm². ⚡ Shortcut: Cube root 27 = 3 → 6×9 = 54!,yes

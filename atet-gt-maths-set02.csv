@@ -1,0 +1,241 @@
+﻿question,A,B,C,D,answer,explanation,shuffle
+"Tea @ ₹40/kg is mixed with 10 kg tea @ ₹52/kg and sold @ ₹55/kg at 25% gain. How much of the ₹40/kg tea was used?
+₹40/kg চাহপাত 10 kg ₹52/kg চাহপাতৰ লগত মিহলাই ₹55/kg দৰত বেচিলে 25% লাভ হয়। ₹40/kg চাহপাত কিমান আছিল?",15 kg,18 kg,20 kg,24 kg,C,"Normal: CP of mix = 55 / 1.25 = ₹44/kg. Alligation: (52−44) : (44−40) = 8 : 4 = 2 : 1. Since 1 part = 10 kg, 2 parts = 20 kg. ⚡ Shortcut: 2 : 1 ⇒ 2 × 10 = 20 kg!",yes
+"Two vessels contain milk:water in ratios 3:1 and 1:1. In what ratio must they be mixed to get 5:3?
+দুটা পাত্ৰত গাখীৰ:পানী 3:1 আৰু 1:1। কি অনুপাতত মিহলালে 5:3 হ’ব?",1 : 1,1 : 2,2 : 1,3 : 2,A,"Normal: Milk fractions: 3/4, 1/2, mean 5/8. Multiply by LCM 8 → 6, 4, mean 5 ⇒ |4−5| : |6−5| = 1 : 1. ⚡ Shortcut: 5 is exact midpoint of 6 and 4 → 1 : 1!",yes
+"A batsman's avg in 50 innings is 40. Highest score H exceeds lowest L by 100. Without H & L, avg of 48 innings is 38. Find H.
+৫০ ইনিংছত গড় ৪০। সৰ্বোচ্চ H আৰু সৰ্বনিম্ন L ৰ পাৰ্থক্য ১০০। H, L বাদ দি ৪৮ ইনিংছৰ গড় ৩৮ হ’লে H কিমান?",128,134,138,142,C,Normal: H + L = (50×40) − (48×38) = 2000 − 1824 = 176. Given H − L = 100 ⇒ 2H = 276 ⇒ H = 138. ⚡ Shortcut: (176 + 100)/2 = 138!,yes
+"4 men and 6 women finish a job in 5 days; 3 men and 4 women finish it in 7 days. In how many days can 1 woman alone finish it?
+৪ জন পুৰুষ আৰু ৬ গৰাকী মহিলাই ৫ দিনত, ৩ জন পুৰুষ আৰু ৪ গৰাকী মহিলাই ৭ দিনত কাম এটা কৰে। ১ গৰাকী মহিলাই অকলে কেইদিনত কৰিব?",50 days,60 days,70 days,84 days,C,Normal: 5(4m+6w) = 7(3m+4w) ⇒ 20m+30w = 21m+28w ⇒ 1m = 2w. So 4m+6w = 14w take 5 days ⇒ 1 woman takes 14 × 5 = 70 days! ⚡ Shortcut: Convert all to women!,yes
+"Length of a rectangle is increased by 20% and breadth is decreased by 20%. Its area will:
+আয়তক্ষেত্ৰৰ দীঘ ২০% বঢ়াই প্ৰস্থ ২০% কমালে কালিৰ কি পৰিৱৰ্তন হ’ব?",Stay same,Increase by 4%,Decrease by 4%,Decrease by 2%,C,Normal: 1.20 × 0.80 = 0.96 = 96% ⇒ 4% decrease. ⚡ Shortcut: +x% and −x% ALWAYS gives −x²/100 = −4%!,yes
+"In quadrilateral ABCD, ∠D = 70° and ∠C = 110°. Bisectors of ∠A and ∠B meet at P. Find ∠APB.
+চতুৰ্ভুজ ABCD ত ∠D = 70° আৰু ∠C = 110°। ∠A আৰু ∠B ৰ সমদ্বিখণ্ডক P ত লগ লাগিলে ∠APB কিমান?",70°,80°,90°,110°,C,Normal: ∠A + ∠B = 360° − 180° = 180° ⇒ half sum = 90° ⇒ ∠APB = 180° − 90° = 90°. ⚡ Shortcut: ∠APB = (∠C + ∠D)/2 = 180°/2 = 90°!,yes
+"At stop 1 of a bus, half the passengers got off and 12 boarded. At stop 2, one-third got off and 12 boarded. Final count equaled initial. Find initial count.
+প্ৰথম ষ্টপত আধা যাত্ৰী নামি ১২ জন উঠিল। দ্বিতীয় ষ্টপত ১/৩ অংশ নামি ১২ জন উঠিল। শেষত আৰম্ভণিৰ সমান যাত্ৰী হ’ল। আৰম্ভণিতে কিমান আছিল?",24,30,36,42,B,Normal: (2/3)(x/2 + 12) + 12 = x ⇒ x/3 + 8 + 12 = x ⇒ 2x/3 = 20 ⇒ x = 30. ⚡ Shortcut: Plug 30: 30→15+12=27→18+12=30!,yes
+"An inlet pipe fills a tank in 8 hrs. Because of a leak, it takes 10 hrs to fill. How long will the leak take to empty a full tank?
+ইনলেট নলীয়ে টেংকি ৮ ঘঃত ভৰায়। ফুটা থকাত ১০ ঘঃ লাগে। অকল ফুটাটোৱে ভৰ্তি টেংকি কেই ঘঃত খালী কৰিব?",30 hrs,36 hrs,40 hrs,48 hrs,C,Normal: 1/8 − 1/10 = 1/40 ⇒ 40 hrs. ⚡ Shortcut: (a×b)/(b−a) = (8×10)/2 = 40 hrs!,yes
+"Walking at 3/4 of his usual speed, a man takes 16 hrs. How much time does he save at his usual speed?
+সাধাৰণ গতিৰ 3/4 গতিত গ’লে ১৬ ঘঃ লাগে। সাধাৰণ গতিত গ’লে কিমান সময় ৰাহি হ’ব?",2 hrs,3 hrs,4 hrs,5 hrs,C,Normal: Speed 3:4 ⇒ Time 4:3. 4 parts = 16 hrs ⇒ 1 part = 4 hrs saved! ⚡ Shortcut: Difference = 1 part = 4 hrs!,yes
+"Which is the smallest among √2, ∛3, and ⁶√5?
+√2, ∛3 আৰু ⁶√5 ৰ ভিতৰত আটাইতকৈ সৰু কোনটো?",√2,∛3,⁶√5,All equal,C,"Normal: Raise all to LCM(2,3,6) = 6th power: (√2)⁶ = 2³ = 8; (∛3)⁶ = 3² = 9; (⁶√5)⁶ = 5¹ = 5. Smallest is 5 ⇒ ⁶√5! ⚡ Shortcut: Raise to LCM power!",yes
+"If x = 19, find the value of x⁴ − 20x³ + 20x² − 20x + 25.
+x = 19 হ’লে x⁴ − 20x³ + 20x² − 20x + 25 ৰ মান কিমান?",5,6,19,25,B,Normal: Write 20 = x + 1: x⁴ − (x+1)x³ + (x+1)x² − (x+1)x + 25. Telescoping leaves −x + 25 = −19 + 25 = 6! ⚡ Shortcut: −19 + 25 = 6!,yes
+"What is the equivalent discount % of 'Buy 4, Get 1 Free'?
+'৪টা কিনিলে ১টা বিনামূলীয়া' অফাৰত ৰেহাই কিমান %?",16.67%,20%,25%,30%,B,Normal: Free / Total × 100 = 1 / (4+1) × 100 = 20%. ⚡ Shortcut: Always divide by TOTAL items (5)!,yes
+"Evaluate: 1/2 + 1/6 + 1/12 + ... + 1/90.
+মান উলিওৱা: 1/2 + 1/6 + 1/12 + ... + 1/90।",8/9,9/10,10/11,1/10,B,Normal: 1/(1·2) + 1/(2·3) + ... + 1/(9·10) = 1 − 1/10 = 9/10. ⚡ Shortcut: First − Last!,yes
+"Find the unit digit of 3⁴⁵.
+3⁴⁵ ৰ একক স্থানৰ অংকটো কি?",1,3,7,9,B,"Normal: Cycle of 3: 3, 9, 7, 1 (length 4). 45 ÷ 4 leaves remainder 1 ⇒ 3¹ = 3. ⚡ Shortcut: Remainder 1 → 3!",yes
+"Sugar price rises by 25%. By what % must consumption be reduced so expenditure stays the same?
+চেনিৰ দাম ২৫% বাঢ়িল। খৰচ একে ৰাখিবলৈ ব্যৱহাৰ কিমান % কমাব লাগিব?",15%,20%,25%,30%,B,Normal: Reduction % = [25 / (100+25)] × 100 = (25/125) × 100 = 20%. ⚡ Shortcut: +25% price → −20% consumption!,yes
+"A+B finish a job in 10d, B+C in 12d, and C+A in 15d. How many days for C alone?
+A+B ১০ দিনত, B+C ১২ দিনত আৰু C+A ১৫ দিনত কাম কৰে। C য়ে অকলে কেইদিনত কৰিব?",30 days,36 days,40 days,60 days,C,"Normal: LCM(10,12,15) = 60. Rates: 6, 5, 4 ⇒ 2(A+B+C) = 15 ⇒ A+B+C = 7.5. C = 7.5 − 6 = 1.5 ⇒ 60 / 1.5 = 40 days! ⚡ Shortcut: LCM Method!",yes
+"In an election, 20% didn't vote. Winner got 60% of polled votes and won by 1,600 votes. Find total voters.
+নিৰ্বাচনত ২০% য়ে ভোট নিদিলে। বিজয়ীয়ে ৬০% পাই ১,৬০০ ভোটত জিকিলে। মুঠ ভোটাৰ কিমান?","8,000","9,000","10,000","12,000",C,"Normal: Margin = 60% − 40% = 20% of polled = 1,600 ⇒ Polled = 8,000 = 80% of total ⇒ Total = 8,000 / 0.8 = 10,000! ⚡ Shortcut: Work backwards from margin!",yes
+"Average age of 10 students is 15 years. When the teacher joins, the average becomes 17. Find the teacher's age.
+১০ জন ছাত্ৰৰ গড় বয়স ১৫ বছৰ। শিক্ষক যোগ দিলে গড় ১৭ হয়। শিক্ষকৰ বয়স কিমান?",32 yrs,35 yrs,37 yrs,39 yrs,C,Normal: Teacher's age = (11×17) − (10×15) = 187 − 150 = 37 yrs. ⚡ Shortcut: Old avg + (new count × rise) = 15 + 11×2 = 37!,yes
+"If x + 1/x = 2, find x⁹⁹ + 1/x⁹⁹.
+x + 1/x = 2 হ’লে x⁹⁹ + 1/x⁹⁹ কিমান?",0,1,2,99,C,Normal: x + 1/x = 2 holds only when x = 1. So 1⁹⁹ + 1⁹⁹ = 2. ⚡ Shortcut: Always 2!,yes
+"A man adds 10 L of free water to 40 L of pure milk and sells at cost price. Find his profit %.
+৪০ লিঃ গাখীৰত ১০ লিঃ বিনামূলীয়া পানী মিহলাই ক্ৰয় মূল্যতে বেচিলে লাভ কিমান %?",20%,22.5%,25%,30%,C,Normal: Profit % = (Water / Pure milk) × 100 = (10 / 40) × 100 = 25%. ⚡ Shortcut: 1/4 = 25%!,yes
+"A tap fills at 12 L/hr. An outlet empties a full tank in 8 hrs. With both open, it empties in 12 hrs. Find capacity.
+টেপে ১২ লিঃ/ঘঃ ভৰায়। ফুটাই ৮ ঘঃত খালী কৰে। দুয়োটা খোলা থাকিলে ১২ ঘঃত খালী হয়। ধাৰণক্ষমতা কিমান?",240 L,288 L,300 L,320 L,B,Normal: Inlet rate = 1/8 − 1/12 = 1/24 tank/hr = 12 L/hr ⇒ capacity = 12 × 24 = 288 L. ⚡ Shortcut: 12 × 24 = 288!,yes
+"If x + y = 5 and xy = 6, find x³ + y³.
+x + y = 5 আৰু xy = 6 হ’লে x³ + y³ কিমান?",30,35,45,65,B,"Normal: x³ + y³ = (x+y)³ − 3xy(x+y) = 125 − 3(6)(5) = 125 − 90 = 35. ⚡ Shortcut: Guess x=2, y=3 ⇒ 8+27 = 35!",yes
+"LCM of two numbers is 6 times their HCF, and HCF + LCM = 140. If one number is 40, find the other.
+দুটা সংখ্যাৰ ল.সা.গু. গ.সা.গু.ৰ ৬ গুণ আৰু যোগফল ১৪০। এটা সংখ্যা ৪০ হ’লে আনটো কি?",48,56,60,80,C,"Normal: 7H = 140 ⇒ H = 20, L = 120. Other = (H × L) / 40 = 2400 / 40 = 60. ⚡ Shortcut: (20×120)/40 = 60!",yes
+"Profit at ₹500 is 4 times the loss at ₹250. Find SP for 25% profit.
+₹500 ত বেচিলে হোৱা লাভ ₹250 ত হোৱা লোকচানৰ ৪ গুণ। 25% লাভৰ বাবে বিক্ৰী মূল্য কিমান?",₹350,₹360,₹375,₹400,C,Normal: (500 − CP) = 4(CP − 250) ⇒ 5CP = 1500 ⇒ CP = ₹300. SP = 300 × 1.25 = ₹375. ⚡ Shortcut: Gap 250 split 4:1 ⇒ loss 50 ⇒ CP = 300 → SP = 375!,yes
+"If x + y + xy = 14, find (1 + x)(1 + y).
+x + y + xy = 14 হ’লে (1 + x)(1 + y) কিমান?",13,14,15,16,C,Normal: Expand (1+x)(1+y) = 1 + x + y + xy = 1 + 14 = 15. ⚡ Shortcut: Always add 1 to both sides!,yes
+"Two equal candles burn in 6 hrs and 8 hrs. After how many hours is their height ratio 2 : 3?
+সমান উচ্চতাৰ দুডাল মমবাতি ৬ ঘঃ আৰু ৮ ঘঃত গলে। কেই ঘঃ পিছত অনুপাত ২:৩ হ’ব?",2 hrs,3 hrs,4 hrs,5 hrs,C,Normal: (1−t/6)/(1−t/8) = 2/3 ⇒ 3 − t/2 = 2 − t/4 ⇒ t/4 = 1 ⇒ t = 4 hrs. ⚡ Shortcut: Plug t=4: (1/3):(1/2) = 2:3!,yes
+"Find Compound Interest on ₹10,000 at 10% p.a. for 1 year compounded half-yearly.
+₹10,000 ৰ বাৰ্ষিক 10% হাৰত 1 বছৰৰ (অৰ্ধ-বাৰ্ষিক) চক্ৰবৃদ্ধি সূত কিমান?","₹1,000","₹1,025","₹1,050","₹1,100",B,"Normal: Rate = 5% per half-year, n = 2. Effective rate = 5 + 5 + 0.25 = 10.25% ⇒ CI = ₹1,025. ⚡ Shortcut: 10.25% of 10,000!",yes
+"Evaluate: 1² − 2² + 3² − 4² + ... + 19².
+মান উলিওৱা: 1² − 2² + 3² − 4² + ... + 19²।",180,190,200,210,B,"Normal: For odd ending n, alternating square sum = n(n+1)/2 = (19×20)/2 = 190. ⚡ Shortcut: 19 × 10 = 190!",yes
+"Find the unit digit of 23 × 47 × 58 × 69.
+23 × 47 × 58 × 69 ৰ একক স্থানৰ অংকটো কি?",2,4,6,8,A,Normal: Multiply unit digits only: 3×7 = 21 (1) → 1×8 = 8 → 8×9 = 72 ⇒ 2. ⚡ Shortcut: Keep only the last digit at each step!,yes
+"If the 4-digit number 45x7 is divisible by 9, find the digit x.
+45x7 সংখ্যাটো 9 ৰে বিভাজ্য হ’লে x কিমান?",1,2,3,4,B,Normal: Digit sum = 4 + 5 + x + 7 = 16 + x. Next multiple of 9 is 18 ⇒ x = 2. ⚡ Shortcut: Sum of digits must be a multiple of 9!,yes
+"Three bells ring every 6, 8, and 12 minutes. They rang together at 9:00 AM. When will they ring together next?
+তিনিটা ঘণ্টা ৬, ৮ আৰু ১২ মিনিটৰ মূৰে মূৰে বাজে। ৯:০০ বজাত একেলগে বাজিলে আকৌ কেতিয়া একেলগে বাজিব?",9:18 AM,9:24 AM,9:30 AM,9:36 AM,B,"Normal: LCM(6, 8, 12) = 24 minutes ⇒ Next time = 9:24 AM. ⚡ Shortcut: Bells always use LCM!",yes
+"A boat's speed in still water is 12 km/h and stream speed is 3 km/h. Time to travel 45 km downstream:
+স্থিৰ পানীত নাৱৰ গতি 12 km/h আৰু সোঁতৰ গতি 3 km/h। সোঁতৰ অনুকূলে 45 km যাবলৈ কিমান সময় লাগিব?",2.5 hrs,3 hrs,4 hrs,5 hrs,B,Normal: Downstream speed = 12 + 3 = 15 km/h. Time = 45 / 15 = 3 hrs. ⚡ Shortcut: Downstream = Add speeds!,yes
+"A 150 m long train runs at 54 km/h. How long does it take to cross a pole?
+150 m দীঘল ৰেল এখন 54 km/h গতিত গ’লে খুঁটা এটা পাৰ হ’বলৈ কিমান সময় লাগিব?",8 sec,10 sec,12 sec,15 sec,B,Normal: Convert 54 km/h = 54 × (5/18) = 15 m/s. Time = 150 / 15 = 10 sec. ⚡ Shortcut: Multiply km/h by 5/18!,yes
+"At what Simple Interest rate % p.a. will a sum triple itself in 20 years?
+সৰল সূতত এটা ধন ২০ বছৰত তিনিগুণ হ’বলৈ সূতৰ হাৰ কিমান?",5%,8%,10%,15%,C,Normal: To triple = +200% interest in 20 yrs ⇒ R = 200 / 20 = 10% p.a. ⚡ Shortcut: (n − 1) × 100 / T!,yes
+"Find the single equivalent discount for successive discounts of 30% and 20%.
+৩০% আৰু ২০% ৰ দুটা ক্ৰমিক ৰেহাইৰ সমতুল্য একক ৰেহাই কিমান?",40%,44%,48%,50%,B,Normal: 30 + 20 − (30×20)/100 = 50 − 6 = 44%. ⚡ Shortcut: a + b − ab/100!,yes
+"Divide ₹1,200 in the ratio 3 : 4 : 5. Find the difference between the largest and smallest share.
+₹1,200 ক 3:4:5 অনুপাতত ভগালে ডাঙৰ আৰু সৰু অংশৰ পাৰ্থক্য কিমান?",₹100,₹150,₹200,₹250,C,Normal: Total parts = 12 ⇒ 1 part = ₹100. Difference = (5 − 3) = 2 parts = ₹200. ⚡ Shortcut: 2 × 100 = ₹200!,yes
+"How many trailing zeroes are in 10! (factorial 10)?
+10! (ফেক্টৰিয়েল ১০) ৰ শেষত কেইটা শূন্য থাকে?",1,2,3,5,B,Normal: Divide by 5: ⌊10/5⌋ = 2 trailing zeroes. ⚡ Shortcut: Count factors of 5!,yes
+"Find 20% of 50% of 400.
+400 ৰ 50% ৰ 20% কিমান?",20,30,40,50,C,Normal: 50% of 400 = 200; 20% of 200 = 40. ⚡ Shortcut: 0.2 × 0.5 = 0.1 → 10% of 400 = 40!,yes
+"Find the sum of the roots of 3x² − 12x + 7 = 0.
+3x² − 12x + 7 = 0 ৰ মূল দুটাৰ যোগফল কিমান?",−4,3,4,7/3,C,Normal: α + β = −b / a = 12 / 3 = 4. ⚡ Shortcut: −b/a!,yes
+"Ratio of the volume of a sphere of radius r to a cylinder of radius r and height 2r is:
+r ব্যাসাৰ্ধৰ গোলক আৰু r ব্যাসাৰ্ধ, 2r উচ্চতাৰ চুঙাৰ আয়তনৰ অনুপাত কিমান?",1 : 2,1 : 3,2 : 3,3 : 4,C,Normal: V(sphere) = (4/3)πr³; V(cylinder) = πr²(2r) = 2πr³. Ratio = (4/3) : 2 = 2 : 3. ⚡ Shortcut: Sphere = ⅔ of enclosing cylinder!,yes
+"In what ratio must sugar @ ₹32/kg be mixed with sugar @ ₹44/kg to obtain a mixture worth ₹36/kg?
+₹32/kg চেনি ₹44/kg চেনিৰ লগত কি অনুপাতত মিহলালে ₹36/kg হ’ব?",1 : 2,2 : 1,3 : 1,1 : 3,B,Normal: By Alligation: (44 − 36) : (36 − 32) = 8 : 4 = 2 : 1. ⚡ Shortcut: Cross-subtract from mean 36!,yes
+"Two vessels contain milk:water in ratios 2:1 and 4:1. In what ratio must they be mixed to get 3:1?
+দুটা পাত্ৰত গাখীৰ:পানী 2:1 আৰু 4:1। কি অনুপাতত মিহলালে 3:1 হ’ব?",2 : 3,3 : 5,5 : 3,1 : 2,B,"Normal: Milk fractions: 2/3, 4/5, mean 3/4. Multiply by LCM 60 → 40, 48, mean 45 ⇒ |48−45| : |40−45| = 3 : 5! ⚡ Shortcut: LCM 60 clears all fractions!",yes
+"A batsman's average in 20 innings is 35. After the 21st inning, his average rises to 37. How many runs did he score in the 21st inning?
+২০ ইনিংছত গড় ৩৫। ২১তম ইনিংছৰ পিছত গড় ৩৭ হ’ল। ২১তম ইনিংছত কিমান ৰাণ কৰিলে?",72,75,77,79,C,Normal: (21 × 37) − (20 × 35) = 777 − 700 = 77. ⚡ Shortcut: Old avg + (new count × rise) = 35 + 21×2 = 77!,yes
+"A can finish a work in 12 days and B in 18 days. Working together, how many days will they take?
+A য়ে ১২ দিনত আৰু B য়ে ১৮ দিনত কাম কৰে। একেলগে কেইদিনত কৰিব?",6 days,7.2 days,7.5 days,8 days,B,Normal: (12 × 18) / (12 + 18) = 216 / 30 = 7.2 days. ⚡ Shortcut: (a × b) / (a + b)!,yes
+"Pipe A fills a tank in 10 hrs, Pipe B fills in 15 hrs, and Pipe C empties in 30 hrs. If all three are opened together, how long to fill?
+A য়ে ১০ ঘঃত, B য়ে ১৫ ঘঃত ভৰায় আৰু C য়ে ৩০ ঘঃত খালী কৰে। তিনিওটা খোলা থাকিলে কেই ঘঃত ভৰিব?",6 hrs,7.5 hrs,8 hrs,9 hrs,B,Normal: Net rate = 1/10 + 1/15 − 1/30 = (3 + 2 − 1)/30 = 4/30 = 2/15 ⇒ Time = 15/2 = 7.5 hrs. ⚡ Shortcut: LCM 30 → 3+2−1 = 4 units/hr ⇒ 30/4 = 7.5!,yes
+"A does a job in 6 days and B in 8 days. Together they earn ₹1,400. Find A's share.
+A য়ে ৬ দিনত, B য়ে ৮ দিনত কাম কৰে। একেলগে ₹১,৪০০ পালে A ৰ অংশ কিমান?",₹600,₹700,₹800,₹900,C,"Normal: Efficiency ratio = 1/6 : 1/8 = 4 : 3. A's share = (4/7) × 1,400 = ₹800. ⚡ Shortcut: Faster worker gets more (4:3)!",yes
+"Two trains 120 m and 180 m long run in opposite directions at 36 km/h and 54 km/h. Time to cross each other:
+120 m আৰু 180 m দীঘল দুখন ৰেল বিপৰীত দিশত 36 km/h আৰু 54 km/h গতিত আহিছে। পৰস্পৰক পাৰ হ’বলৈ কিমান সময় লাগিব?",10 sec,12 sec,15 sec,18 sec,B,Normal: Total length = 300 m. Relative speed = 36 + 54 = 90 km/h = 90 × (5/18) = 25 m/s. Time = 300 / 25 = 12 sec. ⚡ Shortcut: Opposite = Add speeds!,yes
+"A thief runs at 10 km/h and a policeman chases at 12 km/h from 400 m behind. In how many minutes will he be caught?
+চোৰে 10 km/h গতিত দৌৰিছে, পুলিচে 400 m পিছৰ পৰা 12 km/h গতিত খেদিছে। কিমান মিনিটত ধৰিব?",8 min,10 min,12 min,15 min,C,Normal: Gap = 0.4 km; relative speed = 12 − 10 = 2 km/h. Time = 0.4 / 2 = 0.2 hr = 0.2 × 60 = 12 min. ⚡ Shortcut: Same direction = Subtract speeds!,yes
+"A boat goes downstream at 16 km/h and upstream at 10 km/h. Find the boat's speed in still water.
+নাও এখনৰ অনুকূলে গতি 16 km/h আৰু প্ৰতিকূলে 10 km/h। স্থিৰ পানীত নাৱৰ গতি কিমান?",11 km/h,12 km/h,13 km/h,14 km/h,C,Normal: Still water speed = (Down + Up) / 2 = (16 + 10) / 2 = 13 km/h. ⚡ Shortcut: Boat = Average of both speeds!,yes
+"Find the equivalent discount % of 'Buy 5, Get 2 Free'.
+'৫টা কিনিলে ২টা বিনামূলীয়া' অফাৰত ৰেহাইৰ হাৰ কিমান?",25%,28.57%,33.33%,40%,B,Normal: Free / Total × 100 = 2 / (5+2) × 100 = 200/7 ≈ 28.57%. ⚡ Shortcut: 2/7 = 28.57%!,yes
+"By selling 20 pens, a shopkeeper gains the Cost Price of 5 pens. Find his profit %.
+২০টা কলম বেচিলে ৫টা কলমৰ ক্ৰয় মূল্যৰ সমান লাভ হয়। লাভ কিমান %?",20%,25%,30%,33.33%,B,Normal: Profit % = (5 / 20) × 100 = 25%. ⚡ Shortcut: Gain in CP units ÷ Sold count!,yes
+"An article sold at ₹720 incurs a 10% loss. At what price should it be sold to gain 15%?
+₹720 ত বেচিলে 10% লোকচান হয়। 15% লাভ কৰিবলৈ কিমানত বেচিব লাগিব?",₹880,₹900,₹920,₹960,C,Normal: 90% = 720 ⇒ 1% = ₹8 ⇒ CP = ₹800. For 15% gain: 115% = 115 × 8 = ₹920. ⚡ Shortcut: 720 × (115/90) = ₹920!,yes
+"A sum doubles in 12 years at SI. In how many years will it become 4 times?
+সৰল সূতত এটা ধন ১২ বছৰত দুগুণ হয়। কিমান বছৰত ৪ গুণ হ’ব?",24 yrs,30 yrs,36 yrs,48 yrs,C,Normal: Double = +100% (12 yrs). 4 times = +300% = 3 × 12 = 36 years. ⚡ Shortcut: (4−1)/(2−1) × 12 = 36 yrs!,yes
+"Find the difference between CI and SI on ₹4,000 at 5% p.a. for 2 years.
+₹4,000 ৰ বাৰ্ষিক 5% হাৰত 2 বছৰৰ CI আৰু SI ৰ পাৰ্থক্য কিমান?",₹5,₹10,₹15,₹20,B,"Normal: Diff = P × (R/100)² = 4000 × (5/100)² = 4000 × 0.0025 = ₹10. ⚡ Shortcut: 0.25% of 4,000 = ₹10!",yes
+"A student gets 30% marks and fails by 20 marks. Passing mark is 40%. Find the maximum marks.
+ছাত্ৰ এজনে 30% নম্বৰ পাই 20 নম্বৰৰ বাবে ফেল কৰিলে। পাছ নম্বৰ 40% হ’লে মুঠ নম্বৰ কিমান?",150,200,250,300,B,Normal: Gap = 40% − 30% = 10% = 20 marks ⇒ 100% = 200 marks. ⚡ Shortcut: 10% = 20 ⇒ 100% = 200!,yes
+"A town's population of 10,000 increases by 10% every year. Find its population after 2 years.
+চহৰ এখনৰ জনসংখ্যা 10,000 আৰু প্ৰতি বছৰে 10% বাঢ়ে। 2 বছৰ পিছত কিমান হ’ব?","11,000","12,000","12,100","12,500",C,"Normal: 10,000 × (1.1)² = 10,000 × 1.21 = 12,100. ⚡ Shortcut: +10% twice = +21%!",yes
+"Present ages of P and Q are in ratio 5 : 3 and their sum is 64 years. Find the difference in their ages.
+P আৰু Q ৰ বয়সৰ অনুপাত 5:3 আৰু যোগফল 64 বছৰ। বয়সৰ পাৰ্থক্য কিমান?",12 yrs,14 yrs,16 yrs,20 yrs,C,Normal: 8 parts = 64 ⇒ 1 part = 8 yrs. Difference = (5−3) = 2 parts = 16 yrs. ⚡ Shortcut: 2 × 8 = 16!,yes
+"From 20 L pure milk, 4 L is removed and replaced with water. This is done once more. How much milk remains?
+20 L গাখীৰৰ পৰা 4 L উলিয়াই পানী দিয়া হ’ল। একে কাম আকৌ এবাৰ কৰিলে কিমান গাখীৰ থাকিব?",12 L,12.8 L,13.2 L,14 L,B,Normal: Remaining = 20 × (1 − 4/20)² = 20 × (4/5)² = 20 × 0.64 = 12.8 L. ⚡ Shortcut: V(1 − x/V)ⁿ!,yes
+"Which is the largest among √3, ∛5, and ⁶√20?
+√3, ∛5 আৰু ⁶√20 ৰ ভিতৰত আটাইতকৈ ডাঙৰ কোনটো?",√3,∛5,⁶√20,All equal,A,"Normal: Raise all to LCM(2,3,6) = 6th power: (√3)⁶ = 3³ = 27; (∛5)⁶ = 5² = 25; (⁶√20)⁶ = 20. Largest = √3! ⚡ Shortcut: Raise to LCM power!",yes
+"Find the unit digit of 7⁶⁵.
+7⁶⁵ ৰ একক স্থানৰ অংকটো কি?",1,3,7,9,C,"Normal: Cycle of 7: 7, 9, 3, 1 (length 4). 65 ÷ 4 leaves remainder 1 ⇒ 7¹ = 7. ⚡ Shortcut: Remainder 1 → 7!",yes
+"Find the unit digit of 4¹⁰² + 4¹⁰³.
+4¹⁰² + 4¹⁰³ ৰ একক স্থানৰ অংকটো কি?",0,2,4,6,A,Normal: 4^even ends in 6; 4^odd ends in 4. Sum = 6 + 4 = 10 ⇒ unit digit = 0! ⚡ Shortcut: 6 + 4 = 10 → 0!,yes
+"If 5x34 is divisible by 11, find the digit x.
+5x34 সংখ্যাটো 11 ৰে বিভাজ্য হ’লে x কিমান?",2,3,4,5,C,Normal: Odd-place sum = 5 + 3 = 8; even-place sum = x + 4. Difference = 8 − (x+4) = 4 − x = 0 ⇒ x = 4! ⚡ Shortcut: Alternate sum diff = 0 or 11!,yes
+"Find the remainder when x³ − 2x² + 5 is divided by (x − 2).
+x³ − 2x² + 5 ক (x − 2) ৰে ভাগ কৰিলে ভাগশেষ কিমান?",1,3,5,9,C,"Normal: By Remainder Theorem, substitute x = 2: 2³ − 2(2²) + 5 = 8 − 8 + 5 = 5. ⚡ Shortcut: Put x = 2!",yes
+"If x − 1/x = 4, find x² + 1/x².
+x − 1/x = 4 হ’লে x² + 1/x² কিমান?",14,16,18,20,C,Normal: Square both sides: x² + 1/x² − 2 = 16 ⇒ x² + 1/x² = 18. ⚡ Shortcut: k² + 2 = 16 + 2 = 18!,yes
+"If a + b + c = 0 (a, b, c non-zero), find (a³ + b³ + c³) / (abc).
+a + b + c = 0 হ’লে (a³ + b³ + c³) / (abc) কিমান?",0,1,3,−3,C,"Normal: When a + b + c = 0, a³ + b³ + c³ = 3abc. Divide by abc ⇒ 3! ⚡ Shortcut: Classic identity → always 3!",yes
+"Evaluate: 1/(2×3) + 1/(3×4) + ... + 1/(9×10).
+মান উলিওৱা: 1/(2×3) + 1/(3×4) + ... + 1/(9×10)।",1/5,2/5,3/5,4/5,B,Normal: Telescoping sum = 1/2 − 1/10 = (5 − 1)/10 = 4/10 = 2/5. ⚡ Shortcut: First − Last!,yes
+"Find the sum of the first 25 odd natural numbers (1 + 3 + 5 + ... + 49).
+প্ৰথম ২৫টা অযুগ্ম সংখ্যাৰ যোগফল কিমান?",576,600,625,650,C,Normal: Sum of first n odd natural numbers = n² = 25² = 625. ⚡ Shortcut: Just square n!,yes
+"The product of two numbers is 480 and their HCF is 4. Find their LCM.
+দুটা সংখ্যাৰ পূৰণফল 480 আৰু গ.সা.গু. 4 হ’লে ল.সা.গু. কিমান?",96,120,160,240,B,Normal: HCF × LCM = Product ⇒ LCM = 480 / 4 = 120. ⚡ Shortcut: 480 ÷ 4 = 120!,yes
+"A number leaves remainder 3 when divided by 5. What remainder does its square leave when divided by 5?
+সংখ্যা এটাক 5 ৰে ভাগ কৰিলে ভাগশেষ 3 থাকে। তাৰ বৰ্গক 5 ৰে ভাগ কৰিলে ভাগশেষ কিমান?",1,2,3,4,D,Normal: Square the remainder: 3² = 9. Divide 9 by 5 ⇒ remainder = 4! ⚡ Shortcut: Operate directly on the remainder!,yes
+"Among 50 people, 30 read English, 25 read Assamese, and 10 read both. How many read ONLY Assamese?
+৫০ জনৰ ৩০ জনে ইংৰাজী, ২৫ জনে অসমীয়া আৰু ১০ জনে দুয়োটা পঢ়ে। কেৱল অসমীয়া কিমানে পঢ়ে?",10,15,20,25,B,Normal: Only Assamese = n(A) − n(E ∩ A) = 25 − 10 = 15. ⚡ Shortcut: Subtract 'both'!,yes
+"Find the product of the roots of 5x² + 7x − 20 = 0.
+5x² + 7x − 20 = 0 ৰ মূল দুটাৰ পূৰণফল কিমান?",−4,4,−7/5,7/5,A,Normal: Product = c / a = −20 / 5 = −4. ⚡ Shortcut: c / a!,yes
+"In a circle of radius 10 cm, a chord is 6 cm from the centre. Find the length of the chord.
+10 cm ব্যাসাৰ্ধৰ বৃত্তত কেন্দ্ৰৰ পৰা 6 cm দূৰৈত থকা জ্যাডালৰ দৈৰ্ঘ্য কিমান?",8 cm,12 cm,16 cm,20 cm,C,Normal: Half-chord = √(10² − 6²) = 8 cm. Full chord = 2 × 8 = 16 cm. ⚡ Shortcut: 6-8-10 triplet → double 8 = 16!,yes
+"Angles of a triangle are in the ratio 2 : 3 : 4. Find the largest angle.
+ত্ৰিভুজ এটাৰ কোণবোৰ 2:3:4 অনুপাতত আছে। আটাইতকৈ ডাঙৰ কোণটো কিমান?",60°,70°,80°,90°,C,Normal: 9 parts = 180° ⇒ 1 part = 20° ⇒ Largest = 4 × 20° = 80°. ⚡ Shortcut: 4 × 20° = 80°!,yes
+"Find each exterior angle of a regular octagon (8 sides).
+সুষম অষ্টভুজ (৮ বাহু) এটাৰ প্ৰতিটো বহিঃস্থ কোণ কিমান?",36°,45°,60°,72°,B,Normal: Exterior angle = 360° / n = 360° / 8 = 45°. ⚡ Shortcut: 360° ÷ 8 = 45°!,yes
+"Find the slope of the line 2x − 5y = 10.
+2x − 5y = 10 সৰলৰেখাডালৰ প্ৰৱণতা কিমান?",−2/5,2/5,5/2,−5/2,B,Normal: m = −a / b = −2 / (−5) = 2/5. ⚡ Shortcut: Rewrite y = (2/5)x − 2!,yes
+"Find the value of cos²60° + sin²60°.
+cos²60° + sin²60° ৰ মান কিমান?",0,1/2,1,√3/2,C,"Normal: By identity, sin²θ + cos²θ = 1 for any angle θ! ⚡ Shortcut: Always 1!",yes
+"A 10 m pole casts a 10√3 m shadow. Find the sun's angle of elevation.
+10 m খুঁটাৰ ছাঁ 10√3 m হ’লে সূৰ্যৰ উন্নতি কোণ কিমান?",30°,45°,60°,75°,A,Normal: tan θ = 10 / (10√3) = 1/√3 ⇒ θ = 30°. ⚡ Shortcut: Longer shadow → 30°!,yes
+"If Mode = 16 and Mean = 10, find the Median.
+বহুলক = 16 আৰু গড় = 10 হ’লে মধ্যমা কিমান?",11,12,13,14,B,Normal: 3 Median = Mode + 2 Mean = 16 + 20 = 36 ⇒ Median = 12. ⚡ Shortcut: 36 ÷ 3 = 12!,yes
+"What is the probability that a leap year has 53 Sundays?
+অধিবৰ্ষ (Leap Year) এটাত ৫৩টা দেওবাৰ থকাৰ সম্ভাৱিতা কিমান?",1/7,2/7,3/7,5/7,B,"Normal: A leap year has 366 days = 52 weeks + 2 extra days ⇒ P(53 Sundays) = 2/7. ⚡ Shortcut: Non-leap = 1/7, Leap = 2/7!",yes
+"If each edge of a cube is increased by 50%, by what % does its surface area increase?
+ঘনক এটাৰ প্ৰতিটো বাহু 50% বঢ়ালে পৃষ্ঠকালি কিমান % বাঢ়িব?",50%,100%,125%,150%,C,Normal: Area scales as (1.5)² = 2.25 ⇒ +125%! ⚡ Shortcut: 50 + 50 + (50×50)/100 = 125%!,yes
+"Two types of rice costing ₹40/kg and ₹55/kg are mixed to get rice worth ₹46/kg. Find their mixing ratio.
+₹40/kg আৰু ₹55/kg চাউল কি অনুপাতত মিহলালে মিশ্ৰণৰ মূল্য ₹46/kg হ’ব?",2 : 3,3 : 2,4 : 3,5 : 2,B,Normal: By Alligation: (55 − 46) : (46 − 40) = 9 : 6 = 3 : 2. ⚡ Shortcut: Cross-subtract from mean 46!,yes
+"A 40 L mixture has milk and water in ratio 3 : 1. How much water must be added to make the ratio 2 : 1?
+40 L মিশ্ৰণত গাখীৰ আৰু পানী 3 : 1 অনুপাতত আছে। কিমান পানী মিহলালে অনুপাত 2 : 1 হ’ব?",4 L,5 L,6 L,8 L,B,"Normal: Milk = 30 L, Water = 10 L. For 2 : 1 with 30 L milk, water must be 15 L. Add 15 − 10 = 5 L. ⚡ Shortcut: Milk stays constant (30 L)!",yes
+"The average weight of 12 students is 45 kg. When the teacher joins, the average rises by 2 kg. Find the teacher's weight.
+১২ জন ছাত্ৰৰ গড় ওজন 45 kg। শিক্ষকজন যোগ দিলে গড় 2 kg বাঢ়ে। শিক্ষকৰ ওজন কিমান?",65 kg,69 kg,71 kg,73 kg,C,Normal: (13 × 47) − (12 × 45) = 611 − 540 = 71 kg. ⚡ Shortcut: Old avg + (new count × rise) = 45 + 13×2 = 71 kg!,yes
+"A & B can do a job in 10 days, B & C in 15 days, and C & A in 12 days. Working together, A, B & C finish in:
+A আৰু B য়ে ১০ দিনত, B আৰু C য়ে ১৫ দিনত, C আৰু A য়ে ১২ দিনত কাম কৰে। তিনিওজনে একেলগে কেইদিনত কৰিব?",6 days,7.5 days,8 days,10 days,C,"Normal: LCM(10,15,12) = 60 units. Rates: A+B=6, B+C=4, C+A=5 ⇒ 2(A+B+C)=15 ⇒ A+B+C=7.5/day. Time = 60/7.5 = 8 days. ⚡ Shortcut: 2×60 ÷ (6+4+5) = 8!",yes
+"12 men can complete a piece of work in 15 days. In how many days can 18 men complete the same work?
+১২ জন মানুহে এটা কাম ১৫ দিনত কৰে। ১৮ জন মানুহে একেটা কাম কেইদিনত কৰিব?",8 days,10 days,12 days,14 days,B,Normal: M₁D₁ = M₂D₂ ⇒ 12 × 15 = 18 × D₂ ⇒ D₂ = 180 / 18 = 10 days. ⚡ Shortcut: (12/18) × 15 = 10!,yes
+"Two pipes fill a tank in 12 hrs and 16 hrs respectively. If both are open for 4 hrs, what fraction of the tank remains empty?
+দুটা নলীয়ে ১২ ঘঃ আৰু ১৬ ঘঃত টেংক ভৰায়। দুয়োটা ৪ ঘঃ খোলা থাকিলে কিমান অংশ খালী থাকিব?",5/12,7/12,1/3,5/16,A,"Normal: Filled in 4 hrs = 4 × (1/12 + 1/16) = 4 × (7/48) = 7/12. Remaining empty = 1 − 7/12 = 5/12. ⚡ Shortcut: LCM 48 → 4×(4+3)=28 filled, 20/48 = 5/12 empty!",yes
+"A car travels from A to B at 60 km/h and returns at 40 km/h. Find the average speed for the whole trip.
+গাড়ী এখনে 60 km/h গতিত গৈ 40 km/h গতিত উভতি আহিলে গড় গতি কিমান?",45 km/h,48 km/h,50 km/h,52 km/h,B,Normal: Harmonic mean = 2xy / (x + y) = (2 × 60 × 40) / (60 + 40) = 4800 / 100 = 48 km/h. ⚡ Shortcut: 2xy/(x+y) for equal distances!,yes
+"A 150 m long train passes a telegraph pole in 6 seconds. Find its speed in km/h.
+150 m দীঘল ৰেল এখনে এটা খুঁটা ৬ ছেকেণ্ডত পাৰ হয়। ৰেলখনৰ গতি km/h ত কিমান?",72 km/h,80 km/h,90 km/h,108 km/h,C,Normal: Speed = 150 / 6 = 25 m/s. Convert to km/h: 25 × (18/5) = 90 km/h. ⚡ Shortcut: Multiply m/s by 18/5!,yes
+"A boat's speed in still water is 12 km/h and stream speed is 3 km/h. Total time to go 36 km downstream and return is:
+স্থিৰ পানীত নাৱৰ গতি 12 km/h আৰু সোঁতৰ গতি 3 km/h। 36 km অনুকূলে গৈ উভতি আহিবলৈ মুঠ কিমান সময় লাগিব?",6 hrs,6.4 hrs,7 hrs,7.2 hrs,B,Normal: Down = 15 km/h (36/15 = 2.4 hrs). Up = 9 km/h (36/9 = 4 hrs). Total = 2.4 + 4 = 6.4 hrs. ⚡ Shortcut: 36/15 + 36/9 = 6.4!,yes
+"Find the single equivalent discount for successive discounts of 20% and 10%.
+20% আৰু 10% ক্ৰমিক ৰেহাইৰ সমতুল্য একক ৰেহাই কিমান?",27%,28%,29%,30%,B,Normal: Equivalent = a + b − (ab)/100 = 20 + 10 − (200/100) = 28%. ⚡ Shortcut: 0.8 × 0.9 = 0.72 ⇒ 28% off!,yes
+"If the Cost Price of 15 articles equals the Selling Price of 12 articles, find the profit %.
+১৫টা বস্তুৰ ক্ৰয় মূল্য ১২টা বস্তুৰ বিক্ৰয় মূল্যৰ সমান হ’লে লাভ কিমান %?",20%,25%,30%,33.33%,B,Normal: 15 CP = 12 SP ⇒ SP / CP = 15 / 12 = 5 / 4 ⇒ Profit = (1/4) × 100 = 25%. ⚡ Shortcut: (15−12)/12 × 100 = 25%!,yes
+"A vendor buys lemons at 5 for ₹10 and sells at 4 for ₹10. Find his gain %.
+বিক্ৰেতাজনে ₹10 ত ৫টা নেমু কিনি ₹10 ত ৪টাকৈ বেচিলে। লাভৰ হাৰ কিমান %?",20%,22.5%,25%,30%,C,"Normal: CP = ₹2/lemon, SP = ₹2.50/lemon. Gain % = (0.50 / 2) × 100 = 25%. ⚡ Shortcut: (5−4)/4 × 100 = 25%!",yes
+"At what annual rate of SI will ₹2,500 earn ₹750 interest in 3 years?
+বাৰ্ষিক কিমান % সৰল সূতৰ হাৰত ₹2,500 ৰে ৩ বছৰত ₹750 সূত পোৱা যাব?",8%,10%,12%,15%,B,"Normal: R = (100 × SI) / (P × T) = (100 × 750) / (2500 × 3) = 75000 / 7500 = 10%. ⚡ Shortcut: ₹250/yr on ₹2,500 = 10%!",yes
+"Find the compound interest on ₹10,000 at 10% p.a. for 2 years, compounded annually.
+₹10,000 ৰ বাৰ্ষিক 10% হাৰত ২ বছৰৰ চক্রবৃদ্ধি সূত (CI) কিমান?","₹2,000","₹2,050","₹2,100","₹2,200",C,"Normal: Amount = 10,000 × (1.1)² = ₹12,100 ⇒ CI = 12,100 − 10,000 = ₹2,100. ⚡ Shortcut: 10% twice = 21% ⇒ ₹2,100!",yes
+"If A's income is 25% more than B's, by what % is B's income less than A's?
+A ৰ আয় B তকৈ 25% বেছি হ’লে, B ৰ আয় A তকৈ কিমান % কম?",15%,20%,22.5%,25%,B,Normal: Less % = [r / (100 + r)] × 100 = (25 / 125) × 100 = 20%. ⚡ Shortcut: +1/4 ↔ −1/5 (20%)!,yes
+"If the price of petrol rises by 20%, by what % must consumption be cut to keep expenditure constant?
+পেট্ৰলৰ দাম 20% বাঢ়িলে খৰচ একে ৰাখিবলৈ ব্যৱহাৰ কিমান % কমাব লাগিব?",15%,16⅔%,20%,25%,B,Normal: Cut % = (20 / 120) × 100 = 50/3 = 16⅔%. ⚡ Shortcut: +1/5 ↔ −1/6 (16⅔%)!,yes
+"If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.
+A : B = 2 : 3 আৰু B : C = 4 : 5 হ’লে A : B : C কিমান?",6 : 12 : 15,8 : 12 : 15,8 : 10 : 15,4 : 6 : 5,B,"Normal: Make B equal to LCM(3,4) = 12 ⇒ A:B = 8:12, B:C = 12:15 ⇒ A:B:C = 8 : 12 : 15. ⚡ Shortcut: Cross-multiply N-shape!",yes
+"Five years ago, the ratio of Ram's and Shyam's ages was 3 : 2. Now Ram is 20 years old. Find Shyam's present age.
+৫ বছৰ আগতে ৰাম আৰু শ্যামৰ বয়সৰ অনুপাত 3 : 2 আছিল। এতিয়া ৰামৰ বয়স ২০ বছৰ হ’লে শ্যামৰ বৰ্তমান বয়স কিমান?",12 yrs,14 yrs,15 yrs,18 yrs,C,"Normal: 5 yrs ago Ram = 15 = 3 parts ⇒ 1 part = 5 ⇒ Shyam 5 yrs ago = 10 ⇒ Now = 10 + 5 = 15 yrs. ⚡ Shortcut: Shift back 5 yrs, find, shift +5!",yes
+"Evaluate: 27^(2/3) × 16^(1/4).
+মান উলিওৱা: 27^(2/3) × 16^(1/4)।",12,16,18,24,C,Normal: 27^(2/3) = (3³)^(2/3) = 3² = 9; 16^(1/4) = (2⁴)^(1/4) = 2. Product = 9 × 2 = 18. ⚡ Shortcut: Cube root 27 = 3 → 3² = 9; 9 × 2 = 18!,yes
+"Find the unit digit of 3⁴³ × 6²⁵.
+3⁴³ × 6²⁵ ৰ একক স্থানৰ অংকটো কি?",2,4,6,8,A,Normal: Cycle of 3 is length 4. 43 ÷ 4 leaves rem 3 ⇒ 3³ = 27 (ends in 7). 6^n always ends in 6. 7 × 6 = 42 ⇒ unit digit = 2! ⚡ Shortcut: 7 × 6 → 2!,yes
+"How many prime numbers lie between 20 and 40?
+২০ আৰু ৪০ ৰ মাজত কেইটা মৌলিক সংখ্যা আছে?",3,4,5,6,B,"Normal: Primes between 20 and 40 are 23, 29, 31, and 37 — total 4 prime numbers. ⚡ Shortcut: Remember 20–40 has 4 primes!",yes
+"What least digit must replace * in 73*2 so that it is divisible by 9?
+73*2 সংখ্যাটো ৯ ৰে বিভাজ্য হ’বলৈ * ৰ ঠাইত ন্যূনতম কোনটো অংক বহুৱাব লাগিব?",3,5,6,9,C,Normal: Digit sum = 7 + 3 + * + 2 = 12 + *. Next multiple of 9 is 18 ⇒ * = 18 − 12 = 6. ⚡ Shortcut: Digit sum must be multiple of 9!,yes
+"Find the greatest number that divides 45, 75, and 105 exactly.
+45, 75 আৰু 105 ক নিঃশেষে ভাগ কৰিব পৰা আটাইতকৈ ডাঙৰ সংখ্যাটো কি?",5,10,15,25,C,"Normal: 45 = 15×3, 75 = 15×5, 105 = 15×7 ⇒ HCF = 15. ⚡ Shortcut: Difference 75−45 = 30; check 15!",yes
+"If x + 1/x = 3, find x³ + 1/x³.
+x + 1/x = 3 হ’লে x³ + 1/x³ ৰ মান কিমান?",15,18,21,27,B,Normal: x³ + 1/x³ = k³ − 3k = 3³ − 3(3) = 27 − 9 = 18. ⚡ Shortcut: k³ − 3k = 18!,yes
+"If (x − 1) is a factor of x³ − 4x² + kx + 2, find the value of k.
+x³ − 4x² + kx + 2 ৰ এটা উৎপাদক (x − 1) হ’লে k ৰ মান কিমান?",−1,1,2,3,B,Normal: Set x = 1: 1 − 4 + k + 2 = 0 ⇒ k − 1 = 0 ⇒ k = 1. ⚡ Shortcut: Sum of coefficients = 0!,yes
+"Find the 15th term of the arithmetic progression: 4, 9, 14, 19, ...
+4, 9, 14, 19, ... সমান্তৰ প্ৰগতিৰ ১৫তম পদটো কিমান?",69,70,74,79,C,"Normal: a = 4, d = 5. T₁₅ = a + (15 − 1)d = 4 + 14×5 = 4 + 70 = 74. ⚡ Shortcut: a + 14d!",yes
+"Find the sum of the first 40 natural numbers (1 + 2 + 3 + ... + 40).
+প্ৰথম ৪০টা স্বাভাৱিক সংখ্যাৰ যোগফল কিমান?",780,800,820,840,C,Normal: S = n(n + 1)/2 = (40 × 41)/2 = 20 × 41 = 820. ⚡ Shortcut: 20 × 41 = 820!,yes
+"A number increased by 20% becomes 180. Find the original number.
+সংখ্যা এটা 20% বঢ়ালে 180 হয়। মূল সংখ্যাটো কিমান?",140,144,150,160,C,Normal: 120% = 180 ⇒ 1% = 1.5 ⇒ 100% = 150. ⚡ Shortcut: 180 ÷ 1.2 = 150!,yes
+"If x varies inversely as y, and x = 6 when y = 8, find x when y = 12.
+x, y ৰ ব্যস্তানুপাতিক। y = 8 হ’লে x = 6; তেন্তে y = 12 হ’লে x কিমান?",3,4,6,9,B,Normal: Inverse variation means x × y = constant. 6 × 8 = 48 ⇒ x × 12 = 48 ⇒ x = 4. ⚡ Shortcut: x₁y₁ = x₂y₂!,yes
+"If n(A) = 18, n(B) = 24, and n(A ∪ B) = 32, find n(A ∩ B).
+n(A) = 18, n(B) = 24 আৰু n(A ∪ B) = 32 হ’লে n(A ∩ B) কিমান?",8,10,12,14,B,Normal: n(A ∩ B) = n(A) + n(B) − n(A ∪ B) = 18 + 24 − 32 = 10. ⚡ Shortcut: Add both − union!,yes
+"For what value of k does x² − 6x + k = 0 have equal real roots?
+k ৰ কোন মানৰ বাবে x² − 6x + k = 0 ৰ মূল দুটা সমান হ’ব?",6,8,9,12,C,Normal: Discriminant b² − 4ac = 0 ⇒ (−6)² − 4(1)(k) = 0 ⇒ 36 = 4k ⇒ k = 9. ⚡ Shortcut: Square half of b: (6/2)² = 9!,yes
+"The angle subtended by a diameter (semicircle) at any point on the circle is:
+অৰ্ধবৃত্তৰ অন্তৰ্গত কোণ (ব্যাসৰ দ্বাৰা পৰিধিত উৎপন্ন কোণ) কিমান?",45°,60°,90°,120°,C,"Normal: Angle at centre = 180°, so angle at circumference = 180° / 2 = 90° (Thales' Theorem). ⚡ Shortcut: Always a right angle (90°)!",yes
+"A 13 m ladder leans against a wall, reaching a window 12 m high. Distance of the ladder's foot from the wall is:
+13 m জখলা এডাল দেৱালত 12 m ওখ খিৰিকী স্পৰ্শ কৰিছে। দেৱালৰ পৰা জখলাৰ গুৰিৰ দূৰত্ব কিমান?",4 m,5 m,6 m,7 m,B,Normal: Distance = √(13² − 12²) = √(169 − 144) = √25 = 5 m. ⚡ Shortcut: 5-12-13 Pythagorean triplet!,yes
+"The sum of the four interior angles of any quadrilateral is:
+যিকোনো চতুৰ্ভুজৰ চাৰিটা অন্তঃকোণৰ যোগফল কিমান?",180°,270°,360°,540°,C,Normal: Formula (n − 2) × 180° = (4 − 2) × 180° = 360°. ⚡ Shortcut: 2 triangles = 360°!,yes
+"Find the distance between the points A(1, 2) and B(4, 6).
+A(1, 2) আৰু B(4, 6) বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান?",3 units,4 units,5 units,7 units,C,Normal: d = √[(4−1)² + (6−2)²] = √(3² + 4²) = √25 = 5 units. ⚡ Shortcut: 3-4-5 triplet!,yes
+"If sin θ = 3/5 (where θ is acute), find tan θ.
+sin θ = 3/5 (θ সূক্ষ্মকোণ) হ’লে tan θ কিমান?",3/4,4/3,4/5,5/3,A,"Normal: Opposite = 3, Hypotenuse = 5 ⇒ Adjacent = √(25−9) = 4 ⇒ tan θ = 3/4. ⚡ Shortcut: 3-4-5 triangle → 3/4!",yes
+"From a point 20 m from the base of a tower, the angle of elevation to its top is 45°. Find the tower's height.
+টাৱাৰৰ গুৰিৰ পৰা 20 m দূৰৰ পৰা ওপৰৰ উন্নতি কোণ 45° হ’লে টাৱাৰটোৰ উচ্চতা কিমান?",10 m,20 m,20√3 m,40 m,B,"Normal: tan 45° = h / 20 ⇒ 1 = h / 20 ⇒ h = 20 m. ⚡ Shortcut: At 45°, height = base!",yes
+"Find the median of the data: 12, 7, 15, 9, 20, 11, 18.
+12, 7, 15, 9, 20, 11, 18 তথ্যৰ মধ্যমা (Median) কিমান?",11,12,13,15,B,"Normal: Arrange in ascending order: 7, 9, 11, 12, 15, 18, 20. The middle (4th) value is 12. ⚡ Shortcut: Sort first, pick the 4th!",yes
+"Two fair coins are tossed simultaneously. Find the probability of getting at least one Head.
+দুটা মুদ্ৰা একেলগে উৰুৱাই দিলে কমেও এটা Head পোৱাৰ সম্ভাৱিতা কিমান?",1/4,1/2,3/4,1,C,"Normal: Outcomes = {HH, HT, TH, TT} (4 total). At least one Head = {HH, HT, TH} (3). P = 3/4. ⚡ Shortcut: 1 − P(no Head) = 1 − 1/4 = 3/4!",yes
+"Find the volume of a right circular cylinder with radius 7 cm and height 10 cm (use π = 22/7).
+7 cm ব্যাসাৰ্ধ আৰু 10 cm উচ্চতাৰ চুঙা (Cylinder) এটাৰ আয়তন কিমান? (π = 22/7)","1,440 cm³","1,540 cm³","1,640 cm³","1,760 cm³",B,"Normal: V = πr²h = (22/7) × 7 × 7 × 10 = 22 × 70 = 1,540 cm³. ⚡ Shortcut: Base area 154 × 10 = 1,540!",yes

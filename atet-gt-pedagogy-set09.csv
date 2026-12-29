@@ -1,0 +1,585 @@
+﻿question,A,B,C,D,answer,explanation,shuffle
+"[Set 1 | Normal] 1. According to Jean Piaget, during which stage do children develop 'Object Permanence'?
+জ্যাঁ পিয়াজেৰ মতে, কোন স্তৰত শিশুৰ 'বস্তুৰ স্থায়িত্ব' (Object Permanence)ৰ ধাৰণা বিকশিত হয়?",Sensorimotor stage (0–2 yrs),Pre-operational stage (2–7 yrs),Concrete operational stage (7–11 yrs),Formal operational stage (11+ yrs),A,"Normal: Object permanence (knowing an unseen object still exists) develops during the Sensorimotor stage (0–2 years, peak around 8–12 months). Memory Trick: S-P-C-F → 'Object' comes first (Sensorimotor).",yes
+"[Set 1 | Normal] 2. Lev Vygotsky's 'Zone of Proximal Development' (ZPD) refers to:
+লেভ ভাইগ’টস্কিৰ 'সমীপৱৰ্তী বিকাশৰ ক্ষেত্ৰ' (ZPD) বুলিলে কি বুজায়?",What a child can do completely alone,Gap between independent ability and guided ability,Genetic intelligence limit of a child,Age when formal schooling begins,B,Normal: ZPD is the distance between what a learner can do without help and what they can achieve with guidance/scaffolding from an MKO (More Knowledgeable Other). Memory Trick: ZPD = Gap; Scaffolding = Support.,yes
+"[Set 1 | Normal] 3. In Lawrence Kohlberg's moral development theory, 'Good Boy – Good Girl' orientation belongs to which level?
+লৰেন্স ক’হলবাৰ্গৰ নৈতিক বিকাশৰ তত্ত্বত 'ভাল ল’ৰা–ভাল ছোৱালী' স্তৰটো কোন পৰ্যায়ৰ অন্তৰ্গত?",Pre-conventional level,Conventional level,Post-conventional level,Autonomous level,B,"Normal: Stage 3 (Interpersonal Concordance / Good Boy–Nice Girl) belongs to the Conventional level (Stages 3 & 4), where morality is driven by social approval and rules. Memory Trick: 1-2 Pre, 3-4 Conv, 5-6 Post.",yes
+"[Set 1 | Normal] 4. According to Erik Erikson, adolescents (12–18 yrs) face which psychosocial crisis?
+এৰিক এৰিকছনৰ মতে, কৈশোৰ কালত (১২–১৮ বছৰ) শিশুৱে কোনটো মনো-সামাজিক সংকটৰ সন্মুখীন হয়?",Trust vs Mistrust,Industry vs Inferiority,Identity vs Role Confusion,Intimacy vs Isolation,C,Normal: Adolescence (12–18 yrs) centres on 'Identity vs Role Confusion'—figuring out 'Who am I?'. Memory Trick: School age = Industry; Teen = Identity.,yes
+"[Set 1 | Normal] 5. Which learning law was NOT given as a primary law by E. L. Thorndike?
+ই. এল. থৰ্নডাইকে তলৰ কোনটো 'প্ৰাথমিক শিক্ষণ সূত্ৰ' হিচাপে দিয়া নাছিল?",Law of Readiness,Law of Exercise,Law of Effect,Law of Insight,D,"Normal: Thorndike's 3 primary laws are Readiness, Exercise, and Effect (Trial & Error). 'Insight' learning belongs to Wolfgang Köhler (Gestalt psychology). Memory Trick: R-E-E = Thorndike.",yes
+"[Set 1 | Normal] 6. In Ivan Pavlov's classical conditioning experiment with a dog, the bell before conditioning acted as:
+ইভান পাভলভৰ প্ৰাচীন অনুবন্ধন পৰীক্ষাত, অনুবন্ধনৰ আগতে ঘণ্টাৰ শব্দই কি হিচাপে কাম কৰিছিল?",Unconditioned Stimulus (UCS),Neutral Stimulus (NS),Conditioned Response (CR),Unconditioned Response (UCR),B,"Normal: Before pairing with food (UCS), the bell produced no salivation, so it was a Neutral Stimulus (NS). After conditioning, it became the Conditioned Stimulus (CS).",yes
+"[Set 1 | Normal] 7. A teacher praises a student immediately after solving a tough math problem so she repeats the effort. This is an example of:
+শিক্ষকে অংক এটা শুদ্ধকৈ কৰাৰ লগে লগে ছাত্ৰীগৰাকীক প্ৰশংসা কৰিলে যাতে তাই আকৌ চেষ্টা কৰে। এইটো কিহৰ উদাহৰণ?",Positive reinforcement,Negative reinforcement,Positive punishment,Negative punishment,A,Normal: Adding a pleasant stimulus (praise) to increase a desired behavior is Positive Reinforcement (B. F. Skinner's Operant Conditioning). Shortcut: Add (+) to Increase = Positive Reinforcement.,yes
+"[Set 1 | Normal] 8. According to Howard Gardner's Multiple Intelligences theory, dancers and athletes primarily possess high:
+হাৱাৰ্ড গাৰ্ডনাৰৰ বহুমুখী বুদ্ধিৰ তত্ত্ব অনুসৰি নৃত্যশিল্পী আৰু খেলুৱৈৰ কোনবিধ বুদ্ধি বেছি থাকে?",Spatial intelligence,Bodily-kinesthetic intelligence,Interpersonal intelligence,Naturalistic intelligence,B,"Normal: Bodily-kinesthetic intelligence involves using the body skillfully to express ideas or perform physical tasks (athletes, dancers, surgeons).",yes
+"[Set 1 | Normal] 9. Charles Spearman's Two-Factor Theory of Intelligence consists of:
+চাৰ্লছ স্পিয়াৰমেনৰ দ্বি-কাৰক বুদ্ধি তত্ত্বৰ দুটা কাৰক কি কি?",Fluid & Crystallized intelligence,General (g) & Specific (s) factors,Analytical & Creative factors,Primary & Secondary factors,B,"Normal: Spearman proposed 'g' (general mental energy, innate) and 's' (specific skills, learned/trainable). Fluid/Crystallized was given by Cattell.",yes
+"[Set 1 | Normal] 10. In Revised Bloom's Taxonomy (2001), which is the HIGHEST cognitive skill?
+সংশোধিত ব্লুমৰ বৰ্গীকৰণ (২০০১) অনুসৰি আটাইতকৈ উচ্চ পৰ্যায়ৰ বৌদ্ধিক দক্ষতা কোনটো?",Evaluating,Analyzing,Creating,Applying,C,"Normal: Revised order (low → high): Remember, Understand, Apply, Analyze, Evaluate, Create. In the 1956 original, Evaluation was highest; in 2001, Creating moved to the top!",yes
+"[Set 1 | Normal] 11. Under the RTE Act, 2009, what is the prescribed Pupil–Teacher Ratio (PTR) for Primary classes (I–V) up to 60 students?
+শিক্ষাৰ অধিকাৰ আইন (RTE), ২০০৯ অনুসৰি ৬০ জন ছাত্ৰ-ছাত্ৰীলৈকে প্ৰাথমিক বিদ্যালয়ত (১–৫) ছাত্ৰ–শিক্ষক অনুপাত কিমান?",20 : 1,30 : 1,35 : 1,40 : 1,B,"Normal: RTE 2009 specifies 30:1 for Primary (Classes I–V, 2 teachers up to 60 students) and 35:1 for Upper Primary (Classes VI–VIII). Memory Trick: Primary 30, Upper Primary 35.",yes
+"[Set 1 | Normal] 12. NEP 2020 replaces the 10+2 school structure with which new curricular structure?
+NEP 2020 য়ে ১০+২ বিদ্যালয় গাঁথনিৰ সলনি কোনটো নতুন পাঠ্যক্ৰম গাঁথনি প্ৰৱৰ্তন কৰিছে?",5 + 3 + 3 + 4,5 + 4 + 3 + 3,4 + 4 + 3 + 4,6 + 2 + 2 + 2,A,"Normal: NEP 2020 introduced 5+3+3+4: Foundational (5 yrs: 3–8), Preparatory (3 yrs: 8–11), Middle (3 yrs: 11–14), and Secondary (4 yrs: 14–18).",yes
+"[Set 1 | Normal] 13. According to NCF 2005, the role of a teacher should primarily be that of a:
+NCF 2005 অনুসৰি শিক্ষকৰ মুখ্য ভূমিকা কেনেকুৱা হোৱা উচিত?",Strict authoritarian controller,Passive observer,Facilitator of learning,Sole source of textbook facts,C,Normal: NCF 2005 emphasizes child-centred constructivism where the teacher acts as a facilitator guiding learners to construct their own knowledge.,yes
+"[Set 1 | Normal] 14. A child who struggles persistently with basic arithmetic calculations and number sense likely has:
+সংখ্যাৰ ধাৰণা আৰু সাধাৰণ গণনা কৰাত নিৰন্তৰ অসুবিধা পোৱা শিশুটিৰ কোনটো শিক্ষণ অক্ষমতা থাকিব পাৰে?",Dyslexia,Dysgraphia,Dyscalculia,Dyspraxia,C,Normal: Dyscalculia = math/calculation difficulty; Dyslexia = reading; Dysgraphia = writing; Dyspraxia = motor coordination. Shortcut: 'Calcul' = Calculation/Maths.,yes
+"[Set 1 | Normal] 15. Which concept best describes 'Assessment FOR Learning'?
+'শিক্ষণৰ বাবে মূল্যায়ন' (Assessment FOR Learning) তলৰ কোনটোৰ সৈতে আটাইতকৈ ভালদৰে মিল খায়?",Summative Assessment,Formative Assessment,Final Board Exam,Annual Grading Only,B,Normal: Assessment FOR Learning = Formative (ongoing feedback to improve teaching & learning). Assessment OF Learning = Summative (end-of-term judgment). Assessment AS Learning = self/peer reflection.,yes
+"[Set 1 | Normal] 16. Albert Bandura's Social Learning Theory emphasizes learning mainly through:
+এলবাৰ্ট বাণ্ডুৰাৰ সামাজিক শিক্ষণ তত্ত্বই মুখ্যতঃ কিহৰ জৰিয়তে শিকাত গুৰুত্ব দিয়ে?",Trial and error only,Observation and modeling,Biological maturation alone,Negative reinforcement,B,"Normal: Bandura (Bobo Doll experiment) showed children learn via observation, imitation, and modeling. Steps: Attention → Retention → Reproduction → Motivation (ARRM).",yes
+"[Set 1 | Normal] 17. Jerome Bruner's three modes of cognitive representation, in correct sequence, are:
+জেৰোম ব্ৰুনাৰৰ বৌদ্ধিক প্ৰতিনিধিত্বৰ তিনিটা স্তৰ শুদ্ধ ক্ৰমত কি কি?",Iconic → Enactive → Symbolic,Enactive → Iconic → Symbolic,Symbolic → Iconic → Enactive,Enactive → Symbolic → Iconic,B,Normal: Enactive (action-based) → Iconic (image-based) → Symbolic (language/symbols). Memory Trick: E-I-S!,yes
+"[Set 1 | Normal] 18. Which term refers to a child believing that non-living objects (like a doll or cloud) have feelings?
+নিৰ্জীৱ বস্তুৰো (যেনে পুতলা বা ডাৱৰ) অনুভূতি আছে বুলি শিশুৱে ভবা ধাৰণাটোক কি বোলে?",Reversibility,Conservation,Animism,Seriation,C,"Normal: Animism is a characteristic of Piaget's Pre-operational stage (2–7 yrs), where children attribute life and feelings to inanimate objects.",yes
+"[Set 1 | Normal] 19. When a student studies science purely out of curiosity and joy of discovery, this is called:
+যেতিয়া ছাত্ৰ এজনে কেৱল কৌতূহল আৰু আনন্দৰ বাবে বিজ্ঞান পঢ়ে, তেতিয়া ইয়াক কি প্ৰেৰণা বোলে?",Extrinsic motivation,Intrinsic motivation,Negative motivation,External compulsion,B,"Normal: Intrinsic motivation comes from within (interest, curiosity, satisfaction). Extrinsic motivation depends on outside rewards (marks, prizes, praise).",yes
+"[Set 1 | Normal] 20. In Abraham Maslow's Hierarchy of Needs, which need must be satisfied FIRST?
+আব্ৰাহাম মাছল’ৰ প্ৰয়োজনৰ স্তৰবিন্যাসত কোনটো প্ৰয়োজন প্ৰথমে পূৰণ হ’ব লাগে?",Safety needs,Physiological needs,Esteem needs,Self-actualization,B,"Normal: Order from base to top: Physiological (food, water, air) → Safety → Love/Belonging → Esteem → Self-actualization.",yes
+"[Set 1 | Normal] 21. Learning to ride a bicycle helping a learner later balance a motorcycle is an example of:
+চাইকেল চলাবলৈ শিকাৰ অভিজ্ঞতাই পিছত মটৰচাইকেল চলাওঁতে সহায় কৰাটো কি ধৰণৰ শিক্ষণ স্থানান্তৰ?",Negative transfer of learning,Positive transfer of learning,Zero transfer of learning,Lateral regression,B,"Normal: When prior learning facilitates new learning, it is Positive Transfer. If it hinders, it is Negative Transfer; if no effect, Zero Transfer.",yes
+"[Set 1 | Normal] 22. Which philosophy underlies 'Inclusive Education'?
+'অন্তৰ্ভুক্তিমূলক শিক্ষা' (Inclusive Education) কোনটো দৰ্শনৰ ওপৰত প্ৰতিষ্ঠিত?",Separating slow learners into special schools,Equal access and respect for diversity in one classroom,Teaching only gifted students,Ignoring physical disabilities,B,"Normal: Inclusive education adapts the system to fit every child—regardless of disability, gender, language, or background—inside regular classrooms.",yes
+"[Set 1 | Normal] 23. According to Noam Chomsky, children acquire language easily because they are born with a:
+নোয়াম চমস্কিৰ মতে, শিশুৱে জন্মগত কিহৰ বাবে সহজে ভাষা শিকিব পাৰে?",Conditioned Reflex,Language Acquisition Device (LAD),Tabula Rasa (Blank Slate),Spiral Curriculum,B,Normal: Chomsky proposed the innate LAD (Language Acquisition Device) and Universal Grammar. 'Tabula Rasa' was John Locke's idea.,yes
+"[Set 1 | Normal] 24. In Mathematics pedagogy, 'Van Hiele's Theory' explains levels of development in:
+গণিত শিক্ষণবিদ্যাত 'ভান হিলৰ তত্ত্ব' (Van Hiele's Theory) কিহৰ বিকাশৰ লগত জড়িত?",Algebraic factoring,Geometric thinking,Statistical probability,Number tables,B,Normal: Van Hiele's 5 levels explain how learners think geometrically: Visualization (0) → Analysis (1) → Informal Deduction (2) → Formal Deduction (3) → Rigor (4).,yes
+"[Set 1 | Normal] 25. Which principle states that development proceeds from the centre of the body outward to the extremities?
+বিকাশ শৰীৰৰ কেন্দ্ৰৰ পৰা বাহিৰৰ অংগলৈ অগ্ৰসৰ হয় — এই নীতিটোক কি বোলে?",Cephalocaudal principle,Proximodistal principle,Principle of uniformity,Principle of regression,B,Normal: Proximodistal = centre → outward (spine → arms → fingers). Cephalocaudal = head → toe. Memory Trick: 'C' = Cranial (head); 'P' = Proximity (center).,yes
+"[Set 1 | Normal] 26. What is 'Gender Bias' in a classroom?
+শ্ৰেণীকোঠাত 'লিংগ বৈষম্য' (Gender Bias) বুলিলে কি বুজায়?",Giving equal group leadership to all,Unfairly favoring boys in math and girls in arts,Using gender-neutral textbook examples,Encouraging mixed-gender seating,B,Normal: Gender is a social construct; assuming boys are naturally better at math/science or assigning cleaning only to girls reflects gender bias/stereotyping.,yes
+"[Set 1 | Match Table] 27. Match the Psychologist (List-I) with their Key Theory (List-II):
+মনোবিজ্ঞানীসকলক (তালিকা-১) তেওঁলোকৰ মুখ্য তত্ত্বৰ (তালিকা-২) লগত মিলোৱা:
+List-I (Thinker) | List-II (Theory)
+A. Jean Piaget | 1. Operant Conditioning
+B. B. F. Skinner | 2. Sociocultural Theory
+C. Lev Vygotsky | 3. Cognitive Development
+D. Ivan Pavlov | 4. Classical Conditioning","A-1, B-3, C-4, D-2","A-2, B-1, C-3, D-4","A-3, B-4, C-2, D-1","A-3, B-1, C-2, D-4",D,"Normal: Piaget → Cognitive Development (3); Skinner → Operant Conditioning (1); Vygotsky → Sociocultural Theory (2); Pavlov → Classical Conditioning (4). Code: A-3, B-1, C-2, D-4.",yes
+"[Set 1 | Match Table] 28. Match the Learning Disability (List-I) with the Area Affected (List-II):
+শিক্ষণ অক্ষমতা (তালিকা-১) আৰু প্ৰভাৱিত ক্ষেত্ৰ (তালিকা-২) মিলোৱা:
+List-I (Disability) | List-II (Difficulty)
+A. Dyslexia | 1. Writing / Handwriting
+B. Dysgraphia | 2. Motor Coordination
+C. Dyscalculia | 3. Reading & Decoding
+D. Dyspraxia | 4. Arithmetic / Numbers","A-4, B-2, C-1, D-3","A-3, B-1, C-4, D-2","A-3, B-4, C-1, D-2","A-1, B-3, C-4, D-2",B,"Normal: Dyslexia → Reading (3); Dysgraphia → Writing (1); Dyscalculia → Maths (4); Dyspraxia → Motor skills (2). Shortcut: Graph = write, Calcul = math!",yes
+"[Set 1 | Match Table] 29. Match Piaget's Stage (List-I) with its Key Feature (List-II):
+পিয়াজেৰ স্তৰ (তালিকা-১) আৰু ইয়াৰ মুখ্য বৈশিষ্ট্য (তালিকা-২) মিলোৱা:
+List-I (Stage) | List-II (Key Feature)
+A. Sensorimotor | 1. Abstract Hypothetical Thinking
+B. Pre-operational | 2. Conservation & Reversibility
+C. Concrete Operational | 3. Object Permanence
+D. Formal Operational | 4. Egocentrism & Animism","A-2, B-4, C-1, D-3","A-3, B-4, C-2, D-1","A-4, B-3, C-2, D-1","A-3, B-2, C-4, D-1",B,Normal: Sensorimotor → Object Permanence (3); Pre-operational → Egocentrism/Animism (4); Concrete → Conservation (2); Formal → Abstract Thinking (1).,yes
+"[Set 1 | Match Table] 30. Match the Intelligence Theory (List-I) with its Propounder (List-II):
+বুদ্ধিৰ তত্ত্ব (তালিকা-১) আৰু প্ৰৱৰ্তকৰ নাম (তালিকা-২) মিলোৱা:
+List-I (Theory) | List-II (Psychologist)
+A. Two-Factor Theory | 1. Howard Gardner
+B. Multiple Intelligences | 2. Robert Sternberg
+C. Triarchic Theory | 3. Charles Spearman
+D. Group Factor (PMA) | 4. Louis Thurstone","A-4, B-1, C-2, D-3","A-3, B-2, C-1, D-4","A-1, B-3, C-2, D-4","A-3, B-1, C-2, D-4",D,Normal: Two-Factor → Spearman (3); Multiple Intelligences → Gardner (1); Triarchic → Sternberg (2); Group Factor/PMA → Thurstone (4).,yes
+"[Set 1 | Match Table] 31. Match the Assessment Type (List-I) with its Primary Purpose (List-II):
+মূল্যায়নৰ প্ৰকাৰ (তালিকা-১) আৰু মুখ্য উদ্দেশ্য (তালিকা-২) মিলোৱা:
+List-I (Type) | List-II (Purpose)
+A. Diagnostic | 1. End-of-term grading / certification
+B. Formative | 2. Identifying learning gaps & causes
+C. Summative | 3. Checking readiness before a course
+D. Placement | 4. Ongoing feedback during teaching","A-4, B-2, C-1, D-3","A-2, B-1, C-4, D-3","A-3, B-4, C-2, D-1","A-2, B-4, C-1, D-3",D,Normal: Diagnostic → find gaps/causes (2); Formative → ongoing feedback (4); Summative → final grading (1); Placement → entry-level readiness (3).,yes
+"[Set 1 | Match Table] 32. Match the Educational Policy/Act (List-I) with its Milestone Year (List-II):
+শিক্ষানীতি/আইন (তালিকা-১) আৰু চন (তালিকা-২) মিলোৱা:
+List-I (Policy / Act) | List-II (Year)
+A. Right to Education Act | 1. 2005
+B. National Curriculum Framework | 2. 2020
+C. New Education Policy (NEP) | 3. 2009
+D. Kothari Commission | 4. 1964–66","A-3, B-2, C-1, D-4","A-3, B-1, C-2, D-4","A-4, B-1, C-3, D-2","A-1, B-3, C-2, D-4",B,Normal: RTE Act → 2009 (implemented 1 April 2010); NCF → 2005; NEP → 2020; Kothari Commission → 1964–66.,yes
+"[Set 1 | Match Table] 33. Match the Teaching Method (List-I) with its Core Feature (List-II):
+শিক্ষণ পদ্ধতি (তালিকা-১) আৰু ইয়াৰ মূল বৈশিষ্ট্য (তালিকা-২) মিলোৱা:
+List-I (Method) | List-II (Feature)
+A. Inductive Method | 1. Rule → Examples
+B. Deductive Method | 2. Examples → Rule
+C. Heuristic Method | 3. Learning by self-discovery
+D. Project Method | 4. Purposeful real-life activity","A-1, B-2, C-3, D-4","A-2, B-3, C-1, D-4","A-2, B-1, C-3, D-4","A-4, B-1, C-3, D-2",C,Normal: Inductive = Examples → Rule (2); Deductive = Rule → Examples (1); Heuristic (Armstrong) = Discovery (3); Project (Kilpatrick) = Real-life purposeful task (4).,yes
+"[Set 1 | Match Table] 34. Match Erikson's Psychosocial Stage (List-I) with its Approximate Age (List-II):
+এৰিকছনৰ মনো-সামাজিক স্তৰ (তালিকা-১) আৰু বয়স (তালিকা-২) মিলোৱা:
+List-I (Crisis) | List-II (Age Group)
+A. Trust vs Mistrust | 1. 6–12 years
+B. Autonomy vs Shame | 2. 0–1 year
+C. Industry vs Inferiority | 3. 12–18 years
+D. Identity vs Role Confusion | 4. 1–3 years","A-4, B-2, C-1, D-3","A-2, B-1, C-4, D-3","A-1, B-4, C-2, D-3","A-2, B-4, C-1, D-3",D,"Normal: Trust vs Mistrust (0–1 yr, Infancy); Autonomy vs Shame (1–3 yrs, Early Childhood); Industry vs Inferiority (6–12 yrs, School Age); Identity vs Role Confusion (12–18 yrs, Adolescence).",yes
+"[Set 1 | Assertion-Reason] 35. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া আৰু শুদ্ধ উত্তৰ বাছনি কৰা:
+Assertion (A): Teachers should allow students to talk aloud to themselves while solving complex tasks.
+Reason (R): According to Vygotsky, 'private speech' helps children regulate and guide their own thinking.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,"Normal: Vygotsky called self-talk 'private speech' and viewed it as a positive tool for self-regulation (unlike Piaget, who called it egocentric speech). So (R) correctly explains (A).",yes
+"[Set 1 | Assertion-Reason] 36. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Rote memorization should be discouraged in primary classrooms.
+Reason (R): Meaningful learning connects new concepts with a learner's prior knowledge and daily life.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,"Normal: Both NCF 2005 and NEP 2020 reject rote learning in favor of meaningful, experiential understanding (Ausubel). (R) directly explains (A).",yes
+"[Set 1 | Assertion-Reason] 37. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Corporal punishment helps create long-term intrinsic motivation in students.
+Reason (R): The RTE Act, 2009 strictly bans physical punishment and mental harassment of children.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Normal: (A) is FALSE—punishment causes fear and anxiety, never intrinsic motivation. (R) is TRUE—Section 17 of RTE 2009 bans corporal punishment and mental harassment.",yes
+"[Set 1 | Assertion-Reason] 38. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A diverse, multilingual classroom should be treated as a valuable resource.
+Reason (R): Using children's mother tongue in early grades strengthens conceptual understanding and confidence.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,Normal: Both NEP 2020 and NCF 2005 affirm that multilingualism is a resource and mother-tongue instruction (at least till Grade 5) aids deeper understanding.,yes
+"[Set 1 | Assertion-Reason] 39. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Formative assessment is conducted only at the end of an academic year.
+Reason (R): Its main goal is to monitor ongoing student progress and give timely feedback.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Normal: (A) is FALSE—end-of-year assessment is Summative, whereas Formative occurs continuously during instruction. (R) is TRUE.",yes
+"[Set 1 | Assertion-Reason] 40. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Student errors should be viewed as windows into their thinking rather than mere failures.
+Reason (R): Analyzing errors helps teachers identify misconceptions and plan targeted remedial teaching.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,Normal: Errors are natural parts of learning; analyzing them reveals alternative conceptions so the teacher can guide learners effectively. (R) explains (A).,yes
+"[Set 1 | Assertion-Reason] 41. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A teacher should use concrete manipulatives (like blocks, coins, beads) while teaching primary mathematics.
+Reason (R): Children aged 7–11 years (Concrete Operational stage) understand abstract concepts best through hands-on objects.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,"Normal: Primary learners think concretely (Piaget's Concrete Operational stage & Bruner's Enactive mode), so concrete manipulatives build strong number sense before symbols.",yes
+"[Set 1 | Assertion-Reason] 42. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Development is strictly identical in rate for every child of the same age.
+Reason (R): Individual differences arise from the unique interaction of heredity and environment.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Normal: (A) is FALSE—although the sequence of development is similar, the RATE varies from child to child (Principle of Individual Differences). (R) is TRUE.",yes
+"[Set 1 | Multi-Statement] 43. Which of the following statements about 'Growth and Development' are TRUE?
+'বৃদ্ধি আৰু বিকাশ' (Growth and Development) সম্পৰ্কে তলৰ কোনবোৰ উক্তি শুদ্ধ?
+I. Growth is mainly quantitative and measurable (height, weight).
+II. Development is both quantitative and qualitative.
+III. Development stops completely after adolescence.",Only II and III,"I, II, and III",Only I and III,Only I and II,D,Normal: I and II are TRUE. III is FALSE because development is a lifelong (womb-to-tomb) process; only physical growth slows/stops after maturity.,yes
+"[Set 1 | Multi-Statement] 44. Which of the following are key guiding principles of NCF 2005?
+তলৰ কোনবোৰ NCF 2005 ৰ মূল নিৰ্দেশনামূলক নীতি?
+I. Connecting knowledge to life outside school.
+II. Ensuring learning shifts away from rote methods.
+III. Making examinations more flexible and integrated with classroom life.
+IV. Limiting curriculum strictly to one textbook.",Only I and II,"Only II, III, and IV","Only I, II, and III","I, II, III, and IV",C,"Normal: NCF 2005 explicitly rejects textbook-centric learning (so IV is false) and promotes life linkage, non-rote learning, and flexible exams (I, II, III).",yes
+"[Set 1 | Multi-Statement] 45. Which statements accurately describe a 'Constructivist Classroom'?
+তলৰ কোনবোৰ উক্তিয়ে এটা 'নিৰ্মিতিবাদী শ্ৰেণীকোঠা' (Constructivist Classroom) শুদ্ধভাৱে বৰ্ণনা কৰে?
+I. Learners actively build knowledge through inquiry and collaboration.
+II. The teacher acts as a facilitator and co-learner.
+III. Students sit silently and copy lecture notes passively.",Only II and III,"I, II, and III",Only I and III,Only I and II,D,"Normal: Constructivism (Piaget, Vygotsky) emphasizes active inquiry and teacher facilitation (I & II), NOT passive rote copying (III).",yes
+"[Set 1 | Multi-Statement] 46. Which of the following are key features of NEP 2020?
+তলৰ কোনবোৰ NEP 2020 ৰ মূল বৈশিষ্ট্য?
+I. Universalization of Foundational Literacy and Numeracy (FLN) via NIPUN Bharat.
+II. 360-degree Holistic Progress Card (HPC).
+III. Vocational education introduced from Grade 6 with internships.
+IV. Banning mother tongue in primary classes.","I, II, III, and IV",Only II and IV,Only I and II,"Only I, II, and III",D,"Normal: I, II, and III are core NEP 2020 pillars. IV is FALSE—NEP 2020 strongly promotes mother tongue/local language till at least Grade 5.",yes
+"[Set 1 | Multi-Statement] 47. Which statements are true about 'Remedial Teaching'?
+'প্ৰতিকাৰমূলক শিক্ষণ' (Remedial Teaching) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. It follows a Diagnostic Test to address specific learning gaps.
+II. It uses individualized, varied strategies to rebuild concepts.
+III. It is meant to publicly label weak students in class.","I, II, and III",Only I and II,Only I and III,Only II and III,B,Normal: Sequence = Assessment → Diagnosis → Remedial Teaching. Labeling students (III) is harmful and against inclusive pedagogy.,yes
+"[Set 1 | Multi-Statement] 48. Which of the following statements about 'CCE (Continuous & Comprehensive Evaluation)' are correct?
+'নিৰবিচ্ছিন্ন আৰু সামগ্ৰিক মূল্যায়ন' (CCE) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. 'Continuous' means regular assessment throughout the year.
+II. 'Comprehensive' covers both scholastic and co-scholastic areas.
+III. CCE relies solely on written MCQ tests.",Only I and III,Only II and III,"I, II, and III",Only I and II,D,"Normal: CCE uses multiple tools (portfolios, projects, observation, oral & written tests) across scholastic & co-scholastic domains, so III is false.",yes
+"[Set 1 | Multi-Statement] 49. Which statements accurately distinguish 'Gifted' and 'Creative' children?
+'প্ৰতিভাৱান' (Gifted) আৰু 'সৃজনশীল' (Creative) শিশুৰ ক্ষেত্ৰত কোনবোৰ উক্তি শুদ্ধ?
+I. Creativity is strongly linked with Divergent Thinking (Guilford).
+II. Convergent thinking aims at a single correct solution.
+III. Every student with a high IQ is automatically highly creative.","I, II, and III",Only II and III,Only I and III,Only I and II,D,"Normal: Creativity = Divergent Thinking (many original ideas). High IQ helps up to a threshold, but high IQ does NOT automatically guarantee high creativity (III is false).",yes
+"[Set 1 | Multi-Statement] 50. Which statements are TRUE about effective Mathematics Pedagogy at the elementary level?
+প্ৰাথমিক স্তৰত ফলপ্ৰসূ গণিত শিক্ষণ সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Follow the ELPS sequence (Experience → Language → Picture → Symbol).
+II. Encourage multiple strategies to solve a single problem.
+III. Prioritize speed of rote calculation over conceptual reasoning.","I, II, and III",Only I and II,Only II and III,Only I and III,B,Normal: ELPS (Experience → Language → Picture → Symbol) and multiple solution paths build real mathematical thinking (NCF 2005). Rote speed alone (III) creates math anxiety.,yes
+"[Set 2 | Normal] 1. A 15-year-old boy refuses to attend school because he believes everyone will notice a tiny pimple on his forehead. David Elkind calls this adolescent egocentrism:
+১৫ বছৰীয়া ল’ৰা এজনে কপালত হোৱা সৰু ফোঁহাটো সকলোৱে দেখিব বুলি স্কুললৈ যাব নিবিচাৰিলে। ডেভিড এলকাইণ্ডে ইয়াক কি বুলি কয়?",Animistic Thought,Collective Monologue,Imaginary Audience,Personal Fable,C,Explanation: Imaginary Audience is the belief that others are constantly watching and judging you. Personal Fable is believing one is unique/invincible ('it won't happen to me').,yes
+"[Set 2 | Normal] 2. When a child calls every four-legged animal a 'dog' and later adjusts her mental scheme after learning a cow is different, this adjustment is:
+শিশু এটাই সকলো চাৰি ঠেঙীয়া জন্তুক 'কুকুৰ' বুলি কৈছিল, পিছত গৰু বেলেগ বুলি জানি নিজৰ ধাৰণা সলনি কৰিলে। এই প্ৰক্ৰিয়াটোক কি বোলে?",Assimilation,Conservation,Scaffolding,Accommodation,D,Explanation: Calling a cow 'dog' is Assimilation (fitting into existing schema). Modifying the schema to create a new category ('cow') is Accommodation (Piaget).,yes
+"[Set 2 | Normal] 3. Which reinforcement schedule produces the HIGHEST rate of response and is MOST resistant to extinction?
+কোনটো সবলীকৰণৰ সূচীয়ে (Reinforcement Schedule) আটাইতকৈ বেছি সঁহাৰি দিয়ে আৰু বিলোপ (Extinction) আটাইতকৈ সহজে নহয়?",Fixed Ratio (FR),Fixed Interval (FI),Variable Ratio (VR),Continuous Reinforcement (CRF),C,"Explanation: Variable Ratio (VR) reinforces after an unpredictable number of responses (e.g., lottery, slot machines), producing steady, high responding and maximum resistance to extinction (Skinner).",yes
+"[Set 2 | Normal] 4. A student learns a new phone number and subsequently forgets her old phone number. This interference is known as:
+নতুন ফোন নম্বৰ মুখস্থ কৰাৰ পিছত ছাত্ৰীগৰাকীয়ে পুৰণি নম্বৰটো পাহৰি গ’ল। এই ব্যতিৰেকক কি বোলে?",Repression,Bilateral Transfer,Proactive Inhibition,Retroactive Inhibition,D,Explanation: Retroactive Inhibition = NEW learning interferes with recall of OLD learning. Proactive Inhibition = OLD interferes with NEW. Shortcut: Retro = backward!,yes
+"[Set 2 | Normal] 5. After a dog stops salivating to a bell (extinction), the bell is rung again the next morning and the dog suddenly salivates slightly. This is:
+ঘণ্টাৰ শব্দত কুকুৰটোৰ লালটি ওলোৱা বন্ধ হোৱাৰ পিছদিনা আকৌ ঘণ্টা বজাওঁতে হঠাৎ অলপ লালটি ওলাল। ইয়াক কি বোলে?",Spontaneous Recovery,Stimulus Discrimination,Higher-Order Conditioning,Stimulus Generalization,A,Explanation: Spontaneous Recovery is the sudden reappearance of a weakened/extinguished Conditioned Response (CR) after a rest interval (Pavlov).,yes
+"[Set 2 | Normal] 6. A student says: 'Heinz should steal the drug because if he goes to jail for a year, at least his wife will live and take care of him later.' Which Kohlberg stage is this?
+'হেইঞ্জে দৰবটো চুৰি কৰা উচিত কাৰণ পত্নী জীয়াই থাকিলে পিছত তেওঁকো চাব।' এই যুক্তি ক’হলবাৰ্গৰ কোনটো স্তৰ?",Stage 4: Law & Order,Stage 3: Good Boy–Nice Girl,Stage 2: Instrumental Relativist,Stage 5: Social Contract,C,"Explanation: Stage 2 (Pre-conventional) judges actions by mutual benefit/self-interest ('you scratch my back, I scratch yours'), not social approval (Stage 3) or laws (Stage 4).",yes
+"[Set 2 | Normal] 7. Who criticized Kohlberg's theory for being gender-biased because it prioritized an 'ethic of justice' over an 'ethic of care'?
+'যত্নৰ নৈতিকতা'ৰ (Ethic of Care) সলনি 'ন্যায়ৰ নৈতিকতা'ক গুৰুত্ব দিয়াৰ বাবে ক’হলবাৰ্গৰ তত্ত্বক লিংগ-পক্ষপাতদুষ্ট বুলি কোনে সমালোচনা কৰিছিল?",Karen Horney,Carol Gilligan,Diana Baumrind,Mary Ainsworth,B,"Explanation: Carol Gilligan ('In a Different Voice', 1982) argued Kohlberg's all-male sample undervalued relational care/responsibility.",yes
+"[Set 2 | Normal] 8. According to Raymond Cattell & John Horn, which intelligence typically declines with advancing age in adulthood?
+ৰেমণ্ড কেটেল আৰু জন হৰ্ণৰ মতে, বয়স বঢ়াৰ লগে লগে কোনবিধ বুদ্ধি সাধাৰণতে হ্ৰাস পায়?",Crystallized Intelligence (Gc),Procedural Memory,Fluid Intelligence (Gf),Semantic Vocabulary,C,"Explanation: Fluid Intelligence (Gf — abstract reasoning, speed, novel problem-solving) peaks in early adulthood and gradually declines. Crystallized (Gc — learned knowledge/vocab) stays stable or rises.",yes
+"[Set 2 | Normal] 9. A man angry at his boss comes home and shouts at his younger brother instead. Which Freudian defense mechanism is this?
+অফিচৰ বছে খং উঠোৱাৰ বাবে মানুহ এজনে ঘৰলৈ আহি সৰু ভায়েকক গালি পাৰিলে। এইটো ফ্ৰয়েডৰ কোনটো প্ৰতিৰক্ষা কৌশল?",Displacement,Projection,Sublimation,Rationalization,A,"Explanation: Displacement redirects pent-up emotion onto a safer/weaker target. Sublimation channels unacceptable impulses into socially valued work (e.g., sports/art).",yes
+"[Set 2 | Normal] 10. According to the Yerkes–Dodson Law, performance on a HIGHLY COMPLEX task is best at which level of arousal/anxiety?
+য়াৰ্কছ–ডডছন সূত্ৰ অনুসৰি অতি জটিল কাম এটাত সৰ্বোত্তম ফল পাবলৈ উদ্দীপনা/উৎকণ্ঠাৰ স্তৰ কেনেকুৱা হ’ব লাগে?",Extreme panic,Zero arousal,Very high arousal,Low to moderate arousal,D,"Explanation: Inverted-U curve: easy/simple tasks tolerate higher arousal, whereas complex/difficult tasks suffer under high anxiety and peak at low-to-moderate arousal.",yes
+"[Set 2 | Normal] 11. Under RTE Act 2009, what is the minimum required percentage of parents/guardians in a School Management Committee (SMC)?
+শিক্ষাৰ অধিকাৰ আইন (RTE), ২০০৯ অনুসৰি বিদ্যালয় পৰিচালনা সমিতিত (SMC) অভিভাৱকৰ ন্যূনতম অংশ কিমান %?",60%,25%,50%,75%,D,"Explanation: Section 21 of RTE 2009 mandates that at least 75% (three-fourths) of SMC members must be parents/guardians, with 50% women representation.",yes
+"[Set 2 | Normal] 12. Which section of the RTE Act, 2009 mandates 25% free seats for disadvantaged & EWS children in private unaided schools?
+ব্যক্তিগত বিদ্যালয়ত আৰ্থিকভাৱে দুৰ্বল শ্ৰেণীৰ শিশুৰ বাবে ২৫% বিনামূলীয়া আসন সংৰক্ষণ RTE আইনৰ কোনটো ধাৰাত আছে?",Section 28,Section 16,Section 12(1)(c),Section 17,C,Explanation: Section 12(1)(c) = 25% reservation; Section 16 = No-detention (amended 2019); Section 17 = Ban on corporal punishment; Section 28 = Ban on private tuition by govt teachers.,yes
+"[Set 2 | Normal] 13. How many minimum instructional days per academic year are prescribed by RTE 2009 for Upper Primary (Classes VI–VIII)?
+RTE ২০০৯ অনুসৰি উচ্চ প্ৰাথমিক বিদ্যালয়ত (ষষ্ঠ–অষ্টম শ্ৰেণী) বছৰত ন্যূনতম কেইটা শিক্ষণ দিন থাকিব লাগে?",180 days,240 days,200 days,220 days,D,"Explanation: Primary (I–V): 200 days / 800 hours. Upper Primary (VI–VIII): 220 days / 1,000 hours. Teacher working hours: 45 hrs/week (including prep).",yes
+"[Set 2 | Normal] 14. Under the RPwD Act, 2016, how many categories of disabilities are legally recognized in India?
+বিশেষভাৱে সক্ষম ব্যক্তিৰ অধিকাৰ আইন (RPwD Act), ২০১৬ অনুসৰি ভাৰতত মুঠ কেইটা প্ৰকাৰৰ অক্ষমতাক স্বীকৃতি দিয়া হৈছে?",28,21,14,7,B,"Explanation: RPwD Act 2016 expanded the list from 7 (PWD Act 1995) to 21 specified disabilities, raising govt job reservation to 4% and higher education to 5%.",yes
+"[Set 2 | Normal] 15. A math test measures students' reading speed instead of their algebraic ability because word problems use overly hard English. The test lacks:
+গণিতৰ পৰীক্ষাত কঠিন ভাষাৰ ব্যৱহাৰৰ বাবে গণিতৰ সলনি ছাত্ৰৰ পঠন দক্ষতা জোখা হৈছে। পৰীক্ষাটোত কিহৰ অভাৱ আছে?",Inter-rater Reliability,Usability,Construct Validity,Objectivity,C,Explanation: Validity = whether a test actually measures what it claims to measure. Construct validity fails when irrelevant skills (complex language) distort the math score.,yes
+"[Set 2 | Normal] 16. In item analysis of an MCQ test, an item answered correctly by 85% of top scorers and only 25% of low scorers has a Discrimination Index (D) of:
+পৰীক্ষাৰ এটা প্ৰশ্ন উচ্চ নম্বৰপ্ৰাপ্ত ৮৫% আৰু নিম্ন নম্বৰপ্ৰাপ্ত ২৫% ছাত্ৰই শুদ্ধকৈ কৰিলে, প্ৰশ্নটোৰ বিৱেচনা সূচাংক (Discrimination Index) কিমান?",0.30,0.55,0.60,1.10,C,Explanation: D = (U − L) / N = P_upper − P_lower = 0.85 − 0.25 = 0.60 (an excellent discriminating item! Values ≥ 0.40 are considered very good).,yes
+"[Set 2 | Normal] 17. In David Ausubel's Meaningful Reception Learning, a brief introductory diagram linking new material to prior concepts is called:
+ডেভিদ অচুবেলৰ অৰ্থপূৰ্ণ শিক্ষণ তত্ত্বত নতুন পাঠক আগৰ জ্ঞানৰ লগত সংযোগ কৰা চমু আৰম্ভণি কাঠামো/চিত্ৰটোক কি বোলে?",Advance Organizer,Negative Reinforcer,Mnemonic Peg,Affective Filter,A,"Explanation: Ausubel introduced 'Advance Organizers' (Expository for unfamiliar topics, Comparative for somewhat familiar topics) to anchor new ideas into cognitive structure.",yes
+"[Set 2 | Normal] 18. In Palincsar & Brown's 'Reciprocal Teaching' (inspired by Vygotsky), which is NOT one of the 4 core comprehension strategies?
+ভাইগ’টস্কিৰ দ্বাৰা অনুপ্ৰাণিত 'পৰস্পৰ শিক্ষণ' (Reciprocal Teaching) ৰ ৪টা কৌশলৰ ভিতৰত কোনটো নহয়?",Clarifying,Rote Dictation,Questioning,Predicting,B,"Explanation: The 4 Reciprocal Teaching strategies are Summarizing, Questioning, Clarifying, and Predicting (S-Q-C-P). Rote dictation is passive.",yes
+"[Set 2 | Normal] 19. In Stephen Krashen's Second Language Acquisition model, learners acquire language best when exposed to:
+ষ্টিফেন ক্ৰাছেনৰ দ্বিতীয় ভাষা আহৰণ তত্ত্ব অনুসৰি ছাত্ৰই কোন স্তৰৰ ইনপুট পালে ভাষা আটাইতকৈ ভালদৰে শিকে?",High affective filter anxiety,Grammar-translation drills only,Strictly i − 1 (far below level),Comprehensible input i + 1,D,Explanation: Krashen's Input Hypothesis states optimal acquisition occurs with 'i + 1' (just one step beyond current competence) under a LOW affective filter (low anxiety).,yes
+"[Set 2 | Normal] 20. In Newman's Error Analysis for math word problems, a student reads the problem right, picks the right formula, but writes 7 × 8 = 54. This is a:
+নিউমেনৰ ভুল বিশ্লেষণ অনুসৰি ছাত্ৰই প্ৰশ্ন বুজিলে, সূত্ৰ শুদ্ধ ল’লে, কিন্তু 7 × 8 = 54 লিখিলে। এইটো কি ধৰণৰ ভুল?",Process skill error,Comprehension error,Transformation error,Encoding error,A,Explanation: Newman's 5 steps: Reading → Comprehension → Transformation (choosing formula) → Process Skill (computation error!) → Encoding (writing final unit/answer).,yes
+"[Set 2 | Normal] 21. A student blames his exam failure on 'bad luck and an unfair teacher' while attributing success to 'my genius'. This pattern reflects (Weiner):
+ছাত্ৰ এজনে ফেল কৰিলে 'ভাগ্য আৰু শিক্ষক বেয়া' বুলি কয়, কিন্তু পাছ কৰিলে 'মই মেধাৱী' বুলি কয়। ৱেইনাৰৰ তত্ত্ব মতে ই কি?",Self-serving attribution bias,Learned helplessness,Internal controllable attribution,Mastery goal orientation,A,"Explanation: Taking credit for success (internal) and blaming external factors for failure is the Self-Serving Bias. Learned helplessness blames failure on internal, stable, uncontrollable lack of ability.",yes
+"[Set 2 | Normal] 22. Which domain of Bloom's Taxonomy (Krathwohl) deals with 'Receiving → Responding → Valuing → Organization → Characterization'?
+ব্লুমৰ বৰ্গীকৰণৰ কোনটো ক্ষেত্ৰত 'গ্ৰহণ → সঁহাৰি → মূল্যবোধ → সংগঠন → চৰিত্ৰায়ণ' স্তৰবোৰ থাকে?",Cognitive Domain,Affective Domain,Psychomotor Domain,Metacognitive Domain,B,"Explanation: Krathwohl's Affective Domain (attitudes/values/emotions) has those 5 levels. Psychomotor (Dave) = Imitation, Manipulation, Precision, Articulation, Naturalization.",yes
+"[Set 2 | Match Table] 23. Match the Classical Conditioning Term (List-I) with its Meaning (List-II):
+প্ৰাচীন অনুবন্ধনৰ ধাৰণা (তালিকা-১) আৰু ইয়াৰ অৰ্থ (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Extinction | 1. Responding to similar tones alike
+B. Generalization | 2. Return of CR after rest period
+C. Discrimination | 3. Weakening of CR when UCS stops
+D. Spontaneous Recovery | 4. Responding only to exact bell tone","A-3, B-1, C-4, D-2","A-1, B-3, C-4, D-2","A-2, B-1, C-4, D-3","A-3, B-4, C-1, D-2",A,Explanation: Extinction = fading without UCS (3); Generalization = similar stimuli trigger CR (1); Discrimination = selective response (4); Spontaneous Recovery = sudden return (2).,yes
+"[Set 2 | Match Table] 24. Match the Operant Conditioning Concept (List-I) with its Example (List-II):
+ক্ৰিয়াত্মক অনুবন্ধনৰ ধাৰণা (তালিকা-১) আৰু উদাহৰণ (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Positive Reinforcement | 1. Removing phone privileges for cheating
+B. Negative Reinforcement | 2. Stopping loud alarm by buckling seatbelt
+C. Positive Punishment | 3. Giving gold star for neat work
+D. Negative Punishment | 4. Assigning extra penalty chores","A-3, B-2, C-4, D-1","A-2, B-3, C-4, D-1","A-3, B-2, C-1, D-4","A-3, B-4, C-2, D-1",A,Explanation: Pos Reinf = add pleasant (3); Neg Reinf = remove unpleasant to increase behavior (2); Pos Punish = add unpleasant to decrease (4); Neg Punish = take away pleasant (1).,yes
+"[Set 2 | Match Table] 25. Match the Defense Mechanism (List-I) with its Description (List-II):
+প্ৰতিৰক্ষা কৌশল (তালিকা-১) আৰু ইয়াৰ ব্যাখ্যা (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Rationalization | 1. Attributing own faults to others
+B. Projection | 2. Making logical excuses for failure
+C. Sublimation | 3. Reverting to childish behavior
+D. Regression | 4. Channeling anger into sports/art","A-2, B-4, C-1, D-3","A-2, B-1, C-4, D-3","A-1, B-2, C-4, D-3","A-4, B-1, C-2, D-3",B,Explanation: Rationalization = 'sour grapes' excuses (2); Projection = blaming own flaw on others (1); Sublimation = healthy channeling (4); Regression = going back to earlier stage (3).,yes
+"[Set 2 | Match Table] 26. Match the RTE Act 2009 Section (List-I) with its Provision (List-II):
+RTE আইন ২০০৯ ৰ ধাৰা (তালিকা-১) আৰু বিধান (তালিকা-২) মিলোৱা:
+List-I (Section) | List-II (Provision)
+A. Section 12(1)(c) | 1. Ban on corporal punishment
+B. Section 17 | 2. School Management Committee (SMC)
+C. Section 21 | 3. Ban on private tuition by teachers
+D. Section 28 | 4. 25% reservation in private schools","A-3, B-1, C-2, D-4","A-4, B-1, C-2, D-3","A-1, B-4, C-2, D-3","A-4, B-2, C-1, D-3",B,Explanation: Sec 12(1)(c) = 25% EWS quota (4); Sec 17 = No corporal punishment (1); Sec 21 = SMC (2); Sec 28 = No private tuition (3).,yes
+"[Set 2 | Match Table] 27. Match the Learning/Pedagogy Theorist (List-I) with their Signature Concept (List-II):
+তত্ত্ববিদসকলক (তালিকা-১) তেওঁলোকৰ বিশেষ ধাৰণাৰ (তালিকা-২) লগত মিলোৱা:
+List-I | List-II
+A. Jerome Bruner | 1. Advance Organizer
+B. David Ausubel | 2. Spiral Curriculum
+C. George Polya | 3. 4-Step Problem Solving
+D. Robert Gagné | 4. 9 Events of Instruction","A-2, B-3, C-1, D-4","A-1, B-2, C-3, D-4","A-4, B-1, C-3, D-2","A-2, B-1, C-3, D-4",D,Explanation: Bruner → Spiral Curriculum (2); Ausubel → Advance Organizer (1); Polya → Understand-Plan-Carry Out-Look Back (3); Gagné → 9 Events & Hierarchy of Learning (4).,yes
+"[Set 2 | Match Table] 28. Match the Van Hiele Level (List-I) with the Geometric Ability (List-II):
+ভান হিলৰ জ্যামিতিক চিন্তনৰ স্তৰ (তালিকা-১) আৰু সামৰ্থ্য (তালিকা-২) মিলোৱা:
+List-I (Level) | List-II (Ability)
+A. Level 0: Visualization | 1. Writes formal Euclidean proofs
+B. Level 1: Analysis | 2. Recognizes shapes by overall look
+C. Level 2: Informal Deduction | 3. Lists properties separately
+D. Level 3: Formal Deduction | 4. Understands 'square is a rectangle'","A-2, B-4, C-3, D-1","A-2, B-3, C-4, D-1","A-3, B-2, C-4, D-1","A-1, B-3, C-4, D-2",B,"Explanation: 0=Visual look (2), 1=Properties without relations (3), 2=Class inclusion/relationships (4), 3=Axiomatic proofs (1).",yes
+"[Set 2 | Match Table] 29. Match the Evaluation Concept (List-I) with its Definition (List-II):
+মূল্যায়নৰ ধাৰণা (তালিকা-১) আৰু সংজ্ঞা (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Norm-Referenced | 1. Consistency of scores over time
+B. Criterion-Referenced | 2. Compares student to peer group
+C. Reliability | 3. Measures what it claims to measure
+D. Validity | 4. Compares against fixed mastery cutoff","A-2, B-4, C-1, D-3","A-4, B-2, C-1, D-3","A-1, B-4, C-2, D-3","A-2, B-1, C-4, D-3",A,Explanation: Norm-Ref = rank vs peers (2); Criterion-Ref = mastery standard (4); Reliability = consistency (1); Validity = accuracy/purpose fit (3).,yes
+"[Set 2 | Match Table] 30. Match the NEP 2020 Initiative (List-I) with its Core Purpose (List-II):
+NEP 2020 ৰ পদক্ষেপ (তালিকা-১) আৰু উদ্দেশ্য (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. PARAKH | 1. Foundational Literacy & Numeracy
+B. NIPUN Bharat | 2. National Assessment Centre
+C. ABC | 3. Digital credit transfer in Higher Ed
+D. Bal Vatika | 4. Pre-primary class before Grade 1","A-2, B-1, C-3, D-4","A-1, B-2, C-3, D-4","A-2, B-3, C-1, D-4","A-4, B-1, C-3, D-2",A,Explanation: PARAKH = National Assessment Centre (2); NIPUN Bharat = FLN target (1); ABC = Academic Bank of Credits (3); Bal Vatika = age 5–6 pre-school (4).,yes
+"[Set 2 | Match Table] 31. Match the Transfer of Learning Theory (List-I) with its Propounder (List-II):
+শিক্ষণ স্থানান্তৰৰ তত্ত্ব (তালিকা-১) আৰু প্ৰৱৰ্তক (তালিকা-২) মিলোৱা:
+List-I (Theory) | List-II (Thinker)
+A. Identical Elements | 1. Charles Judd
+B. Generalization Theory | 2. E. L. Thorndike
+C. Transposition Theory | 3. Wolfgang Köhler
+D. Learning to Learn | 4. Harry Harlow","A-1, B-2, C-3, D-4","A-2, B-1, C-3, D-4","A-2, B-3, C-1, D-4","A-4, B-1, C-2, D-3",B,Explanation: Thorndike = Identical Elements (2); Judd = Generalization (1); Köhler/Gestalt = Transposition (3); Harlow = Learning Sets/Learning to Learn (4).,yes
+"[Set 2 | Match Table] 32. Match the Sternberg Triarchic Sub-theory (List-I) with its Intelligence Type (List-II):
+ষ্টাৰ্নবাৰ্গৰ ত্ৰি-চাপীয় তত্ত্বৰ উপ-তত্ত্ব (তালিকা-১) আৰু বুদ্ধিৰ প্ৰকাৰ (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Componential | 1. Creative Intelligence
+B. Experiential | 2. Practical / Street-smart
+C. Contextual | 3. Analytical Intelligence
+D. Emotional (Goleman) | 4. Empathy & Self-regulation","A-3, B-1, C-2, D-4","A-2, B-1, C-3, D-4","A-1, B-3, C-2, D-4","A-3, B-2, C-1, D-4",A,Explanation: Componential = Analytical (3); Experiential = Creative (1); Contextual = Practical (2); Emotional Intelligence (Goleman) = Empathy/Self-regulation (4).,yes
+"[Set 2 | Assertion-Reason] 33. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Piaget believed development precedes learning (children must reach a stage before learning its concepts).
+Reason (R): Vygotsky argued that social interaction and guided learning can pull development forward.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",B,"Tricky! Both (A) and (R) are individually TRUE statements about Piaget and Vygotsky, but (R) states Vygotsky's opposing view—it does NOT explain Piaget's claim in (A)!",yes
+"[Set 2 | Assertion-Reason] 34. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A teacher should use continuous fixed-ratio rewards forever even after a child masters a habit.
+Reason (R): Variable ratio reinforcement produces far greater resistance to extinction than continuous reinforcement.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Explanation: (A) is FALSE—once a habit is learned, continuous reinforcement should shift to intermittent/variable schedules to prevent satiation and rapid extinction. (R) is TRUE.",yes
+"[Set 2 | Assertion-Reason] 35. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): High reliability of a test automatically guarantees high validity.
+Reason (R): Reliability refers to the consistency and stability of test scores across repeated administrations.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Classic Exam Trap! A broken scale can give the exact same wrong weight every time (reliable, NOT valid). Validity requires reliability, NOT the reverse! So (A) is FALSE, (R) is TRUE.",yes
+"[Set 2 | Assertion-Reason] 36. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): In Inclusive Education, 'Equity' is more effective than blind 'Equality'.
+Reason (R): Students with diverse needs require differentiated supports and accommodations to achieve fair access to learning.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,Explanation: Equality gives everyone the same tool; Equity gives each learner what they need to succeed. (R) directly explains (A).,yes
+"[Set 2 | Assertion-Reason] 37. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Scaffolding should remain permanently fixed for a learner throughout their entire school career.
+Reason (R): Effective scaffolding is gradually faded/withdrawn as the learner achieves independent mastery.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Explanation: Scaffolding is temporary support—just like building scaffolding—removed gradually as competence grows. (A) is FALSE, (R) is TRUE.",yes
+"[Set 2 | Assertion-Reason] 38. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Boys and girls naturally show biological differences in certain physical traits.
+Reason (R): Gender roles (such as 'girls should cook, boys should drive') are socially constructed, not biologically fixed.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",B,"Tricky! Both statements are TRUE ('sex' is biological; 'gender' is social), but (R) does NOT explain the biological fact in (A)!",yes
+"[Set 2 | Assertion-Reason] 39. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A teacher should encourage 'horizontal' enrichment and challenging open-ended tasks for gifted learners.
+Reason (R): Simply giving gifted students double the volume of easy drill worksheets prevents boredom and builds creativity.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",C,"Explanation: (A) is TRUE. (R) is FALSE—more of the same easy drill causes frustration/boredom; gifted learners need depth, complexity, and creativity.",yes
+"[Set 2 | Assertion-Reason] 40. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Under NCF 2005, teaching mathematics in primary grades should prioritize 'mathematization of the child's thinking'.
+Reason (R): Rote mastery of long algorithmic calculations alone fosters deeper logical reasoning and problem-solving.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",C,Explanation: (A) is TRUE (NCF 2005's exact goal phrase!). (R) is FALSE—rote algorithms alone do NOT build logical reasoning.,yes
+"[Set 2 | Assertion-Reason] 41. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Using the child's home language in early grades slows down cognitive development and harms English learning.
+Reason (R): Strong proficiency in the mother tongue provides a cognitive foundation that transfers positively to learning additional languages.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,Explanation: Cummins' Linguistic Interdependence Hypothesis backs (R): mother tongue strengthens second-language acquisition. So (A) is FALSE and (R) is TRUE.,yes
+"[Set 2 | Assertion-Reason] 42. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A criterion-referenced test is best suited for deciding whether a student has mastered a specific learning objective.
+Reason (R): It measures performance against a fixed competency standard rather than against other classmates' scores.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,"Explanation: Criterion-referenced tests judge mastery against fixed benchmarks (e.g., passing TET at 60% cutoff). (R) directly explains (A).",yes
+"[Set 2 | Multi-Statement] 43. Which of the following statements about 'Piaget's Concrete Operational Stage (7–11 yrs)' are CORRECT?
+পিয়াজেৰ 'মূর্ত কাৰ্যকৰী স্তৰ' (৭–১১ বছৰ) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Children master Conservation (number, liquid, mass).
+II. Children develop Seriation and Classification skills.
+III. Children fully master abstract hypothetical-deductive reasoning.
+IV. Thought becomes reversible and decentered.","I, II, III, and IV",Only II and III,Only I and III,"Only I, II, and IV",D,"Explanation: Abstract hypothetical-deductive reasoning (III) belongs to the Formal Operational stage (11+). I, II, and IV are core Concrete Operational achievements.",yes
+"[Set 2 | Multi-Statement] 44. Which statements accurately reflect Thorndike's Secondary (Subordinate) Laws of Learning?
+থৰ্নডাইকৰ 'গৌণ শিক্ষণ সূত্ৰ' সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Law of Multiple Response — trying varied responses when blocked.
+II. Law of Set or Attitude — readiness/mindset shapes response.
+III. Law of Prepotency of Elements — reacting selectively to key cues.
+IV. Law of Latent Maturation — learning happens only via genetics.","Only II, III, and IV",Only I and IV,"Only I, II, and III","I, II, III, and IV",C,"Explanation: Thorndike's 5 secondary laws are Multiple Response, Set/Attitude, Prepotency of Elements, Response by Analogy, and Associative Shifting. IV is false.",yes
+"[Set 2 | Multi-Statement] 45. Which of the following are dimensions of J. P. Guilford's Structure of Intellect (SI) model?
+জে. পি. গিলফৰ্ডৰ 'বুদ্ধিৰ গাঁথনি' (SI Model) ৰ মাত্ৰাকেইটা কি কি?
+I. Operations (e.g., Divergent & Convergent thinking)
+II. Contents (e.g., Visual, Symbolic, Semantic)
+III. Products (e.g., Units, Classes, Relations, Systems)
+IV. Instincts (e.g., Hunger, Thirst)",Only II and IV,Only I and II,"Only I, II, and III","I, II, III, and IV",C,Explanation: Guilford's 3D cube combines Operations × Contents × Products (5×5×6 = 150 or revised 6×5×6 = 180 factors). Instincts (IV) are NOT part of SI.,yes
+"[Set 2 | Multi-Statement] 46. Which of the following statements about 'Socialization' are TRUE?
+'সামাজিকীকৰণ' (Socialization) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Family is the primary agent of socialization.
+II. School, peers, and media are secondary agents of socialization.
+III. Socialization is a static process that ends at age 12.
+IV. Anticipatory socialization prepares individuals for future roles.",Only II and III,"Only I, II, and IV",Only I and III,"I, II, III, and IV",B,"Explanation: Socialization is lifelong (so III is false). Family = primary; school/peers/media = secondary; anticipatory = rehearsing future roles (e.g., internship).",yes
+"[Set 2 | Multi-Statement] 47. Identify the CORRECT statements regarding 'RTE Act, 2009' & its 2019 Amendment:
+RTE আইন ২০০৯ আৰু ২০১৯ চনৰ সংশোধনী সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Free and compulsory education for children aged 6–14 years (Article 21A).
+II. Under the 2019 amendment, states may decide to hold regular exams in Classes 5 and 8 with a re-exam chance.
+III. No child can be denied admission for lack of a birth certificate.
+IV. Schools may conduct screening interviews of parents for admission.","Only I, II, and III","I, II, III, and IV",Only II and IV,Only I and IV,A,"Explanation: Section 13 of RTE 2009 strictly bans capitation fees and screening tests/interviews of children or parents (IV is FALSE). I, II, and III are TRUE.",yes
+"[Set 2 | Multi-Statement] 48. Which of the following are TRUE regarding 'Metacognition'?
+'মেটাকগনিচন' (Metacognition / চিন্তনৰ ওপৰত চিন্তন) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. It means 'thinking about one's own thinking' (Flavell).
+II. It includes planning, monitoring, and evaluating one's own learning.
+III. It is impossible for students to develop through reflection.
+IV. Self-questioning while reading promotes metacognition.",Only II and III,"Only I, II, and IV","I, II, III, and IV",Only I and III,B,"Explanation: Flavell coined Metacognition (planning, monitoring, evaluating one's cognitive process). It IS teachable via reflection and self-questioning (III is FALSE).",yes
+"[Set 2 | Multi-Statement] 49. Which statements correctly describe 'Attention Deficit Hyperactivity Disorder (ADHD)'?
+ADHD সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Key symptoms include inattention, impulsivity, and hyperactivity.
+II. Breaking tasks into short, structured steps helps learners with ADHD.
+III. ADHD is caused by poor parenting alone and indicates low intelligence.
+IV. Seating near the teacher with fewer distractions supports focus.",Only II and III,Only I and III,"I, II, III, and IV","Only I, II, and IV",D,"Explanation: ADHD is a neurodevelopmental condition—NOT caused by bad parenting or linked to low IQ (III is FALSE). I, II, and IV are evidence-based truths.",yes
+"[Set 2 | Multi-Statement] 50. Which statements accurately reflect 'Heredity and Environment' in child development?
+শিশু বিকাশত 'বংশগতি আৰু পৰিৱেশ' সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Development is the product (interaction), NOT merely the sum, of heredity and environment.
+II. Heredity sets the potential range (reaction range); environment shapes where the child falls inside it.
+III. Identical twins raised apart prove that environment has zero influence on IQ.",Only II and III,"I, II, and III",Only I and III,Only I and II,D,Explanation: Development = Heredity × Environment (Woodworth). Twin studies actually prove BOTH genetics and environment matter significantly (III is FALSE).,yes
+"[Set 3 | Normal] 1. A young child glances at 4 dots on a card and immediately says 'four' without counting one by one. This skill is called:
+শিশু এটাই কাৰ্ডত থকা ৪টা বিন্দু গণনা নকৰাকৈয়ে একে চাৱনিতে 'চাৰি' বুলি ক’লে। এই দক্ষতাটোক কি বোলে?",Transitivity,Cardinality,Seriation,Subitizing,D,Explanation: Subitizing is the instant recognition of small quantities (usually 1–5) without counting. Cardinality is knowing the last number counted represents the total set size.,yes
+"[Set 3 | Normal] 2. According to NCF 2005, which represents the 'Higher Goal' (as opposed to the Narrow Goal) of teaching mathematics?
+NCF 2005 অনুসৰি, গণিত শিক্ষণৰ 'উচ্চতৰ লক্ষ্য' (Higher Goal) তলৰ কোনটো?",Scoring 100% in arithmetic drills,Developing inner resources to think & reason logically,Solving routine textbook sums rapidly,Memorizing multiplication tables,B,"Explanation: Narrow Goal = numeracy & useful calculation skills. Higher Goal = mathematization of the child's thought (logical reasoning, abstraction, problem-solving).",yes
+"[Set 3 | Normal] 3. Which teaching aid is MOST effective for teaching place value, regrouping (carrying/borrowing), and decimals concretely?
+স্থানীয় মান (Place Value), হাতে থকা যোগ-বিয়োগ আৰু দশমিক মূৰ্তভাৱে শিকাবলৈ কোনটো শিক্ষণ সঁজুলি আটাইতকৈ উপযোগী?",Dienes Blocks (Base-10 Blocks),Geoboard,Protractor,Tangram,A,"Explanation: Dienes Blocks (units, rods, flats, cubes) visually represent 1, 10, 100, and 1,000. Geoboard is best for 2D shapes/area/perimeter; Tangram for spatial reasoning.",yes
+"[Set 3 | Normal] 4. A teacher asks: 'Which two numbers have a sum of 12?' Instead of 'What is 7 + 5?'. The first question is a:
+'৭ + ৫ কিমান?' ৰ সলনি শিক্ষকে সুধিলে 'কোন দুটা সংখ্যাৰ যোগফল ১২?'। এই প্ৰশ্নটো কি ধৰণৰ?",Recall-based factual question,Open-ended divergent question,Closed-ended convergent question,Leading question,B,"Explanation: Open-ended questions allow multiple valid answers (0+12, 1+11, 5+7, etc.), stimulating divergent thinking and deeper mathematical reasoning.",yes
+"[Set 3 | Normal] 5. In geometry, which method starts from 'what needs to be proved' and works backward step-by-step to the given facts?
+জ্যামিতিত 'যি প্ৰমাণ কৰিব লাগে' তাৰ পৰা আৰম্ভ কৰি পিছলৈ গৈ প্ৰদত্ত তথ্যত উপনীত হোৱা পদ্ধতিটোক কি বোলে?",Synthetic Method,Drill Method,Lecture Method,Analytic Method,D,"Explanation: Analytic = Unknown → Known (breaks problem down, builds understanding). Synthetic = Known → Unknown (concise, textbook proof presentation).",yes
+"[Set 3 | Normal] 6. Jim Cummins distinguishes BICS from CALP. How long does a student typically take to acquire CALP (Academic Language Proficiency)?
+জিম কামিন্সৰ মতে, এগৰাকী ছাত্ৰই শৈক্ষিক ভাষা দক্ষতা (CALP) অৰ্জন কৰিবলৈ সাধাৰণতে কিমান সময় লাগে?",10 to 12 years,1 to 2 years,5 to 7 years,6 months to 1 year,C,Explanation: BICS (everyday conversational fluency) develops in ~2 years; CALP (abstract academic/cognitive language) typically takes 5–7 years!,yes
+"[Set 3 | Normal] 7. Quickly glancing over a newspaper article just to grasp its general gist or central theme is called:
+বাতৰি কাকতৰ প্ৰবন্ধ এটাৰ মূল ভাৱটো জনাৰ বাবে খৰকৈ চকু ফুৰোৱা পঠন কৌশলক কি বোলে?",Proofreading,Skimming,Scanning,Intensive reading,B,"Explanation: Skimming = reading quickly for the GIST/main idea. Scanning = searching quickly for a SPECIFIC fact (date, phone number, name).",yes
+"[Set 3 | Normal] 8. The smallest meaningful unit of language (for example, 'un-' or '-ed' in 'unopened') is a:
+ভাষাৰ আটাইতকৈ সৰু অৰ্থপূৰ্ণ এককটো (যেনে 'un-' বা '-ed') কি বুলি জনা যায়?",Pragmatics,Phoneme,Morpheme,Syntax,C,"Explanation: Phoneme = smallest unit of SOUND (/k/, /b/). Morpheme = smallest unit of MEANING. Syntax = sentence structure. Pragmatics = social context of language.",yes
+"[Set 3 | Normal] 9. A toddler saying 'Milk gone' or 'Mommy car' (using only content words, skipping grammar words) is in which language stage?
+শিশুৱে 'মা গাড়ী' বা 'গাখীৰ নাই' বুলি সৰু ২-শব্দীয়া বাক্য কোৱাটো ভাষা বিকাশৰ কোনটো স্তৰ?",Babbling stage,Inner speech stage,Telegraphic speech stage,Holophrastic stage,C,"Explanation: Order: Cooing → Babbling → Holophrastic (1-word) → Telegraphic speech (2-word essential content words, ~18–24 months).",yes
+"[Set 3 | Normal] 10. Which language teaching method strictly forbids using the learner's mother tongue and teaches meaning via objects, actions, and pictures?
+কোনটো ভাষা শিক্ষণ পদ্ধতিয়ে মাতৃভাষাৰ ব্যৱহাৰ সম্পূৰ্ণৰূপে বৰ্জন কৰি বস্তু, কাৰ্য আৰু ছবিৰ সহায়ত শিকায়?",Reading Method,Direct Method,Grammar-Translation Method,Bilingual Method,B,"Explanation: Direct Method (Natural Method) immerses learners directly in the target language with zero L1 translation, emphasizing oral communication and induction.",yes
+"[Set 3 | Normal] 11. In the 5E Constructivist Instructional Model (BSCS), which phase comes IMMEDIATELY AFTER 'Explore'?
+৫-ই (5E) নিৰ্মিতিবাদী শিক্ষণ মডেলত 'Explore' (অন্বেষণ) স্তৰৰ ঠিক পিছতে কোনটো স্তৰ আহে?",Elaborate,Engage,Explain,Evaluate,C,Explanation: Exact sequence: Engage → Explore → Explain → Elaborate → Evaluate. Teachers explain concepts only AFTER students explore first!,yes
+"[Set 3 | Normal] 12. Who developed 'Concept Mapping' as a tool to represent meaningful relationships between concepts visually?
+ধাৰণাসমূহৰ মাজৰ অৰ্থপূৰ্ণ সম্পৰ্ক দৃশ্যমানভাৱে দেখুৱাবলৈ 'কনচেপ্ট মেপিং' কোনে উদ্ভাৱন কৰিছিল?",Joseph Novak,Jean Piaget,Tony Buzan,John Dewey,A,"Explanation: Joseph Novak developed Concept Mapping (based on Ausubel's theory, using linking words on arrows). Tony Buzan popularized Mind Mapping.",yes
+"[Set 3 | Normal] 13. Which is NOT one of the 6 broad themes of Primary EVS (Classes III–V) in NCF 2005?
+NCF 2005 অনুসৰি প্ৰাথমিক পৰিৱেশ অধ্যয়নৰ (EVS) ৬টা মূল থীমৰ ভিতৰত কোনটো নহয়?",Food,Shelter,Algebra & Geometry,Family and Friends,C,"Explanation: The 6 EVS themes are: Family & Friends, Food, Shelter, Water, Travel, and Things We Make and Do.",yes
+"[Set 3 | Normal] 14. What is the total standard duration of ONE cycle of Micro-Teaching as formalized by NCERT (India)?
+ভাৰতত NCERT-য়ে নিৰ্ধাৰণ কৰা অনু-শিক্ষণৰ (Micro-Teaching) এটা পূৰ্ণ চক্ৰৰ মুঠ সময় কিমান?",20 minutes,45 minutes,30 minutes,36 minutes,D,Explanation: Indian NCERT cycle = Teach (6m) + Feedback (6m) + Re-plan (12m) + Re-teach (6m) + Re-feedback (6m) = 36 minutes!,yes
+"[Set 3 | Normal] 15. In counseling, Carl Rogers is most strongly associated with which approach?
+পৰামৰ্শদানত (Counseling) কাৰ্ল ৰজাৰ্ছ কোনটো দৃষ্টিভংগীৰ লগত আটাইতকৈ বেছিকৈ জড়িত?",Diagnostic Testing Only,Punitive Counseling,Non-Directive (Client-Centered) Counseling,Directive Counseling,C,Explanation: Carl Rogers = Non-Directive (Client-Centered). E. G. Williamson = Directive (Counselor-Centered). F. C. Thorne = Eclectic Counseling.,yes
+"[Set 3 | Normal] 16. A teacher uses a diagram to plot who in the class wants to sit or work with whom to detect isolated students. This technique is:
+শ্ৰেণীত কোনে কাৰ লগত বহিব বা কাম কৰিব বিচাৰে তাৰ চিত্ৰ আঁকি নিসংগ ছাত্ৰক চিনাক্ত কৰা কৌশলটোক কি বোলে?",Anecdotal Record,Sociometry (J. L. Moreno),Rating Scale,Portfolio Assessment,B,"Explanation: Sociometry (invented by J. L. Moreno) measures social relationships, 'stars', 'cliques', and 'isolates' in a classroom group via a sociogram.",yes
+"[Set 3 | Normal] 17. What is the exact cyclical sequence of 'Action Research' used by teachers to solve immediate classroom problems?
+শ্ৰেণীকোঠাৰ তৎকালীন সমস্যা সমাধানৰ বাবে ব্যৱহৃত 'কাৰ্যমুখী গৱেষণা'ৰ (Action Research) শুদ্ধ চক্ৰীয় ক্ৰম কি?",Publish → Test → Plan → Observe,Plan → Act → Observe → Reflect,Observe → Punish → Act → Plan,Reflect → Plan → Forget → Grade,B,Explanation: Kurt Lewin / Stephen Corey's Action Research spiral follows: Plan → Act → Observe → Reflect (then revise plan and repeat!).,yes
+"[Set 3 | Normal] 18. In classroom management, Jacob Kounin's term 'Withitness' means:
+শ্ৰেণীকোঠা পৰিচালনাত জেকব কাউনিনৰ 'উইথিটনেছ' (Withitness) ধাৰণাটোৱে কি বুজায়?",Teaching only from a chair,Leaving students unsupervised,Strict corporal punishment,Having 'eyes in the back of the head' to notice all behavior,D,Explanation: Withitness = teacher's constant awareness of everything happening in the room. Overlapping = handling two classroom events simultaneously.,yes
+"[Set 3 | Normal] 19. Which assessment tool is a brief, factual written description of a significant student behavior observed by a teacher during class?
+শ্ৰেণীত শিক্ষকে প্ৰত্যক্ষ কৰা ছাত্ৰৰ কোনো বিশেষ আচৰণৰ চমু আৰু তথ্যভিত্তিক লিখিত বিৱৰণক কি বোলে?",Likert Scale,Cumulative Blueprint,Standardized IQ Test,Anecdotal Record,D,"Explanation: Anecdotal Record = objective, short narrative of a specific incident (with date/time/context, free of judgment).",yes
+"[Set 3 | Normal] 20. In Universal Design for Learning (UDL), which is NOT one of the three core principles?
+শিক্ষণৰ সাৰ্বজনীন আৰ্হি (UDL) ৰ তিনিটা মূল নীতিৰ ভিতৰত কোনটো নহয়?",Single uniform timed written exam for all,Multiple means of Action & Expression,Multiple means of Engagement,Multiple means of Representation,A,"Explanation: UDL (CAST) offers multiple ways to Engage (why), Represent (what), and Act/Express (how) — NEVER one rigid uniform exam.",yes
+"[Set 3 | Normal] 21. A student accurately reads '305' as 'three zero five' instead of 'three hundred five' and writes 24 as 42. This shows weakness in:
+ছাত্ৰ এজনে '305' ক 'তিনি শ পাঁচ' বুলি পঢ়িব নোৱাৰি 'তিনি শূন্য পাঁচ' পঢ়িলে। ই কিহৰ দুৰ্বলতা দেখুৱায়?",Rote counting,Place value understanding,Symmetry,Shape recognition,B,Explanation: Confusing 305 with digits or reversing 24/42 reflects a conceptual gap in Place Value (positional notation).,yes
+"[Set 3 | Normal] 22. In reading, using prior background knowledge, context clues, and predictions to understand a passage is known as:
+পাঠ এটা বুজিবলৈ আগৰ জ্ঞান, প্ৰসংগৰ ইংগিত আৰু পূৰ্বানুমান ব্যৱহাৰ কৰা প্ৰক্ৰিয়াটোক কি বোলে?",Top-down processing,Mechanical copying,Phonetic decoding only,Bottom-up processing,A,Explanation: Top-down = schema/context/prediction → meaning. Bottom-up = letters → sounds → words → sentences → meaning.,yes
+"[Set 3 | Match Table] 23. Match the Math Teaching Aid (List-I) with its Primary Use (List-II):
+গণিতৰ শিক্ষণ সঁজুলি (তালিকা-১) আৰু মুখ্য ব্যৱহাৰ (তালিকা-২) মিলোৱা:
+List-I (Aid) | List-II (Concept)
+A. Abacus | 1. 2D Shapes, Area & Perimeter
+B. Geoboard | 2. Fractions & Equivalence
+C. Cuisenaire Rods / Strips | 3. Counting & Place Value
+D. Tangram | 4. Spatial Visualization (7 pieces)","A-3, B-1, C-2, D-4","A-3, B-2, C-1, D-4","A-4, B-1, C-2, D-3","A-1, B-3, C-2, D-4",A,Explanation: Abacus = Counting/Place Value (3); Geoboard = 2D Geometry (1); Cuisenaire/Fraction strips = Fractions/ratios (2); Tangram = 7-piece spatial puzzle (4).,yes
+"[Set 3 | Match Table] 24. Match the Linguistic Term (List-I) with its Definition (List-II):
+ভাষাবিজ্ঞানৰ ধাৰণা (তালিকা-১) আৰু সংজ্ঞা (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Phoneme | 1. Rules for sentence structure
+B. Morpheme | 2. Meaning of words/sentences
+C. Syntax | 3. Smallest unit of sound
+D. Semantics | 4. Smallest unit of meaning","A-4, B-3, C-1, D-2","A-3, B-1, C-4, D-2","A-2, B-4, C-1, D-3","A-3, B-4, C-1, D-2",D,Explanation: Phoneme = sound (3); Morpheme = meaning unit (4); Syntax = grammar/sentence order (1); Semantics = lexical/sentence meaning (2).,yes
+"[Set 3 | Match Table] 25. Match the Reading/Language Strategy (List-I) with its Goal (List-II):
+পঠন/ভাষা কৌশল (তালিকা-১) আৰু উদ্দেশ্য (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Skimming | 1. Pleasure & broad fluency
+B. Scanning | 2. Central idea / gist quickly
+C. Extensive Reading | 3. Locating a specific fact/date
+D. Intensive Reading | 4. Deep word-by-word analysis","A-4, B-3, C-1, D-2","A-3, B-2, C-1, D-4","A-2, B-1, C-3, D-4","A-2, B-3, C-1, D-4",D,Explanation: Skimming = gist (2); Scanning = specific info (3); Extensive = reading novels for joy (1); Intensive = close study for accuracy (4).,yes
+"[Set 3 | Match Table] 26. Match the Counseling Type (List-I) with its Chief Exponent (List-II):
+পৰামৰ্শদানৰ প্ৰকাৰ (তালিকা-১) আৰু মুখ্য প্ৰৱৰ্তক (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Directive Counseling | 1. Carl Rogers
+B. Non-Directive Counseling | 2. F. C. Thorne
+C. Eclectic Counseling | 3. E. G. Williamson
+D. Sociometry | 4. J. L. Moreno","A-3, B-1, C-2, D-4","A-1, B-3, C-2, D-4","A-4, B-1, C-2, D-3","A-3, B-2, C-1, D-4",A,Explanation: Williamson = Directive (3); Rogers = Non-Directive (1); Thorne = Eclectic (2); Moreno = Sociometry (4).,yes
+"[Set 3 | Match Table] 27. Match the Assessment Tool (List-I) with its Best Use (List-II):
+মূল্যায়নৰ সঁজুলি (তালিকা-১) আৰু শ্ৰেষ্ঠ ব্যৱহাৰ (তালিকা-২) মিলোৱা:
+List-I (Tool) | List-II (Use)
+A. Portfolio | 1. Criteria & levels grid for grading tasks
+B. Rubric | 2. Purposeful collection of work over time
+C. Checklist | 3. Yes/No presence of observable skills
+D. Anecdotal Record | 4. Brief objective narrative of an incident","A-2, B-1, C-3, D-4","A-2, B-3, C-1, D-4","A-1, B-2, C-3, D-4","A-4, B-1, C-3, D-2",A,Explanation: Portfolio = growth over time (2); Rubric = scoring matrix (1); Checklist = binary Yes/No (3); Anecdotal = factual story (4).,yes
+"[Set 3 | Match Table] 28. Match the Teaching Method (List-I) with its Founder/Key Proponent (List-II):
+শিক্ষণ পদ্ধতি (তালিকা-১) আৰু প্ৰৱৰ্তক (তালিকা-২) মিলোৱা:
+List-I (Method) | List-II (Proponent)
+A. Kindergarten | 1. Maria Montessori
+B. Montessori Method | 2. W. H. Kilpatrick
+C. Project Method | 3. H. E. Armstrong
+D. Heuristic Method | 4. Friedrich Froebel","A-4, B-1, C-2, D-3","A-4, B-2, C-1, D-3","A-3, B-1, C-2, D-4","A-1, B-4, C-2, D-3",A,Explanation: Kindergarten = Froebel (4); Montessori = Maria Montessori (1); Project = Kilpatrick (2); Heuristic = Armstrong (3).,yes
+"[Set 3 | Match Table] 29. Match the Number Concept (List-I) with its Example (List-II):
+সংখ্যাৰ ধাৰণা (তালিকা-১) আৰু উদাহৰণ (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Cardinal Number | 1. Bus Route No. 14 / Jersey #10
+B. Ordinal Number | 2. 'She came 2nd in the race'
+C. Nominal Number | 3. 'There are 7 apples in the basket'
+D. Subitizing | 4. Knowing 3 dots instantly without counting","A-3, B-2, C-1, D-4","A-3, B-1, C-2, D-4","A-4, B-2, C-1, D-3","A-2, B-3, C-1, D-4",A,Explanation: Cardinal = quantity/how many (3); Ordinal = rank/position (2); Nominal = label/ID (1); Subitizing = instant count (4).,yes
+"[Set 3 | Match Table] 30. Match the 5E Model Phase (List-I) with the Student Activity (List-II):
+৫-ই (5E) মডেলৰ স্তৰ (তালিকা-১) আৰু ছাত্ৰৰ কাৰ্য (তালিকা-২) মিলোৱা:
+List-I (Phase) | List-II (Activity)
+A. Engage | 1. Apply concept to a new problem
+B. Explore | 2. Share findings & formalize term
+C. Explain | 3. Perform hands-on investigation
+D. Elaborate | 4. Curiosity sparked via hook question","A-1, B-3, C-2, D-4","A-4, B-3, C-2, D-1","A-4, B-2, C-3, D-1","A-3, B-4, C-2, D-1",B,Explanation: Engage = hook curiosity (4); Explore = investigate (3); Explain = formalize ideas (2); Elaborate = apply/extend (1).,yes
+"[Set 3 | Match Table] 31. Match the Classroom Management Concept (List-I) with its Meaning (List-II):
+শ্ৰেণীকোঠা পৰিচালনাৰ ধাৰণা (তালিকা-১) আৰু অৰ্থ (তালিকা-২) মিলোৱা:
+List-I | List-II
+A. Withitness | 1. Smooth flow without dead pauses
+B. Overlapping | 2. Managing two issues simultaneously
+C. Momentum | 3. Keeping all students attentive while one recites
+D. Group Alerting | 4. Full awareness of classroom behavior","A-4, B-2, C-1, D-3","A-2, B-4, C-1, D-3","A-4, B-1, C-2, D-3","A-3, B-2, C-1, D-4",A,"Explanation: All 4 terms are Jacob Kounin's! Withitness (4), Overlapping (2), Momentum (1), Group Alerting (3).",yes
+"[Set 3 | Match Table] 32. Match the Psychomotor Domain Level (Dave) with its Meaning:
+ডেইভৰ মনো-সঞ্চালনমূলক ক্ষেত্ৰৰ (Psychomotor Domain) স্তৰ আৰু অৰ্থ মিলোৱা:
+List-I (Level) | List-II (Meaning)
+A. Imitation | 1. Performing smoothly without thinking
+B. Manipulation | 2. Observing and copying a skill
+C. Precision | 3. Executing independently with accuracy
+D. Naturalization | 4. Performing by following instructions","A-2, B-3, C-4, D-1","A-1, B-4, C-3, D-2","A-2, B-4, C-3, D-1","A-4, B-2, C-3, D-1",C,"Explanation: Dave's 5 levels: Imitation (2) → Manipulation (4) → Precision (3) → Articulation (coordinating multiple skills) → Naturalization (automatic mastery, 1).",yes
+"[Set 3 | Assertion-Reason] 33. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Teaching EVS in Classes I–II as a separate textbook subject is NOT recommended by NCF 2005.
+Reason (R): Children in early grades view the world holistically, so EVS is integrated naturally through Language and Mathematics.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,"Explanation: True! Separate EVS textbooks begin from Class III; in Classes I–II, environmental concepts are woven into Language & Maths.",yes
+"[Set 3 | Assertion-Reason] 34. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A student who chats fluently with friends in English on the playground may still struggle to write a science essay in English.
+Reason (R): Playground fluency (BICS) develops much faster than abstract academic language proficiency (CALP).","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,Explanation: Classic Cummins BICS vs CALP distinction! Social fluency masks deeper academic vocabulary needs. (R) directly explains (A).,yes
+"[Set 3 | Assertion-Reason] 35. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): In Mathematics, the Synthetic Method is always better than the Analytic Method for introducing brand-new concepts.
+Reason (R): The Analytic Method encourages students to ask 'Why?' and actively discover logical connections from unknown to known.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Explanation: (A) is FALSE—Analytic is better for teaching/discovering new concepts, while Synthetic is best for concise recording/revision. (R) is TRUE.",yes
+"[Set 3 | Assertion-Reason] 36. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Micro-teaching simplifies complex teaching into small, manageable skills.
+Reason (R): It reduces class size (5–10 peers), lesson duration (5–6 min), and focuses on one teaching skill at a time.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,"Explanation: Micro-teaching scales down class size, time, and skill complexity for focused feedback. (R) directly explains (A).",yes
+"[Set 3 | Assertion-Reason] 37. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): In Action Research, the primary goal is to formulate universal scientific laws applicable across all countries.
+Reason (R): Action research is conducted by practitioners (teachers) to solve local, immediate classroom problems.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Explanation: (A) is FALSE—universal laws are the goal of Fundamental/Basic Research, NOT Action Research! (R) is TRUE.",yes
+"[Set 3 | Assertion-Reason] 38. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Differentiated Instruction requires teachers to write a completely separate textbook for every single student.
+Reason (R): Tomlinson's framework differentiates Content, Process, Product, and Learning Environment based on readiness, interest, and profile.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,"Explanation: (A) is FALSE—differentiation uses flexible grouping and tiered tasks, NOT separate textbooks for every child. (R) is TRUE.",yes
+"[Set 3 | Assertion-Reason] 39. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Teachers should give open-ended rubrics to students BEFORE they start a project.
+Reason (R): Concept mapping visually links concepts using labeled arrows and propositions.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",B,"Tricky! Both (A) and (R) are TRUE, but concept mapping has nothing to do with why rubrics should be shared beforehand (which clarifies expectations).",yes
+"[Set 3 | Assertion-Reason] 40. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Inductive reasoning starts from specific examples and moves toward a general rule.
+Reason (R): Primary students understand abstract mathematical theorems best when taught only through formal deductive proofs first.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",C,"Explanation: (A) is TRUE. (R) is FALSE—formal deductive proofs come later (Van Hiele Level 3 / Formal Operational stage), NOT primary grades.",yes
+"[Set 3 | Assertion-Reason] 41. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): Translating every sentence of English into Assamese builds spontaneous oral fluency faster than Communicative Language Teaching (CLT).
+Reason (R): CLT emphasizes meaningful real-life interaction, fluency, and authentic communication over isolated grammar drills.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",D,Explanation: (A) is FALSE—Grammar-Translation neglects speaking/listening fluency. (R) is TRUE.,yes
+"[Set 3 | Assertion-Reason] 42. Read Assertion (A) and Reason (R) carefully:
+বিবৃতি (A) আৰু কাৰণ (R) মন দি পঢ়া:
+Assertion (A): A teacher should use both subjective essays and objective MCQs when designing a comprehensive summative paper.
+Reason (R): Objective MCQs ensure high scoring objectivity and broad syllabus coverage, while essays assess synthesis, organization, and higher-order expression.","Both (A) and (R) are true, and (R) is the correct explanation of (A).","Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).","(A) is true, but (R) is false.","(A) is false, but (R) is true.",A,Explanation: Balancing item types covers both reliability/breadth (MCQ) and depth/creativity (essay). (R) explains (A).,yes
+"[Set 3 | Multi-Statement] 43. Which of the following statements about 'Portfolio Assessment' are TRUE?
+'প’ৰ্টফ’লিঅ’ মূল্যায়ন' সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. It showcases a learner's gradual growth and effort over time.
+II. It encourages student self-reflection on selected work.
+III. It consists strictly of one final timed exam sheet.
+IV. It supports parent-teacher communication with real evidence.","I, II, III, and IV",Only II and III,"Only I, II, and IV",Only I and III,C,"Explanation: A portfolio collects varied samples (drafts, projects, reflections) over time—NOT just one exam paper (III is FALSE).",yes
+"[Set 3 | Multi-Statement] 44. Which statements accurately describe 'Communicative Language Teaching (CLT)'?
+'যোগাযোগমূলক ভাষা শিক্ষণ' (CLT) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Meaning and fluency take priority over isolated form drills.
+II. Pair work, role-play, and information-gap tasks are common.
+III. Learner errors are tolerated as natural steps during fluency practice.
+IV. Only silence and rote rule copying are permitted.","Only I, II, and III","I, II, III, and IV",Only I and IV,Only II and IV,A,"Explanation: CLT focuses on authentic communication and interactive tasks (I, II, III). Silent rote copying (IV) violates CLT.",yes
+"[Set 3 | Multi-Statement] 45. Which of the following are essential features of a 'Good Test' in Educational Measurement?
+শৈক্ষিক পৰিমাপত এটা 'ভাল পৰীক্ষা'ৰ অপৰিহাৰ্য বৈশিষ্ট্যবোৰ কি কি?
+I. Validity (measures what it intends to measure).
+II. Reliability (consistent scores across time/items).
+III. Objectivity (scorer bias does not change marks).
+IV. Usability / Practicability (feasible in time and cost).","I, II, III, and IV","Only II, III, and IV","Only I, II, and III",Only I and II,A,"Explanation: All 4—Validity, Reliability, Objectivity, and Usability—are classic textbook pillars of a sound assessment tool!",yes
+"[Set 3 | Multi-Statement] 46. Identify the TRUE statements regarding 'Polya's 4-Step Problem-Solving Model' in Mathematics:
+গণিতত প’লিয়াৰ ৪-স্তৰীয়া সমস্যা সমাধান পদ্ধতি সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Step 1: Understand the problem.
+II. Step 2: Devise a plan.
+III. Step 3: Carry out the plan.
+IV. Step 4: Look back (check & reflect on reasonableness).","Only I, II, and III","I, II, III, and IV",Only I and IV,Only II and III,B,Explanation: George Polya's classic 1945 book 'How to Solve It' lists all four steps in that exact sequence!,yes
+"[Set 3 | Multi-Statement] 47. Which statements about 'Differentiated Instruction' (Carol Ann Tomlinson) are CORRECT?
+'বৈচিত্ৰ্যমূলক শিক্ষণ' (Differentiated Instruction) সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Differentiation can happen via Content, Process, Product, or Learning Environment.
+II. Flexible grouping replaces permanent ability labeling.
+III. Ongoing formative assessment guides adjustments.
+IV. All students must always finish the exact same worksheet in the same way.","Only I, II, and III",Only I and IV,"I, II, III, and IV",Only II and IV,A,Explanation: Statement IV describes one-size-fits-all teaching—the exact opposite of Differentiated Instruction!,yes
+"[Set 3 | Multi-Statement] 48. Which statements accurately describe 'EVS Pedagogy' at the primary level (Classes III–V)?
+প্ৰাথমিক স্তৰৰ 'পৰিৱেশ অধ্যয়ন (EVS) শিক্ষণবিদ্যা' সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. It follows a thematic, integrated approach combining Science, Social Studies, and Environment.
+II. Field trips, surveys, and community resources enrich learning.
+III. Textbooks should encourage asking open questions rather than listing definitions to memorize.",Only I and III,"I, II, and III",Only I and II,Only II and III,B,Explanation: All three statements accurately capture the spirit of NCF 2005 Primary EVS.,yes
+"[Set 3 | Multi-Statement] 49. Which statements about 'Fundamental Research vs Action Research' are TRUE?
+'মৌলিক গৱেষণা' আৰু 'কাৰ্যমুখী গৱেষণা' সম্পৰ্কে কোনবোৰ উক্তি শুদ্ধ?
+I. Action Research focuses on immediate local classroom improvement.
+II. Fundamental Research aims at building generalizable theory.
+III. Action Research requires no strict external sampling to be useful to a teacher.
+IV. Both use systematic observation and reflection.",Only I and II,"I, II, III, and IV","Only I, III, and IV",Only II and III,B,Explanation: Every statement is accurate! Action research empowers teachers as reflective practitioners solving real local problems.,yes
+"[Set 3 | Multi-Statement] 50. Which statements are TRUE about 'Dysgraphia' accommodations in inclusive classrooms?
+অন্তৰ্ভুক্তিমূলক শ্ৰেণীকোঠাত 'ডিছগ্ৰাফিয়া' (লিখাত অসুবিধা) থকা ছাত্ৰৰ বাবে কোনবোৰ ব্যৱস্থা শুদ্ধ?
+I. Allowing oral responses or speech-to-text tools where appropriate.
+II. Providing extra time and lined/graph paper for spacing.
+III. Reducing marks heavily for messy handwriting even when ideas are brilliant.
+IV. Offering pencil grips or typing alternatives.",Only II and III,"Only I, II, and IV","I, II, III, and IV",Only I and III,B,"Explanation: Penalizing ideas for handwriting (III) discriminates against students with Dysgraphia; I, II, and IV are recommended UDL/inclusive accommodations.",yes
