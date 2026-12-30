@@ -1,0 +1,1056 @@
+﻿question,A,B,C,D,answer,explanation,shuffle
+"1. Who won the 2025 Nobel Prize in Literature?
+২০২৫ চনৰ সাহিত্যৰ নোবেল বঁটা কোনে লাভ কৰিছিল?",Han Kang,Jon Fosse,Laszlo Krasznahorkai,David Szalay,C,Hungarian author Laszlo Krasznahorkai won the 2025 Nobel Prize in Literature. (David Szalay won the 2025 Booker Prize for Flesh.),yes
+"2. Who was awarded the 2025 Nobel Peace Prize in Oslo?
+অছলোত ২০২৫ চনৰ শান্তিৰ নোবেল বঁটা কাক প্ৰদান কৰা হৈছিল?",Nihon Hidankyo,Maria Corina Machado,Narges Mohammadi,Ales Bialiatski,B,Maria Corina Machado won the 2025 Nobel Peace Prize for promoting democratic rights in Venezuela.,yes
+"3. The 2025 Nobel Prize in Chemistry was awarded for the development of which materials?
+২০২৫ চনৰ ৰসায়ন বিজ্ঞানৰ নোবেল বঁটা কোনবিধ পদাৰ্থৰ বিকাশৰ বাবে প্ৰদান কৰা হৈছিল?",CRISPR gene editing,mRNA vaccines,Quantum dots,Metal-organic frameworks (MOFs),D,"Susumu Kitagawa, Richard Robson, and Omar M. Yaghi won the 2025 Nobel Prize in Chemistry for metal-organic frameworks (MOFs).",yes
+"4. Consider the following statements regarding the 2025 Nobel Prizes:
+২০২৫ চনৰ নোবেল বঁটাসমূহৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Physics 2025 went to John Clarke, Michel H. Devoret, and John M. Martinis for macroscopic quantum mechanical tunnelling in an electric circuit.
+2. Medicine 2025 went to Mary E. Brunkow, Fred Ramsdell, and Shimon Sakaguchi for peripheral immune tolerance.
+3. Economics 2025 went to Joel Mokyr, Philippe Aghion, and Peter Howitt for innovation-driven economic growth.",1 and 2 only,2 and 3 only,"1, 2 and 3",1 and 3 only,C,All three statements are correct as per the official 2025 Nobel Prize announcements.,yes
+"5. Match the 2025 International Summits with their host cities:
+২০২৫ চনৰ আন্তঃৰাষ্ট্ৰীয় সন্মিলনসমূহক আয়োজক চহৰৰ সৈতে মিলাওক:
+List I (Summit)List II (Host City)A. 17th BRICS Summit 20251. Belem, BrazilB. 20th G20 Summit 20252. Rio de Janeiro, BrazilC. COP30 Climate Summit 20253. Johannesburg, South Africa","A-2, B-1, C-3","A-2, B-3, C-1","A-1, B-2, C-3","A-3, B-1, C-2",B,17th BRICS = Rio de Janeiro (Brazil); 20th G20 = Johannesburg (South Africa); COP30 = Belem (Brazil).,yes
+"6. Which Indian author won the International Booker Prize 2025 for 'Heart Lamp', translated from Kannada by Deepa Bhasthi?
+দীপা ভাস্থীয়ে কানাড়া ভাষাৰ পৰা অনুবাদ কৰা 'Heart Lamp' গ্ৰন্থৰ বাবে কোনগৰাকী ভাৰতীয় লেখিকাই ২০২৫ চনৰ আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা লাভ কৰে?",Geetanjali Shree,Kiran Desai,Arundhati Roy,Banu Mushtaq,D,Banu Mushtaq won the International Booker Prize 2025 for 'Heart Lamp' (12 short stories). Deepa Bhasthi became the first Indian translator to win the prize.,yes
+"7. Who won the Booker Prize 2025 for the novel 'Flesh'?
+'Flesh' উপন্যাসখনৰ বাবে ২০২৫ চনৰ বুকাৰ বঁটা (Booker Prize) কোনে লাভ কৰিছিল?",Samantha Harvey,David Szalay,Paul Lynch,Laszlo Krasznahorkai,B,David Szalay became the first British-Hungarian author to win the Booker Prize (2025) for 'Flesh'.,yes
+"8. Assertion (A): India defeated New Zealand in the ICC Champions Trophy 2025 final played in Dubai.
+Reason (R): Dubai served as a neutral venue for India's matches during the tournament.
+দাবী (A): ডুবাইত অনুষ্ঠিত ICC চেম্পিয়নছ ট্ৰফী ২০২৫-ৰ ফাইনেলত ভাৰতে নিউজিলেণ্ডক পৰাস্ত কৰে। কাৰণ (R): এই প্ৰতিযোগিতাত ভাৰতৰ খেলসমূহৰ বাবে ডুবাই নিৰপেক্ষ স্থান আছিল।","A is false, but R is true","A is true, but R is false","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A",D,"Both statements are true, though Dubai being a neutral venue does not by itself explain why India won the final against New Zealand.",yes
+"9. Which Hindi writer was selected for the 59th Jnanpith Award announced in March 2025?
+২০২৫ চনৰ মাৰ্চ মাহত ঘোষিত ৫৯ সংখ্যক জ্ঞানপীঠ বঁটাৰ বাবে কোনগৰাকী হিন্দী সাহিত্যিকক নিৰ্বাচিত কৰা হৈছিল?",Kedarnath Singh,Vinod Kumar Shukla,Mamta Kalia,Gulzar,B,"Vinod Kumar Shukla (Chhattisgarh) was selected for the 59th Jnanpith Award, becoming the 12th Hindi writer to receive India's highest literary honour.",yes
+"10. Who won the Sahitya Akademi Award 2025 in Assamese for 'Karhi Khelar Sadhu'?
+'কাঢ়ি খেলাৰ সাধু' (Karhi Khelar Sadhu) গ্ৰন্থৰ বাবে ২০২৫ চনৰ অসমীয়া সাহিত্য অকাডেমী বঁটা কোনে লাভ কৰিছে?",Gita Upadhyay,Arupa Patangia Kalita,Devabrat Das,Anil Kumar Boro,C,Devabrat Das won the Sahitya Akademi Award 2025 in Assamese for 'Karhi Khelar Sadhu'. (Bodo: Sahaisuli Brahma; English: Navtej Sarna; Hindi: Mamta Kalia.),yes
+"11. Which of the following statements about Wimbledon 2025 are correct?
+২০২৫ চনৰ উইম্বলডন (Wimbledon) সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. Jannik Sinner defeated Carlos Alcaraz to become the first Italian men's singles champion.
+2. Iga Swiatek defeated Amanda Anisimova (6-0, 6-0) to become the first Polish women's singles champion.
+3. Wimbledon 2025 was played on clay courts in Paris.",1 and 2 only,"1, 2 and 3",1 and 3 only,2 and 3 only,A,Statements 1 and 2 are correct. Statement 3 is incorrect because Wimbledon is played on grass courts in London.,yes
+"12. Which veteran Sattriya dance exponent from Assam received the Padma Bhushan in 2025?
+২০২৫ চনত অসমৰ কোনগৰাকী বিশিষ্ট সত্ৰীয়া নৃত্যশিল্পীয়ে পদ্ম ভূষণ (Padma Bhushan) বঁটা লাভ কৰিছিল?",Jatin Goswami,Reba Kanta Mahanta,Joynacharan Bathari,Anil Kumar Boro,A,Jatin Goswami was the lone Padma Bhushan recipient from Assam in 2025 (for Art - Sattriya dance). Four others from Assam received Padma Shri.,yes
+"13. Who was conferred the highest Assam civilian award 'Asom Baibhav' for 2025?
+২০২৫ বৰ্ষৰ অসমৰ সৰ্বোচ্চ অসামৰিক সন্মান 'অসম বৈভৱ' (Asom Baibhav) কাক প্ৰদান কৰা হয়?",Dr. Harsha Bhattacharjee,Pulak Banerjee,Dr. Purnima Devi Barman,Dr. Kushal Konwar Sarma,A,"Dr. Harsha Bhattacharjee received Asom Baibhav 2025 (cash award Rs 5 lakh). Dr. Purnima Devi Barman, Dr. Kushal Konwar Sarma, Nuruddin Ahmed, and Pulak Banerjee received Asom Saurav.",yes
+"14. Match the 2025 Assam Padma Shri awardees with their respective fields:
+২০২৫ চনৰ অসমৰ পদ্মশ্ৰী বঁটাপ্ৰাপকসকলক তেওঁলোকৰ ক্ষেত্ৰৰ সৈতে মিলাওক:
+List I (Awardee)List II (Field)A. Joynacharan Bathari1. Literature & Education (Bodo folklore)B. Reba Kanta Mahanta2. Art (Dimasa folk traditions)C. Anil Kumar Boro3. Art (Traditional mask-making)","A-3, B-2, C-1","A-2, B-3, C-1","A-1, B-3, C-2","A-2, B-1, C-3",B,"Joynacharan Bathari (Dimasa folk traditions), Reba Kanta Mahanta (traditional mask-making), and Anil Kumar Boro (Literature & Education - Bodo folklore).",yes
+"15. Which country did India defeat in the final at DY Patil Stadium, Navi Mumbai to win its first ICC Women's Cricket World Cup (ODI) in November 2025?
+২০২৫ চনৰ নৱেম্বৰত নৱী মুম্বাইত অনুষ্ঠিত ICC মহিলা এদিনীয়া বিশ্বকাপৰ ফাইনেলত ভাৰতে কোনখন দেশক পৰাস্ত কৰি প্ৰথমবাৰৰ বাবে খিতাপ জয় কৰে?",Australia,England,New Zealand,South Africa,D,"Under captain Harmanpreet Kaur, India scored 298/7 and beat South Africa by 52 runs (246 all out) on 2 November 2025.",yes
+"16. Which team won the IPL 2025 title under the captaincy of Rajat Patidar?
+ৰজত পাটিদাৰৰ নেতৃত্বত ২০২৫ চনৰ IPL খিতাপ কোনটো দলে জয় কৰিছিল?",Mumbai Indians,Royal Challengers Bengaluru,Punjab Kings,Kolkata Knight Riders,B,"Royal Challengers Bengaluru (RCB), captained by Rajat Patidar, won the IPL 2025 title.",yes
+"17. Assertion (A): 'Heart Lamp' made history at the International Booker Prize 2025.
+Reason (R): It was the first Kannada book ever nominated and gave India its first translator winner (Deepa Bhasthi).
+দাবী (A): 'Heart Lamp' গ্ৰন্থই ২০২৫ চনৰ আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটাত ইতিহাস সৃষ্টি কৰে। কাৰণ (R): ই মনোনীত হোৱা প্ৰথমখন কানাড়া গ্ৰন্থ আৰু দীপা ভাস্থী এই বঁটা বিজয়ী প্ৰথমগৰাকী ভাৰতীয় অনুবাদক।","A is true, but R is false","Both A and R are true, but R is NOT the correct explanation of A","A is false, but R is true","Both A and R are true, and R is the correct explanation of A",D,"Both A and R are true, and R directly explains why Banu Mushtaq's 'Heart Lamp' made history at the 2025 International Booker Prize.",yes
+"18. Consider the following statements about Assam Padma Awards 2025:
+২০২৫ চনৰ অসমৰ পদ্ম বঁটাসমূহৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. A total of 5 personalities from Assam received Padma Awards in 2025.
+2. Reba Kanta Mahanta received Padma Shri for traditional mask-making.
+3. Anil Kumar Boro received Padma Shri for Literature and Education (Bodo folklore).","1, 2 and 3",1 only,1 and 2 only,2 and 3 only,A,"All three statements are correct. Assam's 5 awardees in 2025 were Jatin Goswami (Padma Bhushan), Joynacharan Bathari, Gita Upadhyay, Reba Kanta Mahanta, and Anil Kumar Boro (Padma Shri).",yes
+"19. Which city hosted the 17th BRICS Summit held in July 2025?
+২০২৫ চনৰ জুলাই মাহত অনুষ্ঠিত ১৭ সংখ্যক ব্ৰিকছ (BRICS) সন্মিলন কোনখন চহৰত অনুষ্ঠিত হৈছিল?","Kazan, Russia","Johannesburg, South Africa","Rio de Janeiro, Brazil","New Delhi, India",C,"Rio de Janeiro, Brazil hosted the 17th BRICS Summit (6-7 July 2025). Belem, Brazil hosted COP30.",yes
+"20. Which city hosted the 20th G20 Summit in 2025?
+২০২৫ চনৰ ২০ সংখ্যক জি-২০ (G20) সন্মিলন কোনখন চহৰত অনুষ্ঠিত হৈছিল?","New Delhi, India","Johannesburg, South Africa","Belem, Brazil","Rio de Janeiro, Brazil",B,"Johannesburg, South Africa hosted the 20th G20 Summit in 2025.",yes
+"21. Match the 2025 Assam schemes with their primary objectives:
+২০২৫ চনৰ অসমৰ আঁচনিসমূহক মূল উদ্দেশ্যৰ সৈতে মিলাওক:
+List I (Scheme)List II (Objective)A. Shraddhanjali1. Support research scholarsB. Mukhya Mantrir Jiban Anuprerana2. Boost women entrepreneurshipC. Mukhya Mantri Mahila Udyamita Abhiyan3. Repatriate mortal remains of Assamese residents from outside state","A-2, B-3, C-1","A-3, B-2, C-1","A-3, B-1, C-2","A-1, B-2, C-3",C,"Shraddhanjali (repatriation of mortal remains), Mukhya Mantrir Jiban Anuprerana (support research scholars), and MMUAA (women entrepreneurship).",yes
+"22. Where in Assam was India's first Aqua Tech Park launched in July 2025?
+২০২৫ চনৰ জুলাই মাহত অসমৰ ক'ত ভাৰতৰ প্ৰথমটো 'একুৱা টেক পাৰ্ক' (Aqua Tech Park) মুকলি কৰা হৈছিল?",Sonapur,Jogighopa,Morigaon,Dibrugarh,A,"Chief Minister Himanta Biswa Sarma launched India's first Aqua Tech Park in Sonapur, Assam in July 2025.",yes
+"23. Which of the following Assam events took place in Guwahati during 2025?
+২০২৫ চনত গুৱাহাটীত তলৰ কোনবোৰ অনুষ্ঠান অনুষ্ঠিত হৈছিল?
+1. Advantage Assam 2.0 Investment & Infrastructure Summit (February 2025)
+2. 2nd BIMSTEC Young Leaders' Summit 2025 (October 2025)
+3. BWF World Junior Championships 2025 (December 2025)",2 and 3 only,"1, 2 and 3",1 and 2 only,1 and 3 only,B,"All three major events were hosted in Guwahati, Assam during 2025.",yes
+"24. How many bird species were recorded in India's first-ever Grassland Bird Census conducted at Kaziranga National Park in August 2025?
+২০২৫ চনৰ আগষ্টত কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যানত অনুষ্ঠিত ভাৰতৰ প্ৰথমটো তৃণভূমি পক্ষী গণনাত (Grassland Bird Census) কেইটা প্ৰজাতিৰ চৰাই নথিভুক্ত কৰা হয়?",35 species,43 species,62 species,28 species,B,India's first-ever Grassland Bird Census at Kaziranga National Park recorded 43 species.,yes
+"25. Assertion (A): The Inland Waterways Terminal at Jogighopa, Assam was inaugurated in 2025.
+Reason (R): It aims to strengthen trade connectivity with Bhutan and Bangladesh.
+দাবী (A): ২০২৫ চনত অসমৰ যোগীঘোপাত আভ্যন্তৰীণ জলপথ টাৰ্মিনেল (Inland Waterways Terminal) উদ্বোধন কৰা হয়। কাৰণ (R): ইয়াৰ লক্ষ্য হৈছে ভূটান আৰু বাংলাদেশৰ সৈতে বাণিজ্যিক সংযোগ শক্তিশালী কৰা।","Both A and R are true, but R is NOT the correct explanation of A","A is false, but R is true","A is true, but R is false","Both A and R are true, and R is the correct explanation of A",D,"Both A and R are true, and R correctly explains the strategic trade purpose of the Jogighopa Inland Waterways Terminal.",yes
+"1. How many total Padma Awards were approved by the President of India on 25 January 2026?
+২০২৬ চনৰ ২৫ জানুৱাৰীত ভাৰতৰ ৰাষ্ট্ৰপতিয়ে মুঠ কেইটা পদ্ম বঁটা অনুমোদন জনাইছিল?",131 awards,126 awards,139 awards,119 awards,A,"A total of 131 Padma Awards were announced for 2026 (5 Padma Vibhushan, 13 Padma Bhushan, and 113 Padma Shri), including 2 duo cases counted as one award each.",yes
+"2. How many personalities from Assam were selected for the Padma Shri Award in 2026?
+২০২৬ চনত অসমৰ কেইগৰাকী বিশিষ্ট ব্যক্তিয়ে পদ্মশ্ৰী বঁটাৰ বাবে নিৰ্বাচিত হয়?",Four,Five,Six,Three,B,"Five personalities from Assam received Padma Shri in 2026: Haricharan Saikia, Jogesh Deuri, Kabindra Purkayastha (Posthumous), Nuruddin Ahmed, and Pokhila Lekthepi.",yes
+"3. Which veteran Assamese personality received the Padma Shri 2026 posthumously in the field of Public Affairs?
+ৰাজহুৱা পৰিক্ৰমা (Public Affairs) ক্ষেত্ৰত ২০২৬ চনৰ মৰণোত্তৰ পদ্মশ্ৰী বঁটা অসমৰ কোনগৰাকী বিশিষ্ট ব্যক্তিক প্ৰদান কৰা হয়?",Kabindra Purkayastha,Jogesh Deuri,Nuruddin Ahmed,Haricharan Saikia,A,"Former Union Minister and three-time MP from Silchar, Kabindra Purkayastha, was awarded the Padma Shri 2026 posthumously for Public Affairs.",yes
+"4. Consider the following statements regarding Padma Awards 2026:
+২০২৬ চনৰ পদ্ম বঁটাসমূহৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. The 2026 list comprises 5 Padma Vibhushan, 13 Padma Bhushan, and 113 Padma Shri awards.
+2. It includes 19 women, 16 posthumous awardees, and 6 from Foreigners/NRI/PIO/OCI category.
+3. The awards are announced by the Ministry of Home Affairs every year on Republic Day eve.","1, 2 and 3",1 and 2 only,1 and 3 only,2 and 3 only,A,All three statements are correct as per the official PIB release dated 25 January 2026.,yes
+"5. Match the 2026 Assam Padma Shri awardees with their fields:
+২০২৬ চনৰ অসমৰ পদ্মশ্ৰী বঁটাপ্ৰাপকসকলক তেওঁলোকৰ ক্ষেত্ৰৰ সৈতে মিলাওক:
+List I (Awardee)List II (Field)A. Haricharan Saikia1. Public Affairs (Posthumous)B. Jogesh Deuri2. Art (Karbi Folk Music)C. Pokhila Lekthepi3. Art (Sattriya Dance)D. Kabindra Purkayastha4. Agriculture (Sericulture / Eri Silk)","A-1, B-4, C-2, D-3","A-3, B-2, C-4, D-1","A-4, B-3, C-1, D-2","A-3, B-4, C-2, D-1",D,"Haricharan Saikia (Sattriya Dance), Jogesh Deuri (Sericulture/Eri Silk), Pokhila Lekthepi (Karbi Folk Music), Kabindra Purkayastha (Public Affairs, Posthumous).",yes
+"6. Jogesh Deuri was conferred the Padma Shri 2026 for his transformative contribution to which field?
+যোগেশ দেউৰীক কোনখন ক্ষেত্ৰত আগবঢ়োৱা বিশেষ অৱদানৰ বাবে ২০২৬ চনৰ পদ্মশ্ৰী বঁটা প্ৰদান কৰা হয়?",Sattriya Dance,Agriculture (Sericulture / Eri Silk),Karbi Folk Music,Theatre & Stagecraft,B,"Jogesh Deuri received Padma Shri 2026 in Others - Agriculture (Sericulture). He founded Integrated Bodoland Silk Parks connecting 1,600+ villages in the Eri silk value chain.",yes
+"7. Which Karbi folk singer from Assam won the Padma Shri 2026 for preserving traditional Karbi music?
+পৰম্পৰাগত কাৰ্বি সংগীত সংৰক্ষণৰ বাবে ২০২৬ চনৰ পদ্মশ্ৰী বঁটা লাভ কৰা অসমৰ শিল্পীগৰাকী কোন?",Dipali Borthakur,Pokhila Lekthepi,Gita Upadhyay,Hemoprova Chutia,B,"Pokhila Lekthepi, who composed and performed over 300 Karbi folk songs, was conferred the Padma Shri 2026 in Art.",yes
+"8. Assertion (A): EU leaders Antonio Costa and Ursula von der Leyen visited India from 25 to 27 January 2026.
+Reason (R): They were invited as Chief Guests for the 77th Republic Day Parade and to co-chair the 16th India-EU Summit.
+দাবী (A): ইউৰোপীয় সংঘৰ নেতা এন্টনিঅ' ক'ষ্টা আৰু উৰ্চুলা ভন ডেৰ লেয়েনে ২০২৬ চনৰ ২৫-২৭ জানুৱাৰীত ভাৰত ভ্ৰমণ কৰে। কাৰণ (R): তেওঁলোকক ৭৭ সংখ্যক গণৰাজ্য দিৱসৰ মুখ্য অতিথি আৰু ১৬ সংখ্যক ভাৰত-ইইউ সন্মিলনত সহ-অধ্যক্ষতা কৰিবলৈ আমন্ত্ৰণ জনোৱা হৈছিল।","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is false, but R is true","A is true, but R is false",A,"Both A and R are true, and R directly explains the purpose of the EU leaders' official visit to India in January 2026.",yes
+"9. Who designed sets for 4,000+ theatre productions and the Batadrava Cultural Project, winning Padma Shri 2026 from Assam?
+৪,০০০-ৰো অধিক নাট্য প্ৰযোজনাৰ মঞ্চসজ্জা আৰু বটদ্ৰৱা সাংস্কৃতিক প্ৰকল্পৰ ডিজাইনৰ বাবে ২০২৬ চনৰ পদ্মশ্ৰী লাভ কৰা অসমৰ শিল্পীগৰাকী কোন?",Nuruddin Ahmed,Jatin Goswami,Reba Kanta Mahanta,Haricharan Saikia,A,Nuruddin Ahmed received Padma Shri 2026 (Art) for pioneering modern Assamese mobile theatre stagecraft and designing the Batadrava Cultural Project.,yes
+"10. Which Indian women's cricket captain was conferred the Padma Shri 2026 in Sports?
+ভাৰতীয় মহিলা ক্ৰিকেট দলৰ কোনগৰাকী অধিনায়িকাই ক্ৰীড়া শাখাত ২০২৬ চনৰ পদ্মশ্ৰী বঁটা লাভ কৰে?",Harmanpreet Kaur Bhullar,Deepti Sharma,Mithali Raj,Smriti Mandhana,A,India's Women's World Cup-winning captain Harmanpreet Kaur Bhullar (Punjab) received the Padma Shri 2026 in Sports.,yes
+"11. Which of the following statements about the 77th Republic Day Parade 2026 are correct?
+২০২৬ চনৰ ৭৭ সংখ্যক গণৰাজ্য দিৱসৰ পেৰেড সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. European Council President Antonio Costa and European Commission President Ursula von der Leyen were the Chief Guests.
+2. The Indian Army showcased a Battle Array Formation for the first time at Kartavya Path.
+3. Beating Retreat 2026 enclosures were named after Indian states.",1 and 2 only,"1, 2 and 3",2 and 3 only,1 and 3 only,A,"Statements 1 and 2 are correct. Statement 3 is incorrect because Beating Retreat 2026 enclosures were named after Indian musical instruments (like Bansuri, Sitar, Tabla, Sarinda).",yes
+"12. Which veteran Bollywood actor was awarded the Padma Vibhushan 2026 posthumously?
+কোনগৰাকী বিশিষ্ট বলীউড অভিনেতাক ২০২৬ চনৰ মৰণোত্তৰ পদ্ম বিভূষণ বঁটা প্ৰদান কৰা হয়?",Shashi Kapoor,Dilip Kumar,Dharmendra Singh Deol,Manoj Kumar,C,"Dharmendra Singh Deol (Posthumous, Art, Maharashtra) was among the 5 Padma Vibhushan awardees of 2026, alongside K T Thomas, N Rajam, P Narayanan, and V S Achuthanandhan (Posthumous).",yes
+"13. Which edition of India's Republic Day was celebrated on 26 January 2026?
+২০২৬ চনৰ ২৬ জানুৱাৰীত ভাৰতৰ কিমান সংখ্যক গণৰাজ্য দিৱস উদযাপন কৰা হয়?",78th,77th,76th,79th,B,26 January 2026 marked the 77th Republic Day of India (marking the enforcement of the Constitution on 26 January 1950).,yes
+"14. Match the 2026 Australian Open categories with their champions:
+২০২৬ চনৰ অষ্ট্ৰেলিয়ান অ'পেনৰ শাখাসমূহক বিজয়ীসকলৰ সৈতে মিলাওক:
+List I (Category)List II (Champion)A. Men's Singles1. Olivia Gadecki / John PeersB. Women's Singles2. Carlos AlcarazC. Mixed Doubles3. Elena Rybakina","A-3, B-2, C-1","A-1, B-3, C-2","A-2, B-3, C-1","A-2, B-1, C-3",C,Men's Singles: Carlos Alcaraz; Women's Singles: Elena Rybakina; Mixed Doubles: Olivia Gadecki / John Peers.,yes
+"15. What was the central theme of the 77th Republic Day Parade 2026 at Kartavya Path?
+কৰ্তব্য পথত অনুষ্ঠিত ২০২৬ চনৰ ৭৭ সংখ্যক গণৰাজ্য দিৱসৰ পেৰেডৰ মূল বিষয়বস্তু (Theme) কি আছিল?",Viksit Bharat @2047,Ek Bharat Shreshtha Bharat,150 years of Vande Mataram,Azadi Ka Amrit Mahotsav,C,"The central theme of Republic Day Parade 2026 was '150 years of Vande Mataram', with tableaux framed under 'Swatantrata ka Mantra - Vande Mataram' and 'Samriddhi ka Mantra - Atmanirbhar Bharat'.",yes
+"16. How many total tableaux rolled down Kartavya Path during the Republic Day Parade 2026?
+২০২৬ চনৰ গণৰাজ্য দিৱসৰ পেৰেডত কৰ্তব্য পথত মুঠ কেইটা প্ৰতীকপট (Tableaux) প্ৰদৰ্শন কৰা হয়?",28 tableaux,25 tableaux,30 tableaux,34 tableaux,C,A total of 30 tableaux participated in RDP 2026: 17 from States/UTs and 13 from Ministries/Departments/Services.,yes
+"17. Assertion (A): India celebrates Republic Day on 26 January every year.
+Reason (R): The Constitution of India came into effect on 26 January 1950, honouring the 1929 Purna Swaraj Declaration.
+দাবী (A): ভাৰতে প্ৰতি বছৰে ২৬ জানুৱাৰীত গণৰাজ্য দিৱস উদযাপন কৰে। কাৰণ (R): ১৯২৯ চনৰ পূৰ্ণ স্বৰাজ ঘোষণাৰ সন্মানত ১৯৫০ চনৰ ২৬ জানুৱাৰীত ভাৰতৰ সংবিধান কাৰ্যকৰী কৰা হৈছিল।","A is false, but R is true","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","Both A and R are true, and R is the correct explanation of A",D,"Both A and R are true, and R correctly explains why 26 January was chosen for India's Republic Day.",yes
+"18. Which of the following personalities received the Padma Vibhushan 2026?
+তলৰ কোনসকল ব্যক্তিয়ে ২০২৬ চনৰ পদ্ম বিভূষণ বঁটা লাভ কৰিছে?
+1. K T Thomas (Public Affairs, Kerala)
+2. N Rajam (Art, Uttar Pradesh)
+3. V S Achuthanandhan (Posthumous, Public Affairs, Kerala)","1, 2 and 3",1 and 3 only,1 and 2 only,2 and 3 only,A,All three received the Padma Vibhushan 2026 (along with Dharmendra Singh Deol [Posthumous] and P Narayanan).,yes
+"19. The seating enclosures at the Republic Day Parade 2026 were named after which category?
+২০২৬ চনৰ গণৰাজ্য দিৱসৰ পেৰেডত দৰ্শকৰ বহাৰ বেষ্টনীসমূহৰ (Enclosures) নামকৰণ কিহৰ আধাৰত কৰা হৈছিল?",Classical Dances,Indian Mountain Peaks,Freedom Fighters,Indian Rivers,D,"RDP 2026 enclosures were named after Indian rivers (e.g., Brahmaputra, Ganga, Kaveri, Teesta, Yamuna). For Beating Retreat 2026, enclosures were named after Indian musical instruments.",yes
+"20. Who won the Men's Singles title at the 2026 Australian Open?
+২০২৬ চনৰ অষ্ট্ৰেলিয়ান অ'পেন (Australian Open) পুৰুষৰ একক খিতাপ কোনে লাভ কৰিছিল?",Jannik Sinner,Alexander Zverev,Carlos Alcaraz,Novak Djokovic,C,Carlos Alcaraz (Spain) defeated Novak Djokovic (Serbia) to win his first Australian Open title and seventh Grand Slam singles crown overall.,yes
+"21. Match the 2026 Padma Awards (National & NE) with their categories:
+২০২৬ চনৰ পদ্ম বঁটাসমূহক সঠিক শ্ৰেণীৰ সৈতে মিলাওক:
+List I (Recipient)List II (Award)A. K T Thomas (Kerala)1. Padma Shri (Meghalaya)B. Uday Kotak (Maharashtra)2. Padma VibhushanC. Hally War (Social Work)3. Padma Bhushan","A-3, B-2, C-1","A-2, B-3, C-1","A-1, B-2, C-3","A-2, B-1, C-3",B,"K T Thomas received Padma Vibhushan, Uday Kotak received Padma Bhushan, and Hally War (Meghalaya) received Padma Shri.",yes
+"22. Who won the Women's Singles title at the 2026 Australian Open by defeating Aryna Sabalenka?
+আৰিনা ছাবালেংকাক পৰাস্ত কৰি ২০২৬ চনৰ অষ্ট্ৰেলিয়ান অ'পেন মহিলাৰ একক খিতাপ কোনে জয় কৰে?",Amanda Anisimova,Coco Gauff,Elena Rybakina,Iga Swiatek,C,"Elena Rybakina (Kazakhstan) defeated world No. 1 Aryna Sabalenka (6-4, 4-6, 6-4) to claim her first Australian Open crown and second Grand Slam singles title.",yes
+"23. Consider the following statements about the 2026 Australian Open:
+২০২৬ চনৰ অষ্ট্ৰেলিয়ান অ'পেন সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It is the first Grand Slam tournament of the year, played on hard courts at Melbourne Park.
+2. Carlos Alcaraz won his first-ever Australian Open Men's Singles title in 2026.
+3. Elena Rybakina won her first Australian Open Women's Singles title in 2026.",2 and 3 only,"1, 2 and 3",1 and 2 only,1 only,B,All three statements are correct regarding the 2026 Australian Open.,yes
+"24. Haricharan Saikia, awarded Padma Shri 2026 from Assam, is a renowned exponent of which classical dance form?
+২০২৬ চনত অসমৰ পৰা পদ্মশ্ৰী বঁটা লাভ কৰা হৰিচৰণ শইকীয়া কোনটো শাস্ত্ৰীয় নৃত্যৰ বিশিষ্ট শিল্পী?",Odissi,Manipuri,Kathak,Sattriya,D,"Haricharan Saikia dedicated over six decades to Sattriya classical dance, founding schools and promoting women's participation in Sattriya.",yes
+"25. Assertion (A): The Padma Shri 2026 announcement included 113 awards.
+Reason (R): Padma Shri is India's second-highest civilian award after Bharat Ratna.
+দাবী (A): ২০২৬ চনৰ পদ্মশ্ৰী তালিকাত ১১৩ টা বঁটা অন্তৰ্ভুক্ত আছিল। কাৰণ (R): ভাৰত ৰত্নৰ পিছতে পদ্মশ্ৰী হৈছে ভাৰতৰ দ্বিতীয় সৰ্বোচ্চ অসামৰিক সন্মান।","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","Both A and R are true, and R is the correct explanation of A","A is false, but R is true",B,"A is true (113 Padma Shri awards in 2026), but R is false because Padma Shri is India's FOURTH-highest civilian award (after Bharat Ratna, Padma Vibhushan, and Padma Bhushan).",yes
+"1. On 1 February 2026, Union Budget 2026-27 was the first Budget prepared in which building?
+২০২৬ চনৰ ১ ফেব্ৰুৱাৰীত দাখিল কৰা কেন্দ্ৰীয় বাজেট ২০২৬-২৭ কোনটো ভৱনত প্ৰস্তুত কৰা প্ৰথমখন বাজেট আছিল?",North Block,Rashtrapati Bhavan,South Block,Kartavya Bhawan,D,"Union Budget 2026-27, presented by FM Nirmala Sitharaman on 1 February 2026, was the first Budget prepared in Kartavya Bhawan, inspired by 3 kartavyas.",yes
+"2. What is the estimated total expenditure of the Government of India in Union Budget BE 2026-27?
+কেন্দ্ৰীয় বাজেট ২০২৬-২৭ (BE)-ত ভাৰত চৰকাৰৰ মুঠ আনুমানিক ব্যয় কিমান?",Rs 36.5 lakh crore,Rs 53.5 lakh crore,Rs 62.3 lakh crore,Rs 49.6 lakh crore,B,Total expenditure in BE 2026-27 is estimated at Rs 53.5 lakh crore (compared to RE 2025-26 of Rs 49.6 lakh crore). Non-debt receipts are estimated at Rs 36.5 lakh crore.,yes
+"3. What is the estimated fiscal deficit as a percentage of GDP in Union Budget BE 2026-27?
+কেন্দ্ৰীয় বাজেট ২০২৬-২৭ (BE)-ত GDP-ৰ শতাংশ হিচাপত বিত্তীয় ঘাটি (Fiscal Deficit) কিমান শতাংশ অনুমান কৰা হৈছে?",4.8% of GDP,4.1% of GDP,4.3% of GDP,4.4% of GDP,C,"Fiscal deficit in BE 2026-27 is estimated at 4.3% of GDP, down from 4.4% in RE 2025-26.",yes
+"4. Consider the following statements regarding Union Budget 2026-27:
+কেন্দ্ৰীয় বাজেট ২০২৬-২৭ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Ministry of Health & Family Welfare was allocated Rs 1,06,530.42 crore (nearly 10% rise over RE 2025-26).
+2. Basic customs duty on 17 drugs/medicines was exempted.
+3. Tariff on dutiable goods imported for personal use was reduced from 20% to 10%.",2 and 3 only,1 and 3 only,1 and 2 only,"1, 2 and 3",D,All three statements are correct as per the official PIB highlights of Union Budget 2026-27.,yes
+"5. Match the Union Budget 2026-27 (BE) indicators with their estimated values:
+কেন্দ্ৰীয় বাজেট ২০২৬-২৭ (BE)-ৰ সূচকসমূহক আনুমানিক মানৰ সৈতে মিলাওক:
+List I (Indicator)List II (BE 2026-27)A. Non-debt receipts1. Rs 28.7 lakh croreB. Centre's net tax receipts2. Rs 17.2 lakh croreC. Gross market borrowings3. Rs 36.5 lakh croreD. Net market borrowings (dated securities)4. Rs 11.7 lakh crore","A-3, B-2, C-1, D-4","A-2, B-1, C-3, D-4","A-1, B-3, C-4, D-2","A-3, B-1, C-2, D-4",D,Non-debt receipts = Rs 36.5L cr; Net tax receipts = Rs 28.7L cr; Gross market borrowings = Rs 17.2L cr; Net market borrowings = Rs 11.7L cr.,yes
+"6. What is the estimated debt-to-GDP ratio in Union Budget BE 2026-27?
+কেন্দ্ৰীয় বাজেট ২০২৬-২৭ (BE)-ত ঋণ-GDP অনুপাত (Debt-to-GDP ratio) কিমান অনুমান কৰা হৈছে?",58.0%,52.4%,55.6%,56.1%,C,"The debt-to-GDP ratio is estimated at 55.6% in BE 2026-27, compared to 56.1% in RE 2025-26.",yes
+"7. From which month and year will the New Income Tax Act, 2025 come into effect as announced in Budget 2026-27?
+বাজেট ২০২৬-২৭-ৰ ঘোষণা অনুসৰি নতুন আয়কৰ আইন, ২০২৫ কেতিয়াৰ পৰা কাৰ্যকৰী হ'ব?",July 2026,April 2027,April 2026,January 2026,C,"The New Income Tax Act, 2025 will come into effect from April 2026.",yes
+"8. Assertion (A): In Union Budget BE 2026-27, the fiscal deficit is estimated at 4.3% of GDP, lower than RE 2025-26 (4.4%).
+Reason (R): The Budget follows a fiscal prudence path of debt consolidation to gradually reduce the debt-to-GDP ratio.
+দাবী (A): কেন্দ্ৰীয় বাজেট ২০২৬-২৭ (BE)-ত বিত্তীয় ঘাটি ৪.৩% অনুমান কৰা হৈছে, যি RE ২০২৫-২৬ (৪.৪%)-তকৈ কম। কাৰণ (R): ঋণ-GDP অনুপাত ক্ৰমাগতভাৱে হ্ৰাস কৰিবলৈ বাজেটে ঋণ একত্ৰীকৰণৰ নীতি অনুসৰণ কৰিছে।","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is false, but R is true","A is true, but R is false",A,"Both A and R are true, and R directly explains the fiscal consolidation target in Union Budget 2026-27.",yes
+"9. On 14 February 2026, PM Narendra Modi inaugurated the 6-lane extradosed bridge 'Kumar Bhaskar Varma Setu' over the Brahmaputra connecting which two places?
+২০২৬ চনৰ ১৪ ফেব্ৰুৱাৰীত প্ৰধানমন্ত্ৰী নৰেন্দ্ৰ মোদীয়ে ব্ৰহ্মপুত্ৰৰ ওপৰত কোন দুখন ঠাই সংযোগ কৰি 'কুমাৰ ভাস্কৰ বৰ্মা সেতু' উদ্বোধন কৰে?",Gohpur and Numaligarh,Jorhat and Majuli,Guwahati and North Guwahati,Dhubri and Phulbari,C,"Kumar Bhaskar Varma Setu connects Guwahati and North Guwahati (1.24 km, ~Rs 3,030 crore). It is the first extradosed bridge in Northeast India and the 3rd Brahmaputra bridge in Guwahati.",yes
+"10. Kumar Bhaskar Varma Setu is which numbered completed bridge over the Brahmaputra River in Assam?
+অসমত ব্ৰহ্মপুত্ৰ নদীৰ ওপৰত সম্পূৰ্ণ হোৱা সেতুসমূহৰ ভিতৰত কুমাৰ ভাস্কৰ বৰ্মা সেতু কিমান সংখ্যক সেতু?",8th,5th,7th,6th,C,It is the 7th completed bridge over the Brahmaputra in Assam and the 3rd in Guwahati (after both Saraighat bridges).,yes
+"11. Which of the following statements about Kumar Bhaskar Varma Setu are correct?
+কুমাৰ ভাস্কৰ বৰ্মা সেতু সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. It is a 6-lane extradosed PSC bridge — the first extradosed bridge in Northeast India.
+2. It is named after the 7th-century Kamarupa king Kumar Bhaskar Varma.
+3. It connects Gohpur and Numaligarh across the Brahmaputra.","1, 2 and 3",2 and 3 only,1 and 2 only,1 and 3 only,C,Statements 1 and 2 are correct. Statement 3 is incorrect because Kumar Bhaskar Varma Setu connects Guwahati and North Guwahati (Gohpur-Numaligarh is the underwater twin-tube tunnel).,yes
+"12. India's first underwater twin-tube road-cum-rail tunnel approved in Assam in February 2026 will connect which two places?
+২০২৬ চনৰ ফেব্ৰুৱাৰীত অসমত অনুমোদিত ভাৰতৰ প্ৰথমটো পানীৰ তলৰ পথ-ৰে'ল সুৰংগই কোন দুখন ঠাই সংযোগ কৰিব?",Tezpur and Kaliabor,Gohpur (NH-15) and Numaligarh (NH-715),Bogibeel and Dhemaji,Guwahati and North Guwahati,B,"The 33.7 km twin-tube tunnel (15.79 km underwater, Rs 18,662 crore) will connect Gohpur (NH-15) and Numaligarh (NH-715), cutting travel distance from 240 km to 34 km.",yes
+"13. What was the size of the Assam Interim Budget 2026-27 tabled by Finance Minister Ajanta Neog on 20 February 2026?
+২০২৬ চনৰ ২০ ফেব্ৰুৱাৰীত বিত্তমন্ত্ৰী অজন্তা নেওগে দাখিল কৰা অসমৰ অন্তৱৰ্তীকালীন বাজেট ২০২৬-২৭-ৰ মুঠ পৰিমাণ কিমান আছিল?","Rs 75,100 crore","Rs 1,06,530 crore","Rs 62,294.78 crore","Rs 53,500 crore",C,"Assam Finance Minister Ajanta Neog tabled an interim budget (vote on account) of Rs 62,294.78 crore (~Rs 62,295 crore) for FY 2026-27.",yes
+"14. Match the February 2026 Assam events with their locations:
+২০২৬ চনৰ ফেব্ৰুৱাৰীৰ অসমৰ ঘটনাৱলীক স্থানৰ সৈতে মিলাওক:
+List I (Event)List II (Location)A. Kumar Bhaskar Varma Setu1. Nathanpur, CacharB. Vibrant Villages Programme-II launch2. KamrupC. 10th Assam Police Battalion HQ foundation3. Guwahati - North Guwahati","A-2, B-3, C-1","A-3, B-1, C-2","A-3, B-2, C-1","A-1, B-2, C-3",B,"Kumar Bhaskar Varma Setu (Guwahati - North Guwahati), VVP-II (Nathanpur, Cachar), 10th Assam Police Battalion HQ (Kamrup).",yes
+"15. At which place in Assam did Union Home Minister Amit Shah launch the Vibrant Villages Programme-II (VVP-II) on 21 February 2026?
+২০২৬ চনৰ ২১ ফেব্ৰুৱাৰীত কেন্দ্ৰীয় গৃহমন্ত্ৰী অমিত শ্বাহে অসমৰ কোনখন ঠাইত 'Vibrant Villages Programme-II' মুকলি কৰে?",Kokrajhar,"Nathanpur, Cachar",Dhubri,Sribhumi,B,"Amit Shah launched VVP-II at Nathanpur, Cachar (Assam) to boost saturation-based development of India's border villages.",yes
+"16. What percentage of reservation in Class I and II state government jobs did the Assam Cabinet approve for Tea Tribes and Adivasi communities in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰীত অসম কেবিনেটে চাহ জনগোষ্ঠী আৰু আদিবাসীসকলৰ বাবে প্ৰথম আৰু দ্বিতীয় শ্ৰেণীৰ চৰকাৰী চাকৰিত কিমান শতাংশ সংৰক্ষণ অনুমোদন জনায়?",7%,2%,3%,5%,C,"On 18 February 2026, the Assam Cabinet approved 3% reservation for Tea Tribes & Adivasi communities in Class I & II state government jobs.",yes
+"17. Assertion (A): The proposed Gohpur-Numaligarh underwater twin-tube tunnel in Assam will dramatically reduce travel time.
+Reason (R): It cuts road distance from 240 km to 34 km, reducing travel time from about 6 hours to 20 minutes.
+দাবী (A): অসমৰ প্ৰস্তাৱিত গহপুৰ-নুমলীগড় পানীৰ তলৰ সুৰংগই যাত্ৰাৰ সময় বহু পৰিমাণে হ্ৰাস কৰিব। কাৰণ (R): ই ২৪০ কিমি দূৰত্ব ৩৪ কিমিলৈ হ্ৰাস কৰি ৬ ঘণ্টাৰ যাত্ৰা ২০ মিনিটলৈ নমাই আনিব।","A is true, but R is false","Both A and R are true, and R is the correct explanation of A","A is false, but R is true","Both A and R are true, but R is NOT the correct explanation of A",B,"Both A and R are true, and R directly explains the impact of the Rs 18,662 crore twin-tube underwater tunnel.",yes
+"18. Consider the following statements about the Milano Cortina 2026 Winter Olympics:
+মিলানো কৰ্টিনা ২০২৬ শীতকালীন অলিম্পিক সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It was the first Olympic Games under IOC President Kirsty Coventry.
+2. It was the first Olympics officially co-hosted by two cities (Milan & Cortina d'Ampezzo).
+3. United States finished 2nd with 33 total medals (12 Gold, 12 Silver, 9 Bronze).","1, 2 and 3",1 only,2 and 3 only,1 and 2 only,A,All three statements are correct regarding the XXV Olympic Winter Games (6-22 February 2026).,yes
+"19. Which country topped the medal table at the Milano Cortina 2026 Winter Olympics with 18 Gold and 41 total medals?
+১৮ টা সোণ আৰু মুঠ ৪১ টা পদকেৰে মিলানো কৰ্টিনা ২০২৬ শীতকালীন অলিম্পিকৰ পদক তালিকাত কোনখন দেশে প্ৰথম স্থান লাভ কৰে?",Netherlands,United States,Norway,Italy,C,"Norway topped the 2026 Winter Olympics medal table with 18 Gold, 12 Silver, and 11 Bronze (41 total medals — surpassing its own previous record of 39).",yes
+"20. Which sport made its Olympic debut at the 2026 Winter Olympics in Milan and Cortina d'Ampezzo, Italy?
+ইটালীৰ মিলান আৰু কৰ্টিনা ডি'আম্পেজ্জোত অনুষ্ঠিত ২০২৬ শীতকালীন অলিম্পিকত কোনবিধ খেলে প্ৰথমবাৰৰ বাবে অলিম্পিকত আত্মপ্ৰকাশ কৰে?",Snow volleyball,Winter triathlon,Ice climbing,Ski mountaineering,D,Ski mountaineering made its Olympic debut at Milano Cortina 2026 (6-22 February 2026).,yes
+"21. Match the top nations at the 2026 Winter Olympics with their medal counts:
+২০২৬ শীতকালীন অলিম্পিকৰ শীৰ্ষ দেশসমূহক পদকৰ সংখ্যাৰ সৈতে মিলাওক:
+List I (Country)List II (Gold / Total)A. Norway (1st)1. 10 Gold / 30 TotalB. United States (2nd)2. 18 Gold / 41 TotalC. Netherlands (3rd)3. 12 Gold / 33 TotalD. Italy (4th, Host)4. 10 Gold / 20 Total","A-2, B-3, C-4, D-1","A-1, B-3, C-4, D-2","A-3, B-2, C-1, D-4","A-2, B-4, C-3, D-1",A,"Norway 1st (18G/41), USA 2nd (12G/33), Netherlands 3rd (10G/20), Italy 4th (10G/30).",yes
+"22. Which Indian alpine skier finished 39th in Men's Slalom at the 2026 Winter Olympics?
+২০২৬ শীতকালীন অলিম্পিকত পুৰুষৰ শ্লেলাম (Men's Slalom) শিতানত ৩৯ সংখ্যক স্থান লাভ কৰা ভাৰতীয় স্কীয়াৰগৰাকী কোন?",Shiva Keshavan,Arif Mohammad Khan,Stanzin Lundup,Jagdish Singh,B,"Arif Mohammad Khan (Gulmarg, J&K) finished 39th in Men's Slalom alpine skiing. Stanzin Lundup finished 104th in Men's 10 km freestyle cross-country skiing.",yes
+"23. Which of the following Assam Interim Budget 2026-27 facts are correct?
+অসমৰ অন্তৱৰ্তীকালীন বাজেট ২০২৬-২৭ সন্দৰ্ভত তলৰ কোনবোৰ তথ্য শুদ্ধ?
+1. It was presented by Finance Minister Ajanta Neog on 20 February 2026.
+2. Assam's per capita income more than doubled to Rs 1,85,429 in 5 years.
+3. Assam aims to reach a Rs 10 lakh crore economy by 2028.",1 and 2 only,2 and 3 only,1 and 3 only,"1, 2 and 3",D,"All three facts from Assam's Rs 62,294.78 crore Interim Budget 2026-27 are correct.",yes
+"24. Who from Guwahati was selected as a Veergatha 5.0 Super 100 national winner in February 2026?
+২০২৬ চনৰ ফেব্ৰুৱাৰীত গুৱাহাটীৰ কোনগৰাকী ছাত্ৰী 'Veergatha 5.0 Super 100' ৰাষ্ট্ৰীয় বিজয়ী হিচাপে নিৰ্বাচিত হয়?",Riya Das,Ayesha Karim,Ananya Bora,Meera Sharma,B,"Ayesha Karim (Class IV, Sarala Birla Gyan Jyoti, Guwahati) won for her sketch honouring Major Sandeep Unnikrishnan (Ashok Chakra).",yes
+"25. Assertion (A): India sent two athletes to the Milano Cortina 2026 Winter Olympics.
+Reason (R): Arif Mohammad Khan competed in Men's Slalom (alpine skiing) and Stanzin Lundup competed in Men's 10 km freestyle (cross-country skiing).
+দাবী (A): ভাৰতে মিলানো কৰ্টিনা ২০২৬ শীতকালীন অলিম্পিকলৈ দুজন খেলুৱৈ প্ৰেৰণ কৰিছিল। কাৰণ (R): আৰিফ মহম্মদ খানে পুৰুষৰ শ্লেলামত আৰু ষ্টেনজিন লুণ্ডুপে ১০ কিমি ক্ৰছ-কাণ্ট্ৰি স্কীইঙত অংশগ্ৰহণ কৰিছিল।","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are true: Arif Mohammad Khan finished 39th in Men's Slalom and Stanzin Lundup finished 104th in 10 km freestyle.,yes
+"1. Which stadium hosted the 2026 ICC Men's T20 World Cup final on 8 March 2026?
+২০২৬ চনৰ ৮ মাৰ্চত অনুষ্ঠিত ICC পুৰুষৰ T20 বিশ্বকাপৰ ফাইনেল কোনখন ষ্টেডিয়ামত অনুষ্ঠিত হৈছিল?","Narendra Modi Stadium, Ahmedabad","Wankhede Stadium, Mumbai","MCG, Melbourne","Eden Gardens, Kolkata",A,"The 2026 ICC Men's T20 World Cup final was played at Narendra Modi Stadium, Ahmedabad (attendance 86,824). India (255/5) defeated New Zealand (159) by 96 runs.",yes
+"2. Who won the Player of the Match award in the 2026 ICC Men's T20 World Cup final?
+২০২৬ চনৰ ICC পুৰুষৰ T20 বিশ্বকাপৰ ফাইনেলত 'Player of the Match' বঁটা কোনে লাভ কৰিছিল?",Sanju Samson,Shivam Dube,Suryakumar Yadav,Jasprit Bumrah,D,Jasprit Bumrah took 4/15 in 4 overs to win Player of the Match in the final. Sanju Samson (89 off 46 in the final) won Player of the Tournament.,yes
+"3. Which Indian batter registered the highest individual score in Men's T20 World Cup finals (89 off 46 balls) on 8 March 2026?
+২০২৬ চনৰ ৮ মাৰ্চৰ ফাইনেলত পুৰুষৰ T20 বিশ্বকাপ ফাইনেলৰ সৰ্বাধিক ব্যক্তিগত স্ক'ৰ (৪৬ বলত ৮৯ ৰান) কৰা ভাৰতীয় বেটাৰগৰাকী কোন?",Sanju Samson,Suryakumar Yadav,Ishan Kishan,Hardik Pandya,A,Sanju Samson scored 89 off 46 balls in the final — the highest individual score in Men's T20 World Cup final history — and was named Player of the Tournament.,yes
+"4. Consider the following historic records achieved by India in the 2026 ICC Men's T20 World Cup:
+২০২৬ চনৰ ICC পুৰুষৰ T20 বিশ্বকাপত ভাৰতে গঢ়া ঐতিহাসিক অভিলেখসমূহৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. First team to win THREE Men's T20 World Cup titles.
+2. First team to defend the title (win consecutive editions).
+3. First host country to win the Men's T20 World Cup.",2 and 3 only,1 and 3 only,"1, 2 and 3",1 and 2 only,C,All three historic records were achieved by India on 8 March 2026 in Ahmedabad.,yes
+"5. Match the Sahitya Akademi Award 2025 winners with their languages:
+২০২৫ চনৰ সাহিত্য অকাডেমী বঁটাপ্ৰাপকসকলক ভাষাৰ সৈতে মিলাওক:
+List I (Author)List II (Language)A. Devabrat Das1. BengaliB. Prasun Bandyopadhyay2. ManipuriC. Haobam Nalini3. AssameseD. Prakash Bhattarai4. Nepali","A-3, B-1, C-2, D-4","A-3, B-2, C-1, D-4","A-1, B-3, C-4, D-2","A-4, B-1, C-2, D-3",A,"Devabrat Das (Assamese), Prasun Bandyopadhyay (Bengali), Haobam Nalini (Manipuri), Prakash Bhattarai (Nepali).",yes
+"6. Who captained the Indian team to victory in the 2026 ICC Men's T20 World Cup?
+২০২৬ চনৰ ICC পুৰুষৰ T20 বিশ্বকাপত ভাৰতীয় দলটোক কোনে নেতৃত্ব দিছিল?",Hardik Pandya,Jasprit Bumrah,Suryakumar Yadav,Rohit Sharma,C,Suryakumar Yadav captained India to their record 3rd Men's T20 World Cup title; Mitchell Santner captained runners-up New Zealand.,yes
+"7. Which team did India defeat in Semi-Final 2 at Mumbai (5 March 2026) to reach the 2026 T20 World Cup final?
+২০২৬ চনৰ ৫ মাৰ্চত মুম্বাইত অনুষ্ঠিত দ্বিতীয় ছেমিফাইনেলত ভাৰতে কোনটো দলক পৰাস্ত কৰি ফাইনেলত প্ৰৱেশ কৰে?",West Indies,South Africa,England,Australia,C,India defeated England in Semi-Final 2 in Mumbai (5 March 2026). New Zealand defeated South Africa in Semi-Final 1 (4 March 2026).,yes
+"8. Assertion (A): In the 2026 Men's T20 World Cup final, New Zealand were defeated by India by 96 runs.
+Reason (R): Prior to this final, New Zealand had won all three previous T20 World Cup matches against India (2007, 2016, 2021).
+দাবী (A): ২০২৬ চনৰ পুৰুষৰ T20 বিশ্বকাপ ফাইনেলত ভাৰতে নিউজিলেণ্ডক ৯৬ ৰানত পৰাস্ত কৰে। কাৰণ (R): এই ফাইনেলৰ আগতে নিউজিলেণ্ডে ভাৰতৰ বিৰুদ্ধে পূৰ্বৰ তিনিওখন T20 বিশ্বকাপ মেচ (২০০৭, ২০১৬, ২০২১) জিকিছিল।","A is true, but R is false","A is false, but R is true","Both A and R are true, but R is NOT the correct explanation of A","Both A and R are true, and R is the correct explanation of A",C,"Both statements are true, but New Zealand's past wins do not explain India's 96-run victory in 2026.",yes
+"9. Who won the Sahitya Akademi Award 2025 (announced 16 March 2026) in Assamese for the novel 'Karhi Khelar Sadhu'?
+'কাঢ়ি খেলাৰ সাধু' উপন্যাসখনৰ বাবে ২০২৫ চনৰ অসমীয়া সাহিত্য অকাডেমী বঁটা (১৬ মাৰ্চ ২০২৬ত ঘোষিত) কোনে লাভ কৰে?",Sahaisuli Brahma,Dhruba Jyoti Borah,Anil Kumar Boro,Devabrat Das,D,Devabrat Das won the Sahitya Akademi Award 2025 in Assamese for his novel 'Karhi Khelar Sadhu'.,yes
+"10. Which Bodo author won the Sahitya Akademi Award 2025 for the novel 'Dwngnwi Lama Mwnse Gathwn'?
+'Dwngnwi Lama Mwnse Gathwn' উপন্যাসখনৰ বাবে কোনগৰাকী বড়ো লেখকে ২০২৫ চনৰ সাহিত্য অকাডেমী বঁটা লাভ কৰে?",Sahaisuli Brahma,Anil Kumar Boro,Dhaneswar Engti,Mangalsingh Hazowary,A,Sahaisuli Brahma won the Sahitya Akademi Award 2025 in Bodo for the novel 'Dwngnwi Lama Mwnse Gathwn'.,yes
+"11. Which of the following statements about the Sahitya Akademi Award 2025 (announced 16 March 2026) are correct?
+২০২৬ চনৰ ১৬ মাৰ্চত ঘোষিত সাহিত্য অকাডেমী বঁটা ২০২৫ সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. It was announced for 24 recognised Indian languages.
+2. It includes 8 poetry collections, 4 novels, and 6 short story collections.
+3. The Hindi award went to Mamta Kalia for the memoir 'Jeete Jee Allahabad'.",1 and 2 only,"1, 2 and 3",1 only,2 and 3 only,B,All three statements are verified from the official PIB press release dated 16 March 2026.,yes
+"12. Who won the Sahitya Akademi Award 2025 in English for the novel 'Crimson Spring'?
+'Crimson Spring' উপন্যাসখনৰ বাবে ইংৰাজী ভাষাত ২০২৫ চনৰ সাহিত্য অকাডেমী বঁটা কোনে লাভ কৰে?",Ruskin Bond,Jhumpa Lahiri,Navtej Sarna,Amitav Ghosh,C,Navtej Sarna won the Sahitya Akademi Award 2025 in English for 'Crimson Spring' (Novel). Mamta Kalia won in Hindi for 'Jeete Jee Allahabad' (Memoir).,yes
+"13. What is the cash prize component of the Sahitya Akademi Award (announced for 24 languages in March 2026)?
+সাহিত্য অকাডেমী বঁটাৰ নগদ পুৰস্কাৰৰ পৰিমাণ কিমান?","Rs 2,50,000","Rs 1,00,000","Rs 50,000","Rs 5,00,000",B,"The Sahitya Akademi Award carries an engraved copper plaque, a shawl, and a cash prize of Rs 1,00,000.",yes
+"14. Match the 98th Oscars (2026) categories with their winners:
+৯৮ সংখ্যক অস্কাৰ বঁটা (২০২৬)-ৰ শিতানসমূহক বিজয়ীৰ সৈতে মিলাওক:
+List I (Category)List II (Winner)A. Best Picture1. Michael B. JordanB. Best Actor2. Jessie BuckleyC. Best Actress3. One Battle After AnotherD. Best Director4. Paul Thomas Anderson","A-3, B-1, C-2, D-4","A-4, B-1, C-3, D-2","A-3, B-2, C-1, D-4","A-1, B-3, C-2, D-4",A,Best Picture: One Battle After Another; Best Actor: Michael B. Jordan; Best Actress: Jessie Buckley; Best Director: Paul Thomas Anderson.,yes
+"15. Which film won Best Picture at the 98th Academy Awards (Oscars 2026) held on 15 March 2026?
+২০২৬ চনৰ ১৫ মাৰ্চত অনুষ্ঠিত ৯৮ সংখ্যক অস্কাৰ বঁটা (Oscars 2026)-ত কোনখন ছবিয়ে শ্ৰেষ্ঠ ছবিৰ (Best Picture) বঁটা লাভ কৰে?",One Battle After Another,Hamnet,Marty Supreme,Sinners,A,"One Battle After Another won Best Picture and the most awards overall (6), including Best Director for Paul Thomas Anderson. (Sinners led nominations with 16.)",yes
+"16. Who won Best Actor at the 98th Academy Awards (Oscars 2026) for 'Sinners'?
+'Sinners' ছবিখনৰ বাবে ৯৮ সংখ্যক অস্কাৰ বঁটাত শ্ৰেষ্ঠ অভিনেতাৰ (Best Actor) বঁটা কোনে লাভ কৰে?",Timothee Chalamet,Leonardo DiCaprio,Ethan Hawke,Michael B. Jordan,D,Michael B. Jordan won Best Actor for 'Sinners'. Jessie Buckley won Best Actress for 'Hamnet'.,yes
+"17. Assertion (A): 'Sinners' set the pace in nominations at the 98th Academy Awards (Oscars 2026) with 16 nominations.
+Reason (R): 'Sinners' also won the most Academy Awards of the night with 6 Oscars.
+দাবী (A): ৯৮ সংখ্যক অস্কাৰ বঁটাত 'Sinners' ছবিখনে ১৬ টা মনোনয়নেৰে শীৰ্ষস্থান দখল কৰে। কাৰণ (R): 'Sinners' ছবিখনে ৬ টা অস্কাৰ জয় কৰি সৰ্বাধিক বঁটা লাভ কৰিছিল।","A is false, but R is true","A is true, but R is false","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A",B,"A is true ('Sinners' got 16 nominations), but R is false because 'One Battle After Another' won the most awards (6 Oscars).",yes
+"18. Consider the following statements about the 98th Academy Awards (Oscars 2026):
+৯৮ সংখ্যক অস্কাৰ বঁটা (Oscars 2026) সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It was hosted by Conan O'Brien at the Dolby Theatre, Los Angeles.
+2. Sean Penn won Best Supporting Actor for 'One Battle After Another'.
+3. Amy Madigan won Best Supporting Actress for 'Weapons'.","1, 2 and 3",1 and 3 only,2 and 3 only,1 and 2 only,A,All three statements are correct regarding the 98th Academy Awards (15 March 2026).,yes
+"19. Who won Best Actress at the 98th Academy Awards (Oscars 2026) for 'Hamnet'?
+'Hamnet' ছবিখনৰ বাবে ৯৮ সংখ্যক অস্কাৰ বঁটাত শ্ৰেষ্ঠ অভিনেত্ৰীৰ (Best Actress) বঁটা কোনে লাভ কৰে?",Emma Stone,Kate Hudson,Jessie Buckley,Rose Byrne,C,Jessie Buckley won Best Actress at the 98th Oscars for portraying Agnes Shakespeare in 'Hamnet'.,yes
+"20. Who won Best Director at the 98th Academy Awards (Oscars 2026)?
+৯৮ সংখ্যক অস্কাৰ বঁটাত শ্ৰেষ্ঠ পৰিচালকৰ (Best Director) বঁটা কোনে লাভ কৰে?",Paul Thomas Anderson,Ryan Coogler,Joachim Trier,Chloe Zhao,A,Paul Thomas Anderson won Best Director (plus Best Picture co-win & Best Adapted Screenplay) for 'One Battle After Another'.,yes
+"21. Match the key facts of the 2026 ICC Men's T20 World Cup Final:
+২০২৬ চনৰ ICC পুৰুষৰ T20 বিশ্বকাপ ফাইনেলৰ মূল তথ্যসমূহ মিলাওক:
+List I (Item)List II (Value)A. India's score1. 4/15 (4 overs)B. New Zealand's score2. 255/5 (20 overs)C. Jasprit Bumrah's bowling3. 159 all out (19 overs)","A-2, B-1, C-3","A-3, B-2, C-1","A-2, B-3, C-1","A-1, B-3, C-2",C,"India scored 255/5, New Zealand were bowled out for 159, and Jasprit Bumrah returned 4/15.",yes
+"22. What is the GIS-linked asset registry against which rural water schemes are validated under Jal Jeevan Mission (JJM) 2.0?
+জল জীৱন মিছন (JJM) 2.0-ৰ অধীনত গ্ৰাম্য পানী যোগান আঁচনিসমূহ কোনটো GIS-লিংকড ৰেজিষ্ট্ৰীৰ জৰিয়তে যাচাই কৰা হয়?",Bhu-Aadhaar,Jal Shakti Darpan,Sujalam Bharat,PM Gati Shakti Portal,C,"Under JJM 2.0 (March 2026), states must validate schemes against the 'Sujalam Bharat' GIS-linked Asset Registry, along with CPHEEO design compliance.",yes
+"23. Which of the following are mandatory compliance conditions under Jal Jeevan Mission 2.0 (March 2026)?
+জল জীৱন মিছন 2.0 (মাৰ্চ ২০২৬)-ৰ অধীনত তলৰ কোনবোৰ বাধ্যতামূলক চৰ্ত?
+1. Validation against the Sujalam Bharat GIS-linked Asset Registry.
+2. Certification of compliance with CPHEEO design norms.
+3. Proper financial reconciliation of expenditure incurred on schemes.",1 and 2 only,1 and 3 only,"1, 2 and 3",2 and 3 only,C,All three are mandatory compliance conditions stated in the Ministry of Jal Shakti PIB release (31 March 2026).,yes
+"24. What is the total approved outlay and extended timeline of Jal Jeevan Mission 2.0 approved in March 2026?
+২০২৬ চনৰ মাৰ্চত অনুমোদিত জল জীৱন মিছন 2.0-ৰ মুঠ ব্যয় আৰু বৰ্ধিত সময়সীমা কিমান?",Rs 8.69 Lakh cr to Dec 2028,Rs 5.50 Lakh cr to Dec 2027,Rs 6.25 Lakh cr to Mar 2029,Rs 10.00 Lakh cr to Dec 2030,A,JJM 2.0 has a total outlay of Rs 8.69 Lakh crore extended up to December 2028 with structural reforms and Jan Bhagidari.,yes
+"25. Assertion (A): The Sahitya Akademi Award 2025 winners were announced in March 2026.
+Reason (R): The award covers 24 Indian languages recognised by the Sahitya Akademi, including Assamese and Bodo.
+দাবী (A): ২০২৫ চনৰ সাহিত্য অকাডেমী বঁটাপ্ৰাপকসকলৰ নাম ২০২৬ চনৰ মাৰ্চ মাহত ঘোষণা কৰা হয়। কাৰণ (R): এই বঁটাই অসমীয়া আৰু বড়োসহ সাহিত্য অকাডেমীয়ে স্বীকৃতি দিয়া ২৪ টা ভাৰতীয় ভাষাক সামৰি লয়।","A is false, but R is true","Both A and R are true, and R is the correct explanation of A","A is true, but R is false","Both A and R are true, but R is NOT the correct explanation of A",D,"Both statements are true, though R describes the scope of the award rather than why it was announced in March 2026.",yes
+"1. On what date did polling take place for all 126 seats of the 2026 Assam Legislative Assembly election?
+২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ সকলো ১২৬ খন আসনৰ বাবে কেতিয়া ভোটগ্ৰহণ অনুষ্ঠিত হৈছিল?",22 April 2026,4 May 2026,9 April 2026,26 March 2026,C,"As per the Election Commission of India (ECI), polling for all 126 Assembly Constituencies in Assam took place in a single phase on 9 April 2026. Counting was held on 4 May 2026.",yes
+"2. What was the recorded voter turnout in the 2026 Assam Legislative Assembly election?
+২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনত মুঠ ভোটদানৰ হাৰ কিমান আছিল?",82.42%,85.96%,78.40%,88.15%,B,"Assam recorded a voter turnout of 85.96% (+3.54 percentage points compared to 2021) among 2,49,58,139 registered voters.",yes
+"3. How many seats are required for a simple majority in the 126-member Assam Legislative Assembly?
+১২৬ জনীয়া অসম বিধানসভাত সাধাৰণ সংখ্যাগৰিষ্ঠতাৰ বাবে কিমানখন আসনৰ প্ৰয়োজন?",62 seats,66 seats,64 seats,63 seats,C,"The Assam Legislative Assembly has 126 directly elected seats, so 64 seats are required for a majority.",yes
+"4. Consider the following statements about the 2026 Assam Legislative Assembly election schedule (ECI):
+২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনৰ সূচী (ECI) সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Gazette notification was issued on 16 March 2026.
+2. Polling for all 126 seats took place in a single phase on 9 April 2026.
+3. Counting of votes took place on 4 May 2026.",1 and 3 only,1 and 2 only,2 and 3 only,"1, 2 and 3",D,All three dates match the official Election Commission of India (ECI) press note for Assam 2026.,yes
+"5. Match the April 2026 RBI policy rates with their exact values:
+এপ্ৰিল ২০২৬-ৰ RBI নীতিগত হাৰসমূহক সঠিক মানৰ সৈতে মিলাওক:
+List I (Rate)List II (Value)A. Policy Repo Rate1. 5.50%B. SDF Rate2. 5.25%C. MSF Rate / Bank Rate3. 5.00%","A-2, B-3, C-1","A-3, B-1, C-2","A-1, B-2, C-3","A-2, B-1, C-3",A,"Repo Rate = 5.25%, SDF = 5.00%, MSF & Bank Rate = 5.50% (8 April 2026).",yes
+"6. Which number Legislative Assembly of Assam was elected in the April-May 2026 election?
+২০২৬ চনৰ এপ্ৰিল-মে' মাহৰ নিৰ্বাচনত অসমৰ কিমান সংখ্যক বিধানসভা গঠন কৰা হয়?",15th Assembly,14th Assembly,16th Assembly,17th Assembly,C,The 2026 election constituted the 16th Assam Legislative Assembly (term: 2026-2031).,yes
+"7. Who chaired the 60th RBI Monetary Policy Committee (MPC) meeting held from 6 to 8 April 2026?
+২০২৬ চনৰ ৬-৮ এপ্ৰিলত অনুষ্ঠিত ভাৰতীয় ৰিজাৰ্ভ বেংকৰ ৬০ সংখ্যক MPC বৈঠকত কোনে সভাপতিত্ব কৰিছিল?",Sanjay Malhotra,Shaktikanta Das,T. Rabi Sankar,Urjit Patel,A,RBI Governor Sanjay Malhotra chaired the 60th MPC meeting (6-8 April 2026).,yes
+"8. Assertion (A): The 2026 Assam Legislative Assembly election registered 2,49,58,139 voters.
+Reason (R): All 126 constituencies of Assam went to the polls together on 9 April 2026 in a single phase.
+দাবী (A): ২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনত ২,৪৯,৫৮,১৩৯ গৰাকী ভোটাৰ পঞ্জীভুক্ত আছিল। কাৰণ (R): ২০২৬ চনৰ ৯ এপ্ৰিলত অসমৰ সকলো ১২৬ টা সমষ্টিত একেটা পৰ্যায়ত ভোটগ্ৰহণ অনুষ্ঠিত হয়।","A is false, but R is true","Both A and R are true, and R is the correct explanation of A","A is true, but R is false","Both A and R are true, but R is NOT the correct explanation of A",D,"Both statements are true, though single-phase polling does not explain the total number of registered voters.",yes
+"9. At what level did the RBI MPC keep the policy repo rate in its April 2026 review?
+২০২৬ চনৰ এপ্ৰিলৰ পৰ্যালোচনাত RBI MPC-য়ে নীতিগত ৰেপ' ৰেট (Repo Rate) কিমানত অপৰিৱৰ্তিত ৰাখিছিল?",5.50%,5.25%,6.00%,5.00%,B,"The MPC voted unanimously to keep the policy repo rate unchanged at 5.25% with a neutral stance. SDF = 5.00%, MSF & Bank Rate = 5.50%.",yes
+"10. In the April 2026 RBI policy statement, what was the estimated real GDP growth for FY 2025-26 under the new GDP series (base year 2022-23)?
+এপ্ৰিল ২০২৬-ৰ RBI নীতি বিবৃতি অনুসৰি নতুন GDP শৃংখলাৰ (ভিত্তি বৰ্ষ ২০২২-২৩) অধীনত ২০২৫-২৬ বিত্তীয় বৰ্ষৰ প্ৰকৃত GDP বৃদ্ধি কিমান শতাংশ অনুমান কৰা হৈছিল?",7.2%,7.6%,6.8%,8.1%,B,Real GDP growth for 2025-26 was estimated at 7.6% (y-o-y) as per Second Advance Estimates (SAE) of the new GDP series with base year 2022-23.,yes
+"11. Which of the following statements about the April 2026 RBI Monetary Policy Committee (MPC) decision are correct?
+২০২৬ চনৰ এপ্ৰিলৰ RBI MPC সিদ্ধান্ত সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. The policy repo rate remained unchanged at 5.25%.
+2. The Standing Deposit Facility (SDF) rate remained at 5.00%.
+3. The Marginal Standing Facility (MSF) rate and Bank Rate remained at 5.50%.",1 only,2 and 3 only,"1, 2 and 3",1 and 2 only,C,All three policy rates match the official RBI Press Release dated 8 April 2026.,yes
+"12. What was the official WHO theme for World Health Day 2026 (7 April 2026)?
+বিশ্ব স্বাস্থ্য দিৱস ২০২৬ (৭ এপ্ৰিল ২০২৬)-ৰ বাবে WHO-ৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Health for All,Together for health. Stand with science.,"My Health, My Right","Healthy Beginnings, Hopeful Futures",B,The official WHO theme for World Health Day 2026 was 'Together for health. Stand with science.',yes
+"13. What was the theme for Earth Day 2026 observed on 22 April 2026?
+২০২৬ চনৰ ২২ এপ্ৰিলত উদযাপিত ধৰিত্ৰী দিৱস (Earth Day 2026)-ৰ বিষয়বস্তু কি আছিল?",Restore Our Earth,Planet vs. Plastics,Invest In Our Planet,"Our Power, Our Planet",D,"The theme for Earth Day 2026 was 'Our Power, Our Planet', highlighting collective responsibility and community climate action.",yes
+"14. Match the 2026 military exercises / initiatives with their partner country or agency:
+২০২৬ চনৰ সামৰিক অনুশীলন/পদক্ষেপসমূহক সংশ্লিষ্ট দেশ বা সংস্থাৰ সৈতে মিলাওক:
+List I (Initiative)List II (Partner / Agency)A. Exercise Dustlik 20261. CBIB. Exercise Cyclone-IV2. UzbekistanC. AI Chatbot 'Abhay'3. Egypt","A-2, B-1, C-3","A-2, B-3, C-1","A-1, B-3, C-2","A-3, B-2, C-1",B,Dustlik = Uzbekistan; Cyclone-IV = Egypt; AI chatbot 'Abhay' = CBI.,yes
+"15. Which premier Indian educational body was granted 'Deemed to Be University' status reported in April 2026?
+২০২৬ চনৰ এপ্ৰিলত ভাৰতৰ কোনটো শীৰ্ষ শৈক্ষিক প্ৰতিষ্ঠানক 'Deemed to Be University' মৰ্যাদা প্ৰদান কৰা হয়?",Kendriya Vidyalaya Sangathan,NCERT,CBSE,NCTE,B,NCERT (National Council of Educational Research and Training) was granted 'Deemed to Be University' status — a very high-yield TET/Education question.,yes
+"16. Which Indian agency launched the AI-based chatbot named 'Abhay' in April 2026?
+২০২৬ চনৰ এপ্ৰিলত ভাৰতৰ কোনটো সংস্থাই 'অভয়' (Abhay) নামৰ AI-ভিত্তিক চেটবট মুকলি কৰে?",RBI,SEBI,CBI,ISRO,C,The Central Bureau of Investigation (CBI) launched the AI-based chatbot 'Abhay'.,yes
+"17. Assertion (A): In April 2026, the RBI MPC maintained a 'neutral' monetary policy stance.
+Reason (R): A neutral stance retains flexibility to respond judiciously to incoming macroeconomic and geopolitical information.
+দাবী (A): ২০২৬ চনৰ এপ্ৰিলত RBI MPC-য়ে 'নিৰপেক্ষ' (neutral) মুদ্ৰানীতি স্থিতি বজাই ৰাখে। কাৰণ (R): নিৰপেক্ষ স্থিতিয়ে অৰ্থনৈতিক আৰু ভূ-ৰাজনৈতিক পৰিস্থিতি অনুসৰি নমনীয়ভাৱে সিদ্ধান্ত লোৱাত সহায় কৰে।","A is false, but R is true","A is true, but R is false","Both A and R are true, but R is NOT the correct explanation of A","Both A and R are true, and R is the correct explanation of A",D,"Both A and R are true, and R directly matches the RBI's rationale in its 8 April 2026 MPC statement.",yes
+"18. Which of the following political parties were part of the ruling NDA alliance in the 2026 Assam Assembly election?
+২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনত শাসকীয় NDA মিত্ৰজোঁটত তলৰ কোনবোৰ দল আছিল?
+1. Bharatiya Janata Party (BJP)
+2. Asom Gana Parishad (AGP)
+3. Bodoland People's Front (BPF)",2 and 3 only,"1, 2 and 3",1 and 2 only,1 and 3 only,B,"BJP (82), AGP (10), and BPF (10) formed the winning NDA alliance (102 seats total) in the 2026 Assam election. UPPL had left NDA in March 2026 over seat-sharing.",yes
+"19. Exercise Dustlik 2026 is a joint military exercise between India and which country?
+'Exercise Dustlik 2026' ভাৰত আৰু কোনখন দেশৰ মাজত অনুষ্ঠিত যৌথ সামৰিক অনুশীলন?",Kyrgyzstan,Egypt,Kazakhstan,Uzbekistan,D,Exercise Dustlik is the joint military drill between India and Uzbekistan. (Exercise Cyclone-IV is India-Egypt.),yes
+"20. Exercise Cyclone-IV is a joint special forces exercise between India and which country?
+'Exercise Cyclone-IV' ভাৰত আৰু কোনখন দেশৰ মাজত অনুষ্ঠিত যৌথ বিশেষ বাহিনীৰ অনুশীলন?",UAE,Egypt,Oman,Saudi Arabia,B,Exercise Cyclone-IV is a joint special forces exercise between India and Egypt.,yes
+"21. Match the April 2026 events with their official dates:
+এপ্ৰিল ২০২৬-ৰ ঘটনাৱলীক চৰকাৰী তাৰিখৰ সৈতে মিলাওক:
+List I (Event)List II (Date)A. World Health Day 20261. 22 April 2026B. Assam Assembly Polling 20262. 7 April 2026C. Earth Day 20263. 9 April 2026","A-2, B-1, C-3","A-2, B-3, C-1","A-3, B-1, C-2","A-1, B-2, C-3",B,World Health Day = 7 April; Assam Assembly Polling = 9 April; Earth Day = 22 April.,yes
+"22. Which major Indian tax legislation came into effect starting 1 April 2026?
+২০২৬ চনৰ ১ এপ্ৰিলৰ পৰা ভাৰতৰ কোনখন প্ৰধান কৰ আইন কাৰ্যকৰী হয়?","New Income Tax Act, 2025",Wealth Tax Revival Act,GST 2.0 Act,"Direct Taxes Code, 2024",A,"As announced in Union Budget 2026-27, the New Income Tax Act, 2025 came into effect from April 2026.",yes
+"23. Consider the following statements about important April 2026 observances:
+এপ্ৰিল ২০২৬-ৰ গুৰুত্বপূৰ্ণ দিৱসসমূহৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. World Health Day is observed on 7 April every year.
+2. Earth Day is observed on 22 April every year.
+3. Earth Day 2026 carried the theme 'Together for health. Stand with science.'",2 and 3 only,1 and 3 only,1 and 2 only,"1, 2 and 3",C,"Statements 1 and 2 are correct. Statement 3 is incorrect because 'Together for health. Stand with science.' was the theme of World Health Day 2026; Earth Day 2026 was 'Our Power, Our Planet'.",yes
+"24. What does 'E20 petrol' refer to in India's nationwide rollout?
+ভাৰতত দেশজুৰি আৰম্ভ হোৱা 'E20 পেট্ৰ'ল'-এ কি সূচায়?",20% emission reduction limit,20% ethanol blended with petrol,20% electric hybrid fuel,Euro-20 fuel standard,B,E20 petrol refers to petrol blended with 20% ethanol to reduce fossil fuel imports and emissions.,yes
+"25. Assertion (A): UPPL contested the 2026 Assam Assembly election outside the NDA alliance.
+Reason (R): UPPL exited the NDA on 17 March 2026 due to seat-sharing disputes, while BJP finalised a BTR pact with BPF.
+দাবী (A): ২০২৬ চনৰ অসম বিধানসভা নিৰ্বাচনত UPPL-এ NDA মিত্ৰজোঁটৰ বাহিৰত প্ৰতিদ্বন্দ্বিতা কৰে। কাৰণ (R): আসন ভগাবগিৰ মতানৈক্যৰ বাবে ২০২৬ চনৰ ১৭ মাৰ্চত UPPL-এ NDA ত্যাগ কৰে আৰু BJP-য়ে BPF-ৰ সৈতে চুক্তি কৰে।","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R directly explains why UPPL contested separately from the NDA in 2026.",yes
+"1. How many seats did the ruling NDA alliance win in the 2026 Assam Legislative Assembly election (counting held on 4 May 2026)?
+২০২৬ চনৰ ৪ মে'ত গণনা হোৱা অসম বিধানসভা নিৰ্বাচনত শাসকীয় NDA মিত্ৰজোঁটে মুঠ কেইখন আসন লাভ কৰে?",96 seats,108 seats,102 seats,82 seats,C,"NDA won a landslide 102 of 126 seats in Assam: BJP (82), AGP (10), and BPF (10). Opposition won 24 seats.",yes
+"2. How many seats did the Bharatiya Janata Party (BJP) alone win in the 16th Assam Legislative Assembly (2026)?
+২০২৬ চনৰ ১৬ সংখ্যক অসম বিধানসভাত ভাৰতীয় জনতা পাৰ্টীয়ে (BJP) অকলে কেইখন আসন লাভ কৰে?",90 seats,74 seats,60 seats,82 seats,D,BJP won 82 seats (up from 60 in 2021). INC won 19 seats — its lowest-ever tally in Assam.,yes
+"3. Who was elected Speaker of the 16th Assam Legislative Assembly in May 2026?
+২০২৬ চনৰ মে' মাহত ১৬ সংখ্যক অসম বিধানসভাৰ অধ্যক্ষ (Speaker) হিচাপে কাক নিৰ্বাচিত কৰা হয়?",Himanta Biswa Sarma,Biswajit Daimary,Pijush Hazarika,Ranjeet Kumar Dass,D,Ranjeet Kumar Dass (BJP) assumed office as Speaker of the 16th Assam Legislative Assembly on 21 May 2026.,yes
+"4. Consider the following party-wise seat tally of the 16th Assam Legislative Assembly (2026):
+২০২৬ চনৰ ১৬ সংখ্যক অসম বিধানসভাৰ দলভিত্তিক আসন সংখ্যাৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. BJP: 82 seats, AGP: 10 seats, BPF: 10 seats.
+2. INC: 19 seats — the lowest tally ever won by INC in Assam.
+3. AIUDF: 2 seats, Raijor Dal: 2 seats, AITC: 1 seat.",1 and 3 only,2 and 3 only,"1, 2 and 3",1 and 2 only,C,All three statements add up to 126 seats (NDA 102 + Opposition 24) and match the verified 2026 Assam Assembly composition.,yes
+"5. Match the 16th Assam Legislative Assembly (2026) office bearers with their positions:
+১৬ সংখ্যক অসম বিধানসভা (২০২৬)-ৰ পদাধিকাৰীসকলক পদবীৰ সৈতে মিলাওক:
+List I (Leader)List II (Office)A. Ranjeet Kumar Dass1. Leader of the OppositionB. Wazed Ali Choudhury2. Deputy Leader of the OppositionC. Joy Prakash Das3. Speaker","A-3, B-2, C-1","A-1, B-3, C-2","A-3, B-1, C-2","A-2, B-1, C-3",C,"Ranjeet Kumar Dass (Speaker), Wazed Ali Choudhury (Leader of Opposition), Joy Prakash Das (Deputy Leader of Opposition).",yes
+"6. Who became the Leader of the Opposition in the 16th Assam Legislative Assembly on 27 May 2026?
+২০২৬ চনৰ ২৭ মে'ত ১৬ সংখ্যক অসম বিধানসভাৰ বিৰোধী দলপতি হিচাপে কোনে দায়িত্ব গ্ৰহণ কৰে?",Lurinjyoti Gogoi,Wazed Ali Choudhury,Joy Prakash Das,Debabrata Saikia,B,Wazed Ali Choudhury (INC) became Leader of the Opposition and Joy Prakash Das (INC) became Deputy Leader of the Opposition on 27 May 2026.,yes
+"7. Which novel won the International Booker Prize 2026 announced on 19 May 2026?
+২০২৬ চনৰ ১৯ মে'ত ঘোষিত আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা ২০২৬ কোনখন উপন্যাসে লাভ কৰে?",Taiwan Travelogue,On Earth As It Is Beneath,Heart Lamp,The Nights Are Quiet in Tehran,A,"'Taiwan Travelogue' by Yang Shuang-zi, translated from Mandarin Chinese by Lin King, won the International Booker Prize 2026.",yes
+"8. Assertion (A): Royal Challengers Bengaluru (RCB) joined CSK and MI in an elite IPL club in May 2026.
+Reason (R): By winning IPL 2026 after IPL 2025, RCB became the third team to successfully defend an IPL title.
+দাবী (A): ২০২৬ চনৰ মে' মাহত RCB-য়ে CSK আৰু MI-ৰ সৈতে এক বিশেষ IPL তালিকাত অন্তৰ্ভুক্ত হয়। কাৰণ (R): ২০২৫-ৰ পিছত ২০২৬-ৰ IPL জয় কৰি RCB-য়ে ক্ৰমাগত দুবাৰ খিতাপ ৰক্ষা কৰা তৃতীয়টো দল হিচাপে পৰিগণিত হয়।","A is false, but R is true","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false",B,"Both A and R are true, and R directly explains RCB's back-to-back title defence alongside CSK and MI.",yes
+"9. Who translated the 2026 International Booker Prize-winning novel 'Taiwan Travelogue' into English?
+২০২৬ চনৰ আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা বিজয়ী 'Taiwan Travelogue' উপন্যাসখন ইংৰাজীলৈ কোনে অনুবাদ কৰিছিল?",Lin King,Daisy Rockwell,Padma Viswanathan,Deepa Bhasthi,A,"Lin King translated 'Taiwan Travelogue' from Mandarin Chinese, sharing the £50,000 prize equally with author Yang Shuang-zi.",yes
+"10. 'Taiwan Travelogue' became the FIRST book originally written in which language to win the International Booker Prize?
+'Taiwan Travelogue' মূলতঃ কোনটো ভাষাত ৰচিত প্ৰথমখন গ্ৰন্থ যিয়ে আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা লাভ কৰিলে?",Korean,Mandarin Chinese,Kannada,Japanese,B,'Taiwan Travelogue' is the first book originally written in Mandarin Chinese to win the International Booker Prize. (2025 winner 'Heart Lamp' was the first Kannada nomination.),yes
+"11. Which of the following statements about the International Booker Prize 2026 are correct?
+আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা ২০২৬ সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. It is worth £50,000, split equally between the author and translator.
+2. It was published by And Other Stories — the same press that published 2025 winner 'Heart Lamp'.
+3. Natasha Brown served as Chair of the 2026 judges.",1 only,2 and 3 only,"1, 2 and 3",1 and 2 only,C,All three statements are correct as per the official Booker Prize Foundation announcement (19 May 2026).,yes
+"12. Which team won the IPL 2026 title (19th edition) by defeating Gujarat Titans by 5 wickets on 31 May 2026?
+২০২৬ চনৰ ৩১ মে'ত গুজৰাট টাইটানছক ৫ উইকেটত পৰাস্ত কৰি IPL ২০২৬ খিতাপ কোনটো দলে জয় কৰে?",Chennai Super Kings,Mumbai Indians,Punjab Kings,Royal Challengers Bengaluru,D,Royal Challengers Bengaluru (RCB) defeated Gujarat Titans (GT) by 5 wickets to defend their title — becoming the 3rd team after CSK and MI to win back-to-back IPL titles.,yes
+"13. Who won the Player of the Match award in the IPL 2026 final (75* off 42 balls)?
+IPL ২০২৬ ফাইনেলত 'Player of the Match' বঁটা (৪২ বলত ৭৫*) কোনে লাভ কৰে?",Bhuvneshwar Kumar,Virat Kohli,Rajat Patidar,Kagiso Rabada,B,Virat Kohli scored 75* off 42 balls to win Player of the Match in the IPL 2026 final.,yes
+"14. Match the IPL 2026 awards with their winners:
+IPL ২০২৬-ৰ বঁটাসমূহক বিজয়ীৰ সৈতে মিলাওক:
+List I (Award)List II (Winner)A. Orange Cap (776 runs)1. Punjab KingsB. Purple Cap (29 wkts)2. Vaibhav SooryavanshiC. Fairplay Award3. Kagiso RabadaD. Most Dot Balls (172)4. Mohammed Siraj","A-3, B-2, C-4, D-1","A-2, B-3, C-1, D-4","A-2, B-1, C-3, D-4","A-1, B-3, C-2, D-4",B,Orange Cap: Vaibhav Sooryavanshi; Purple Cap: Kagiso Rabada; Fairplay: Punjab Kings; Most Dot Balls: Mohammed Siraj.,yes
+"15. Who won the Orange Cap (776 runs) in IPL 2026?
+IPL ২০২৬-ত ৭৭৬ ৰান সংগ্ৰহ কৰি অৰেঞ্জ কেপ (Orange Cap) কোনে লাভ কৰে?",Vaibhav Sooryavanshi,Virat Kohli,Shubman Gill,Sai Sudharsan,A,"Vaibhav Sooryavanshi (Rajasthan Royals) won the Orange Cap (776 runs), plus Emerging Player, Most Sixes (72), Best Strike Rate (237.30), and MVP (436.5 pts).",yes
+"16. Who won the Purple Cap (29 wickets) in IPL 2026?
+IPL ২০২৬-ত ২৯ টা উইকেট দখল কৰি পাৰ্পল কেপ (Purple Cap) কোনে লাভ কৰে?",Kagiso Rabada,Prasidh Krishna,Mohammed Siraj,Jasprit Bumrah,A,Kagiso Rabada (Gujarat Titans) bagged the Purple Cap in IPL 2026 with 29 wickets.,yes
+"17. Assertion (A): The International Booker Prize 2026 is jointly awarded to both author and translator.
+Reason (R): The prize honours the best fiction translated into English and published in the UK and Ireland, splitting £50,000 equally.
+দাবী (A): আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা ২০২৬ লেখক আৰু অনুবাদক উভয়কে যৌথভাৱে প্ৰদান কৰা হয়। কাৰণ (R): এই বঁটাই ইংৰাজীলৈ অনূদিত শ্ৰেষ্ঠ কল্পকাহিনীক সন্মান জনায় আৰু £50,000 পুৰস্কাৰ সমানে ভাগ কৰা হয়।","A is false, but R is true","A is true, but R is false","Both A and R are true, but R is NOT the correct explanation of A","Both A and R are true, and R is the correct explanation of A",D,"Both A and R are true, and R directly explains the joint author-translator award format.",yes
+"18. Consider the following IPL 2026 season award winners:
+IPL ২০২৬ বৰ্ষৰ বঁটাপ্ৰাপকসকলৰ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Vaibhav Sooryavanshi won Orange Cap, Emerging Player, MVP, and Most Sixes (72).
+2. Sai Sudharsan hit the Most Fours of the Season (75).
+3. Mumbai Indians won the Fairplay Award in IPL 2026.",1 and 3 only,1 and 2 only,"1, 2 and 3",2 and 3 only,B,Statements 1 and 2 are correct. Statement 3 is incorrect because Punjab Kings won the IPL 2026 Fairplay Award.,yes
+"19. Which stadium won the 'Best Pitch and Ground of the Season' award in IPL 2026?
+IPL ২০২৬-ত কোনখন ষ্টেডিয়ামে 'Best Pitch and Ground of the Season' বঁটা লাভ কৰে?",Narendra Modi Stadium,M. Chinnaswamy Stadium,"Eden Gardens, Kolkata",Wankhede Stadium,C,"Eden Gardens, Kolkata won Best Pitch and Ground of the Season (Rs 50 lakh). Punjab Kings won the Fairplay Award.",yes
+"20. Which film won the Palme d'Or at the 79th Cannes Film Festival held in May 2026?
+২০২৬ চনৰ মে' মাহত অনুষ্ঠিত ৭৯ সংখ্যক কান চলচ্চিত্ৰ মহোৎসৱত কোনখন ছবিয়ে 'পাম ডি'অৰ' (Palme d'Or) বঁটা লাভ কৰে?",Fatherland,The Electric Kiss,Minotaur,Fjord,D,Romanian filmmaker Cristian Mungiu won his second Palme d'Or for the drama film 'Fjord'.,yes
+"21. Match the International Booker Prize winners with their books and original languages:
+আন্তঃৰাষ্ট্ৰীয় বুকাৰ বঁটা বিজয়ীসকলক গ্ৰন্থ আৰু মূল ভাষাৰ সৈতে মিলাওক:
+List I (Year)List II (Book / Language)A. 2022 (Geetanjali Shree)1. Taiwan Travelogue (Mandarin Chinese)B. 2025 (Banu Mushtaq)2. Tomb of Sand (Hindi)C. 2026 (Yang Shuang-zi)3. Heart Lamp (Kannada)","A-2, B-1, C-3","A-3, B-2, C-1","A-1, B-3, C-2","A-2, B-3, C-1",D,2022: Tomb of Sand (Hindi); 2025: Heart Lamp (Kannada); 2026: Taiwan Travelogue (Mandarin Chinese).,yes
+"22. Who served as Jury President for the main competition at the 79th Cannes Film Festival (May 2026)?
+৭৯ সংখ্যক কান চলচ্চিত্ৰ মহোৎসৱত (মে' ২০২৬) মূল প্ৰতিযোগিতাৰ জুৰী সভাপতি কোন আছিল?",Greta Gerwig,Cristian Mungiu,Bong Joon-ho,Park Chan-wook,D,South Korean filmmaker Park Chan-wook served as Jury President for the main competition at Cannes 2026 (12-23 May 2026).,yes
+"23. Which of the following facts about the 79th Cannes Film Festival (2026) are correct?
+৭৯ সংখ্যক কান চলচ্চিত্ৰ মহোৎসৱ (২০২৬) সন্দৰ্ভত তলৰ কোনবোৰ তথ্য শুদ্ধ?
+1. Held from 12 to 23 May 2026 in Cannes, France.
+2. Opening film was 'The Electric Kiss'.
+3. Cristian Mungiu won the Palme d'Or for 'Fjord'.",1 and 2 only,2 and 3 only,1 and 3 only,"1, 2 and 3",D,All three statements are correct regarding Cannes 2026.,yes
+"24. Which director's film 'Minotaur' won the Grand Prix at Cannes 2026?
+কান ২০২৬-ত 'Minotaur' ছবিৰ বাবে গ্ৰেণ্ড প্ৰিক্স (Grand Prix) বঁটা কোনে লাভ কৰে?",Asghar Farhadi,Pedro Almodovar,Andrey Zvyagintsev,Ryusuke Hamaguchi,C,Andrey Zvyagintsev's 'Minotaur' claimed the Grand Prix at the 79th Cannes Film Festival.,yes
+"25. Assertion (A): The Assam Legislative Assembly today is a unicameral legislature with 126 members.
+Reason (R): The Assam Legislative Council (Upper House) was abolished after Indian independence in 1952.
+দাবী (A): বৰ্তমান অসম বিধানসভা ১২৬ জনীয়া এখন একক-সদনীয় (unicameral) বিধানসভা। কাৰণ (R): স্বাধীনতাৰ পিছত ১৯৫২ চনত অসম বিধান পৰিষদ (উচ্চ সদন) বিলুপ্ত কৰা হৈছিল।","Both A and R are true, but R is NOT the correct explanation of A","Both A and R are true, and R is the correct explanation of A","A is false, but R is true","A is true, but R is false",B,"Both A and R are true, and R explains why Assam has a unicameral Assembly (great static-GK link to May 2026 election results!).",yes
+"1. Which country hosted the global commemoration of World Environment Day 2026 on 5 June 2026?
+২০২৬ চনৰ ৫ জুনত বিশ্ব পৰিৱেশ দিৱস ২০২৬-ৰ গোলকীয় অনুষ্ঠান কোনখন দেশে আয়োজন কৰিছিল?",India,Brazil,South Korea,Azerbaijan,D,"The Republic of Azerbaijan hosted World Environment Day 2026 in Baku, focusing on climate action under the national campaign 'Inspired by Nature. For Climate. For Our Future.'",yes
+"2. Which city hosted the global World Environment Day 2026 celebration on 5 June 2026?
+২০২৬ চনৰ ৫ জুনত বিশ্ব পৰিৱেশ দিৱস ২০২৬-ৰ গোলকীয় অনুষ্ঠান কোনখন চহৰত অনুষ্ঠিত হৈছিল?",Baku,Paris,Evian,Belem,A,"Baku, the capital of Azerbaijan, hosted World Environment Day 2026 (building on its COP29 legacy).",yes
+"3. What was the official theme of the 12th International Day of Yoga (IDY) celebrated on 21 June 2026?
+২০২৬ চনৰ ২১ জুনত উদযাপিত ১২ সংখ্যক আন্তঃৰাষ্ট্ৰীয় যোগ দিৱসৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Yoga for Healthy Ageing,Yoga for Vasudhaiva Kutumbakam,Yoga for Self and Society,"Yoga for One Earth, One Health",A,"The official theme for the 12th International Day of Yoga (21 June 2026) was 'Yoga for Healthy Ageing', aligning with the WHO Decade of Healthy Ageing (2021-2030).",yes
+"4. Consider the following statements about World Environment Day 2026 (5 June):
+বিশ্ব পৰিৱেশ দিৱস ২০২৬ (৫ জুন) সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It was hosted by the Republic of Azerbaijan in Baku.
+2. Its global focus was Climate Action.
+3. Azerbaijan previously hosted COP29, advancing climate finance and carbon markets.","1, 2 and 3",2 and 3 only,1 and 2 only,1 and 3 only,A,All three statements are verified from the official UNEP World Environment Day 2026 portal.,yes
+"5. Match the 2026 French Open categories with their champions:
+২০২৬ চনৰ ফ্ৰেন্স অ'পেনৰ শাখাসমূহক বিজয়ীসকলৰ সৈতে মিলাওক:
+List I (Category)List II (Champion)A. Men's Singles1. Katerina Siniakova / Taylor TownsendB. Women's Singles2. Alexander ZverevC. Women's Doubles3. Mirra AndreevaD. Mixed Doubles4. Sara Errani / Andrea Vavassori","A-3, B-2, C-4, D-1","A-2, B-1, C-3, D-4","A-1, B-3, C-2, D-4","A-2, B-3, C-1, D-4",D,Men's Singles: Zverev; Women's Singles: Andreeva; Women's Doubles: Siniakova/Townsend; Mixed Doubles: Errani/Vavassori.,yes
+"6. Which edition of the International Day of Yoga was celebrated on 21 June 2026?
+২০২৬ চনৰ ২১ জুনত কিমান সংখ্যক আন্তঃৰাষ্ট্ৰীয় যোগ দিৱস উদযাপন কৰা হৈছিল?",11th,13th,10th,12th,D,21 June 2026 marked the 12th International Day of Yoga (since the first celebration in 2015).,yes
+"7. Which flagship portal of the Ministry of Ayush crossed 6 lakh organization registrations for IDY 2026?
+আয়ুষ মন্ত্ৰালয়ৰ কোনটো পৰ্টেলে ২০২৬ চনৰ আন্তঃৰাষ্ট্ৰীয় যোগ দিৱসৰ বাবে ৬ লাখৰো অধিক সংগঠনৰ পঞ্জীয়ন লাভ কৰিছিল?",Yoga Bharat Portal,Ayush Wellness Hub,CYP Connect,Yoga Sangam Portal,D,The Ministry of Ayush's Yoga Sangam Portal crossed over 6 lakh organization registrations for synchronized Common Yoga Protocol (CYP) sessions on 21 June 2026.,yes
+"8. Assertion (A): Alexander Zverev's 2026 French Open victory ended an 89-year wait for Germany.
+Reason (R): He became the first German man to win the French Open singles title since 1937.
+দাবী (A): আলেকজেণ্ডাৰ জ্ভেৰেভৰ ২০২৬ ফ্ৰেন্স অ'পেন জয়ে জাৰ্মানীৰ ৮৯ বছৰীয়া অপেক্ষাৰ অৱসান ঘটায়। কাৰণ (R): ১৯৩৭ চনৰ পিছত ফ্ৰেন্স অ'পেন একক খিতাপ জয় কৰা তেওঁ প্ৰথমজন জাৰ্মান পুৰুষ খেলুৱৈ।","A is false, but R is true","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","Both A and R are true, and R is the correct explanation of A",D,"Both A and R are true, and 2026 - 1937 = 89 years, directly explaining the milestone.",yes
+"9. Who won the Men's Singles title at the 2026 French Open (Roland-Garros) on 7 June 2026?
+২০২৬ চনৰ ৭ জুনত অনুষ্ঠিত ফ্ৰেন্স অ'পেন (Roland-Garros) পুৰুষৰ একক খিতাপ কোনে লাভ কৰিছিল?",Carlos Alcaraz,Alexander Zverev,Jannik Sinner,Flavio Cobolli,B,Alexander Zverev (Germany) defeated Flavio Cobolli (Italy) in 5 sets to win his first Grand Slam title and become the first German man to win Roland-Garros since 1937.,yes
+"10. Who won the Women's Singles title at the 2026 French Open by defeating qualifier Maja Chwalinska?
+মাজা চ্বালিনস্কাক পৰাস্ত কৰি ২০২৬ চনৰ ফ্ৰেন্স অ'পেন মহিলাৰ একক খিতাপ কোনে জয় কৰে?",Mirra Andreeva,Iga Swiatek,Coco Gauff,Elena Rybakina,A,"19-year-old Mirra Andreeva (Russia) defeated Polish qualifier Maja Chwalinska (6-3, 6-2) to claim her maiden Grand Slam title — youngest Paris women's champion since Monica Seles (1992).",yes
+"11. Which of the following statements about the 2026 French Open are correct?
+২০২৬ চনৰ ফ্ৰেন্স অ'পেন সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. Both Men's Singles (Alexander Zverev) and Women's Singles (Mirra Andreeva) winners claimed their maiden Grand Slam titles.
+2. Marcel Granollers and Horacio Zeballos defended their Men's Doubles crown.
+3. It was played on grass courts in Paris.","1, 2 and 3",2 and 3 only,1 and 2 only,1 and 3 only,C,Statements 1 and 2 are correct. Statement 3 is incorrect because the French Open (Roland-Garros) is played on CLAY courts.,yes
+"12. Which edition of the French Open was played at Roland-Garros, Paris in May-June 2026?
+২০২৬ চনৰ মে'-জুনত পেৰিছৰ ৰ'লেণ্ড-গেৰ'ছত ফ্ৰেন্স অ'পেনৰ কিমান সংখ্যক সংস্কৰণ অনুষ্ঠিত হৈছিল?",124th,120th,130th,125th,D,The 2026 French Open was the 125th edition of Roland-Garros (played on clay courts).,yes
+"13. Which city hosted the G7 Summit 2026 held from 15 to 17 June 2026?
+২০২৬ চনৰ ১৫-১৭ জুনত অনুষ্ঠিত জি-৭ (G7) সন্মিলন কোনখন চহৰত অনুষ্ঠিত হৈছিল?","Hiroshima, Japan","Evian, France","Kananaskis, Canada","Apulia, Italy",B,"France held the 2026 G7 Presidency and hosted the G7 Summit in Evian, France (Canada chaired the G7 in 2025).",yes
+"14. Match the major June 2026 global events with their host city / country:
+জুন ২০২৬-ৰ প্ৰধান গোলকীয় অনুষ্ঠানসমূহক আয়োজক চহৰ/দেশৰ সৈতে মিলাওক:
+List I (Event)List II (Host)A. World Environment Day 20261. Evian, FranceB. 125th French Open 20262. Baku, AzerbaijanC. G7 Summit 20263. Paris, France","A-2, B-1, C-3","A-1, B-2, C-3","A-3, B-1, C-2","A-2, B-3, C-1",D,"World Environment Day = Baku, Azerbaijan; French Open = Paris, France; G7 Summit = Evian, France.",yes
+"15. Which country held the G7 Presidency immediately before France (in 2025)?
+ফ্ৰান্সৰ ঠিক আগতে (২০২৫ চনত) কোনখন দেশে জি-৭ (G7)-ৰ সভাপতিত্ব কৰিছিল?",Japan,Italy,Germany,Canada,D,Canada chaired the G7 in 2025 before France took over the 2026 G7 Presidency.,yes
+"16. Which pair won the Mixed Doubles title at the 2026 French Open?
+২০২৬ চনৰ ফ্ৰেন্স অ'পেনত মিক্সড ডাবলছ (Mixed Doubles) খিতাপ কোন যুটীয়ে জয় কৰে?",Marcel Granollers / Horacio Zeballos,Katerina Siniakova / Taylor Townsend,Olivia Gadecki / John Peers,Sara Errani / Andrea Vavassori,D,Italian duo Sara Errani / Andrea Vavassori won the 2026 French Open Mixed Doubles title.,yes
+"17. Assertion (A): In the 2026 French Open, no former Grand Slam champion reached the men's or women's semi-finals.
+Reason (R): Top stars including Carlos Alcaraz (withdrew), Jannik Sinner, Novak Djokovic, Iga Swiatek, and Aryna Sabalenka exited before the semi-finals.
+দাবী (A): ২০২৬ চনৰ ফ্ৰেন্স অ'পেনত কোনো পূৰ্বৰ গ্ৰেণ্ড শ্লেম চেম্পিয়নে পুৰুষ বা মহিলাৰ ছেমিফাইনেলত প্ৰৱেশ কৰা নাছিল। কাৰণ (R): আলকাৰাজ, ছিনাৰ, জ'ক'ভিচ, চুইয়াটেক আৰু ছাবালেংকাৰ দৰে শীৰ্ষ তাৰকাসকল ছেমিফাইনেলৰ পূৰ্বেই বাহিৰ হৈছিল।","Both A and R are true, and R is the correct explanation of A","A is false, but R is true","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false",A,Both A and R are true — the first time at a major since the 1977 French Open that no former Grand Slam winner reached either singles semi-final.,yes
+"18. Which of the following countries are members of the Group of 7 (G7) that met in Evian, France in June 2026?
+২০২৬ চনৰ জুনত ফ্ৰান্সৰ ইভিয়ানত বৈঠকত মিলিত হোৱা জি-৭ (G7) গোটৰ সদস্য দেশবোৰৰ ভিতৰত তলৰ কোনবোৰ অন্তৰ্ভুক্ত?
+1. Canada, France, Germany, Italy
+2. Japan, United Kingdom, United States
+3. India and Brazil are permanent G7 member states.",2 and 3 only,1 and 3 only,1 and 2 only,"1, 2 and 3",C,Statements 1 and 2 list all 7 G7 members. India and Brazil are NOT permanent G7 member states.,yes
+"19. Under its Paris Agreement commitment highlighted on World Environment Day 2026, Azerbaijan aims to cut emissions by 40% by which year (from 1990 levels)?
+বিশ্ব পৰিৱেশ দিৱস ২০২৬-ত উল্লেখ কৰা পেৰিছ চুক্তিৰ প্ৰতিশ্ৰুতি অনুসৰি আজাৰবাইজানে কোন চনৰ ভিতৰত ৪০% নিৰ্গমন হ্ৰাস কৰাৰ লক্ষ্য লৈছে?",2035,2030,2050,2040,A,Azerbaijan committed to reducing emissions by 40% by 2035 (from 1990 levels) and increasing renewable energy share to 30% by 2030.,yes
+"20. Who was the Men's Singles runner-up at the 2026 French Open?
+২০২৬ চনৰ ফ্ৰেন্স অ'পেনত পুৰুষৰ একক শাখাৰ ৰানাৰ্ছ-আপ (Runner-up) কোন আছিল?",Jannik Sinner,Jakub Mensik,Flavio Cobolli,Novak Djokovic,C,Flavio Cobolli (Italy) finished runner-up after a five-set final against Alexander Zverev.,yes
+"21. Match the 2026 Global Days with their dates and themes:
+২০২৬ চনৰ গোলকীয় দিৱসসমূহক তাৰিখ আৰু বিষয়বস্তুৰ সৈতে মিলাওক:
+List I (Day)List II (Date & Focus)A. World Health Day1. 21 June — Yoga for Healthy AgeingB. World Environment Day2. 7 April — Together for health. Stand with science.C. International Day of Yoga3. 5 June — Climate Action (Baku)","A-3, B-2, C-1","A-2, B-3, C-1","A-2, B-1, C-3","A-1, B-3, C-2",B,"World Health Day (7 Apr), World Environment Day (5 Jun), International Day of Yoga (21 Jun).",yes
+"22. Why did defending champion Carlos Alcaraz miss the 2026 French Open?
+ডিফেণ্ডিং চেম্পিয়ন কাৰ্লোছ আলকাৰাজে কিয় ২০২৬ চনৰ ফ্ৰেন্স অ'পেনত অংশগ্ৰহণ কৰা নাছিল?",Right wrist injury,Back surgery,Suspension,Ankle fracture,A,"Two-time defending champion Carlos Alcaraz (2024, 2025) withdrew on 24 April 2026 due to a right wrist injury.",yes
+"23. Consider the following statements about International Day of Yoga (IDY) 2026:
+আন্তঃৰাষ্ট্ৰীয় যোগ দিৱস (IDY) ২০২৬ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Celebrated on 21 June 2026 as the 12th edition.
+2. Official theme: 'Yoga for Healthy Ageing'.
+3. Over 6 lakh organizations registered on the Yoga Sangam Portal.","1, 2 and 3",1 only,2 and 3 only,1 and 2 only,A,All three statements are verified from PIB and Ministry of Ayush releases for IDY 2026.,yes
+"24. The 2026 International Day of Yoga theme aligns with which WHO decade initiative?
+২০২৬ চনৰ আন্তঃৰাষ্ট্ৰীয় যোগ দিৱসৰ বিষয়বস্তু WHO-ৰ কোনটো দশকজোৰা উদ্যোগৰ সৈতে সংগতিপূৰ্ণ?",Decade of Ocean Science,Decade for Road Safety,Decade of Healthy Ageing (2021-2030),Decade of Action on Nutrition,C,IDY 2026 ('Yoga for Healthy Ageing') aligns with the WHO Decade of Healthy Ageing (2021-2030).,yes
+"25. Assertion (A): Azerbaijan hosted World Environment Day 2026 in Baku.
+Reason (R): Azerbaijan has pledged to increase renewable energy to 30% by 2030 and cut emissions by 40% by 2035.
+দাবী (A): আজাৰবাইজানে বাকুত বিশ্ব পৰিৱেশ দিৱস ২০২৬ আয়োজন কৰিছিল। কাৰণ (R): আজাৰবাইজানে ২০৩০ চনৰ ভিতৰত নবীকৰণযোগ্য শক্তি ৩০% লৈ বৃদ্ধি আৰু ২০৩৫ চনৰ ভিতৰত নিৰ্গমন ৪০% হ্ৰাস কৰাৰ প্ৰতিশ্ৰুতি দিছে।","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true","Both A and R are true, and R is the correct explanation of A",A,"Both statements are true, though Azerbaijan's climate pledges reflect its broader policy rather than uniquely explaining why UNEP selected Baku to host.",yes
+"Which country won the 2026 FIFA World Cup final on 19 July 2026 at MetLife Stadium?
+২০২৬ চনৰ ১৯ জুলাইত মেটলাইফ ষ্টেডিয়ামত অনুষ্ঠিত ফিফা বিশ্বকাপ ২০২৬-ৰ ফাইনেলত কোনখন দেশে জয় লাভ কৰে?",Spain,France,Argentina,England,A,Spain defeated defending champion Argentina 1-0 after extra time (substitute Ferran Torres scored in the 106th minute) to win their second men's FIFA World Cup title.,yes
+"Who scored the winning goal for Spain in the 106th minute of the 2026 FIFA World Cup final?
+ফিফা বিশ্বকাপ ২০২৬-ৰ ফাইনেলৰ ১০৬ মিনিটত স্পেইনৰ হৈ বিজয়ী গ'ল কোনে দিছিল?",Mikel Oyarzabal,Ferran Torres,Pau Cubarsi,Rodri,B,Substitute Ferran Torres scored the decisive goal in the 106th minute of extra time and was named Man of the Match.,yes
+"Consider the following statements regarding the 2026 FIFA World Cup:
+ফিফা বিশ্বকাপ ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It was the first FIFA World Cup to feature 48 teams and be hosted by three countries (Canada, Mexico, USA).
+2. Spain became the first country to simultaneously hold both the men's and women's FIFA World Cup titles.
+3. The tournament final was played at Estadio Banorte in Mexico City.",1 and 2 only,2 and 3 only,"1, 2 and 3",1 and 3 only,A,"Statements 1 and 2 are correct. Statement 3 is incorrect: the final was held at MetLife Stadium in East Rutherford, New Jersey (USA).",yes
+"Who won the adidas Golden Boot at the 2026 FIFA World Cup with 10 goals?
+১০ টা গ'ল দি ফিফা বিশ্বকাপ ২০২৬-ত গ'ল্ডেন বুট (Golden Boot) কোনে লাভ কৰে?",Ferran Torres,Lionel Messi,Jude Bellingham,Kylian Mbappe,D,"France forward Kylian Mbappe won the Golden Boot for a second consecutive World Cup with 10 goals, also becoming the all-time leading World Cup scorer (22 career goals).",yes
+"Which player received the Golden Ball award at the 2026 FIFA World Cup?
+ফিফা বিশ্বকাপ ২০২৬-ত গ'ল্ডেন বল (Golden Ball) বঁটা কোনে লাভ কৰে?",Kylian Mbappe,Lionel Messi,Rodri,Unai Simon,C,"Spain midfielder Rodri won the Golden Ball, while teammate Unai Simon won the Golden Glove and Pau Cubarsi won the Best Young Player award.",yes
+"Match the 2026 Wimbledon Championships category with its winner(s):
+উইম্বলডন ২০২৬-ৰ শিতানসমূহৰ সৈতে বিজয়ীসকলক মিলাওক:
+Category — Champion(s)
+A. Men's Singles -> 1. Linda Noskova
+B. Women's Singles -> 2. Jannik Sinner
+C. Men's Doubles -> 3. Guo Hanyu / Kristina Mladenovic
+D. Women's Doubles -> 4. Harri Heliovaara / Henry Patten","A-2, B-1, C-4, D-3","A-4, B-3, C-2, D-1","A-1, B-2, C-4, D-3","A-2, B-1, C-3, D-4",A,Men's Singles: Jannik Sinner (2); Women's Singles: Linda Noskova (1); Men's Doubles: Harri Heliovaara / Henry Patten (4); Women's Doubles: Guo Hanyu / Kristina Mladenovic (3).,yes
+"Which team defeated France 6-4 to finish third in the 2026 FIFA World Cup?
+ফিফা বিশ্বকাপ ২০২৬-ত ফ্ৰান্সক ৬-৪ গ'লত পৰাস্ত কৰি কোনখন দেশে তৃতীয় স্থান লাভ কৰে?",Netherlands,England,Portugal,Belgium,B,England defeated France 6-4 in the third-place play-off match to claim the bronze medal.,yes
+"Who won the Men's Singles title at the 2026 Wimbledon Championships?
+২০২৬ চনৰ উইম্বলডন চেম্পিয়নশ্বিপৰ পুৰুষৰ একক খিতাপ কোনে জয় কৰে?",Flavio Cobolli,Novak Djokovic,Alexander Zverev,Jannik Sinner,D,"Italy's Jannik Sinner defeated Alexander Zverev (6-7, 7-6, 6-3, 6-4) to win his second consecutive Wimbledon title and fifth Grand Slam overall.",yes
+"Assertion (A) and Reason (R) on India's UNESCO heritage status in July 2026:
+২০২৬ চনৰ জুলাইত ভাৰতৰ ইউনেস্ক' বিশ্ব ঐতিহ্য স্থিতি সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): With Sarnath's inscription on 25 July 2026, three of the four major Buddhist pilgrimage sites associated with Gautama Buddha are now UNESCO World Heritage Sites.
+Reason (R): Lumbini (Nepal), Bodh Gaya (Bihar), and Sarnath (Uttar Pradesh) are inscribed on the UNESCO World Heritage List.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R correctly explains A. The fourth major site is Kushinagar (Uttar Pradesh).",yes
+"Who won the Women's Singles title at the 2026 Wimbledon Championships?
+২০২৬ চনৰ উইম্বলডন চেম্পিয়নশ্বিপৰ মহিলাৰ একক খিতাপ কোনে জয় কৰে?",Karolina Muchova,Linda Noskova,Elena Rybakina,Mirra Andreeva,B,"21-year-old Linda Noskova defeated fellow Czech Karolina Muchova (6-2, 5-7, 6-3) in the first all-Czech Wimbledon women's singles final of the Open Era.",yes
+"Which Indian site was inscribed as India's 45th UNESCO World Heritage Site on 25 July 2026?
+২০২৬ চনৰ ২৫ জুলাইত ভাৰতৰ ৪৫ সংখ্যক ইউনেস্ক' (UNESCO) বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে কোনখন স্থান অন্তৰ্ভুক্ত কৰা হয়?",Kushinagar,Dholavira,Ancient Buddhist Site of Sarnath,Lothal,C,"At the 48th Session of the World Heritage Committee, the Ancient Buddhist Site of Sarnath (Varanasi, Uttar Pradesh) became India's 45th UNESCO World Heritage Site.",yes
+"Consider the following statements regarding the Ancient Buddhist Site of Sarnath:
+প্ৰাচীন বৌদ্ধ ক্ষেত্ৰ সাৰনাথ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It comprises two protected components: Chaukhandi Stupa and the Archaeological Remains of Sarnath.
+2. With Sarnath's inscription, India now has 45 UNESCO World Heritage Sites and ranks 6th globally.
+3. Sarnath is associated with Gautama Buddha's birthplace.",1 and 3 only,2 and 3 only,1 and 2 only,"1, 2 and 3",C,Statements 1 and 2 are correct. Statement 3 is incorrect: Sarnath is the place of Buddha's first sermon (Dhammachakrapravartana); Lumbini (Nepal) is his birthplace.,yes
+"Under which two UNESCO selection criteria was Sarnath inscribed on the World Heritage List in July 2026?
+২০২৬ চনৰ জুলাইত সাৰনাথক ইউনেস্ক' বিশ্ব ঐতিহ্য তালিকাত কোন দুটা মাপকাঠীৰ অধীনত অন্তৰ্ভুক্ত কৰা হৈছিল?",Criteria (iii) and (vi),Criteria (ii) and (v),Criteria (i) and (iv),Criteria (iv) and (vii),A,"Sarnath was inscribed under Cultural Criteria (iii) and (vi), recognizing its enduring spiritual importance and direct link to Buddha's first sermon (Dhammachakrapravartana).",yes
+"Which Assam boxer won a Silver medal in Women's 75kg at the 2026 Commonwealth Games in Glasgow?
+গ্লাছগ'ত অনুষ্ঠিত কমনৱেলথ গেমছ ২০২৬-ত মহিলাৰ ৭৫ কেজি বক্সিঙত অসমৰ কোনগৰাকী খেলুৱৈয়ে ৰূপৰ পদক লাভ কৰে?",Jamuna Boro,Pwilao Basumatary,Ankushita Boro,Lovlina Borgohain,D,"Assam's Lovlina Borgohain clinched Silver in Women's 75kg Boxing at Glasgow 2026, where India finished 4th overall with 39 medals (13 Gold, 17 Silver, 9 Bronze).",yes
+"Match the 2026 FIFA World Cup award with its recipient:
+ফিফা বিশ্বকাপ ২০২৬-ৰ বঁটাসমূহৰ সৈতে বিজয়ী খেলুৱৈসকলক মিলাওক:
+Award — Winner
+A. Golden Boot -> 1. Unai Simon (Spain)
+B. Golden Ball -> 2. Pau Cubarsi (Spain)
+C. Golden Glove -> 3. Kylian Mbappe (France)
+D. Best Young Player -> 4. Rodri (Spain)","A-2, B-4, C-3, D-1","A-4, B-3, C-1, D-2","A-3, B-1, C-4, D-2","A-3, B-4, C-1, D-2",D,Golden Boot: Kylian Mbappe (10 goals); Golden Ball: Rodri; Golden Glove: Unai Simon; Best Young Player: Pau Cubarsi.,yes
+"What was India's final rank and total medal count at the 2026 Commonwealth Games in Glasgow?
+গ্লাছগ'ত অনুষ্ঠিত কমনৱেলথ গেমছ ২০২৬-ত ভাৰতৰ চূড়ান্ত স্থান আৰু মুঠ পদক সংখ্যা কিমান আছিল?",3rd with 45 medals,4th with 36 medals,4th with 39 medals,5th with 39 medals,C,"India finished 4th with 39 medals (13 Gold, 17 Silver, 9 Bronze), ahead of 5th-placed Scotland (13 Gold, 9 Silver, 17 Bronze = 39) on silver count.",yes
+"From which site did DRDO conduct the maiden flight-test of the 'Kusha' LRSAM on 23 July 2026?
+২০২৬ চনৰ ২৩ জুলাইত ডি আৰ ডি অ'ই (DRDO) 'কুশ' (Kusha) LRSAM মিছাইলৰ প্ৰথম পৰীক্ষণ ক'ৰ পৰা সম্পন্ন কৰে?","APJ Abdul Kalam Island, Odisha","Sriharikota, Andhra Pradesh","Thumba, Kerala","Pokhran, Rajasthan",A,DRDO successfully conducted the maiden flight-test of the indigenous 'Kusha' Long-Range Surface-to-Air Missile from APJ Abdul Kalam Island off the coast of Odisha.,yes
+"Assertion (A) and Reason (R) on DRDO's Project Kusha:
+ডি আৰ ডি অ'ৰ (DRDO) প্ৰজেক্ট কুশ (Project Kusha) সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): Project Kusha is being developed as a multi-tiered indigenous long-range air defence system.
+Reason (R): It features three interceptor variants (M1, M2, M3) covering ranges from roughly 120 km up to 350-400 km.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R directly explains the multi-tiered range coverage of Project Kusha (M1: 120-150 km, M2: 250 km, M3: 350-400 km).",yes
+"What is the name of India's first dengue vaccine approved by CDSCO on 21 July 2026?
+২০২৬ চনৰ ২১ জুলাইত CDSCO-ই অনুমোদন জনোৱা ভাৰতৰ প্ৰথমটো ডেংগু প্ৰতিষেধকৰ নাম কি?",DenguShield,ZyDengue,Dengvaxia,Qdenga,D,CDSCO approved Qdenga — a live-attenuated tetravalent vaccine protecting against all four dengue serotypes — for individuals aged 4 to 60 years.,yes
+"On 20 July 2026, India ratified Phase 1 of which WTO agreement in Geneva?
+২০২৬ চনৰ ২০ জুলাইত জেনেভাত ভাৰতে বিশ্ব বাণিজ্য সংস্থাৰ (WTO) কোনখন চুক্তিৰ প্ৰথম পৰ্যায় অনুমোদন কৰে?",Information Technology Agreement,Agreement on Fisheries Subsidies,Trade Facilitation Agreement,Agreement on Agriculture,B,Commerce Secretary Rajesh Agrawal handed India's Instrument of Acceptance for Phase 1 of the WTO Agreement on Fisheries Subsidies to WTO DG Ngozi Okonjo-Iweala in Geneva.,yes
+"Consider the following statements about Qdenga, approved by CDSCO in July 2026:
+২০২৬ চনৰ জুলাইত CDSCO-ই অনুমোদন জনোৱা Qdenga সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It is India's first approved dengue vaccine.
+2. It is a live-attenuated tetravalent vaccine protecting against all four dengue virus serotypes.
+3. It is approved as a single-dose regimen for adults aged 18-65 years.","1, 2 and 3",1 and 2 only,1 and 3 only,2 and 3 only,B,Statements 1 and 2 are correct. Statement 3 is incorrect: Qdenga is approved for ages 4-60 years as two 0.5 ml subcutaneous doses administered three months apart.,yes
+"Match the Indian medallist at Glasgow 2026 Commonwealth Games with their medal & event:
+গ্লাছগ' কমনৱেলথ গেমছ ২০২৬-ৰ ভাৰতীয় পদক বিজয়ীসকলক তেওঁলোকৰ খেলৰ সৈতে মিলাওক:
+Athlete — Medal & Event
+A. Mirabai Chanu -> 1. Silver - Boxing Women's 75kg
+B. Lovlina Borgohain -> 2. Gold - Weightlifting Women's 48kg
+C. Neeraj Chopra -> 3. Gold - Para-Athletics Shot Put F57
+D. Sharmila Dhankar -> 4. Silver - Athletics Men's Javelin Throw","A-3, B-1, C-4, D-2","A-2, B-4, C-1, D-3","A-1, B-2, C-4, D-3","A-2, B-1, C-4, D-3",D,"Mirabai Chanu won Gold (48kg Weightlifting), Lovlina Borgohain won Silver (75kg Boxing), Neeraj Chopra won Silver (Javelin Throw), and Sharmila Dhankar won Gold (Para Shot Put F57).",yes
+"What was the official UN theme for World Population Day 2026 observed on 11 July 2026?
+২০২৬ চনৰ ১১ জুলাইত উদযাপিত বিশ্ব জনসংখ্যা দিৱসৰ ৰাষ্ট্ৰসংঘৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Investing in Gender Equality,Realizing the Hopes and Aspirations of Young People - Today and for the Future,Embracing the Power of Inclusive Data,Leave No One Behind,B,The official UN/UNFPA theme for World Population Day 2026 was 'Realizing the Hopes and Aspirations of Young People - Today and for the Future.',yes
+"Consider the following statements regarding India's ratification of the WTO Fisheries Subsidies Agreement (Phase 1):
+WTO মৎস্য ৰাজসাহায্য চুক্তিৰ (প্ৰথম পৰ্যায়) ভাৰতৰ অনুমোদন সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It targets Illegal, Unreported and Unregulated (IUU) fishing, overfished stocks, and unregulated high-seas fishing.
+2. The Instrument of Acceptance was handed over by Commerce Secretary Rajesh Agrawal.
+3. Phase 1 bans all subsidies for artisanal and small-scale coastal fishers.",2 and 3 only,1 and 2 only,1 and 3 only,"1, 2 and 3",B,"Statements 1 and 2 are correct. Statement 3 is incorrect: overcapacity/overfishing rules (fuel, gear, vessel support) belong to Phase 2, where India seeks protection for artisanal fishers.",yes
+"Assertion (A) and Reason (R) on the 2026 FIFA World Cup champion:
+ফিফা বিশ্বকাপ ২০২৬-ৰ বিজয়ী সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): Spain became the first nation to hold both the men's and women's FIFA World Cup titles simultaneously.
+Reason (R): Spain won the 2023 FIFA Women's World Cup and then clinched the 2026 Men's FIFA World Cup on 19 July 2026.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R is the exact reason Spain holds both senior FIFA World Cup titles simultaneously.",yes
+"Which three Asian personalities were announced as winners of the Ramon Magsaysay Awards 2026 on 31 August 2026?
+২০২৬ চনৰ ৩১ আগষ্টত ঘোষিত ৰমন মেগছেছে বঁটা ২০২৬-ৰ তিনিগৰাকী বিজয়ী কোন কোন?","Ravish Kumar, Runa Khan, and Bo Kyi","Tommy Koh, Runa Khan, and Bo Kyi","Educate Girls, Runa Khan, and Tommy Koh","Sonam Wangchuk, Tommy Koh, and Bo Kyi",B,"The 2026 Ramon Magsaysay Awardees are Tommy Koh (Singapore), Runa Khan (Bangladesh), and Bo Kyi (Myanmar). Educate Girls (India) won in 2025.",yes
+"Runa Khan, a 2026 Ramon Magsaysay Award winner from Bangladesh, founded which humanitarian organization in 2002?
+বাংলাদেশৰ ২০২৬ চনৰ ৰমন মেগছেছে বঁটা বিজয়ী ৰুনা খানে ২০০২ চনত কোনটো মানৱসেৱামূলক সংগঠন প্ৰতিষ্ঠা কৰিছিল?",BRAC,Grameen Care,Char Seva,Friendship,D,"Runa Khan founded 'Friendship' in 2002, starting with a hospital ship serving remote sandbar island (char) communities along the Jamuna River.",yes
+"Consider the following statements regarding the Ramon Magsaysay Awards 2026:
+ৰমন মেগছেছে বঁটা ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. The award is popularly known as 'Asia's Nobel Prize'.
+2. Tommy Koh (Singapore) was recognized for international diplomacy, law, and UNCLOS.
+3. All three 2026 winners are from South Asian countries.",2 and 3 only,"1, 2 and 3",1 and 3 only,1 and 2 only,D,"Statements 1 and 2 are correct. Statement 3 is incorrect: Tommy Koh is from Singapore and Bo Kyi is from Myanmar (Southeast Asia), while Runa Khan is from Bangladesh (South Asia).",yes
+"Which historic milestone marked India's 80th Independence Day celebration at the Red Fort on 15 August 2026?
+২০২৬ চনৰ ১৫ আগষ্টত লালকিল্লাত ভাৰতৰ ৮০ সংখ্যক স্বাধীনতা দিৱসত কোনটো ঐতিহাসিক কাৰ্যসূচী প্ৰথমবাৰৰ বাবে অনুষ্ঠিত হৈছিল?",First night-time Red Fort address,First rendering of the full version of Vande Mataram,First hoisting of the Tricolour by the Chief Justice,First combined parade with SAARC nations,B,"For the first time at Independence Day celebrations at the Red Fort, the full version of India's National Song 'Vande Mataram' was rendered, marking its 150th anniversary.",yes
+"Which strategic development framework for Viksit Bharat 2047 was outlined during the 80th Independence Day address in August 2026?
+২০২৬ চনৰ আগষ্টত ৮০ সংখ্যক স্বাধীনতা দিৱসৰ ভাষণত বিকশিত ভাৰত ২০৪৭-ৰ বাবে কোনটো কাঠামোৰ কথা উল্লেখ কৰা হৈছিল?",Nava Bharat 2047,Panchamrit Vision,Aatmanirbhar 2.0,Sapt Dhara Framework,D,"The 'Sapt Dhara' framework complements the 2022 'Panch Pran' resolves as the sectoral, economic, and technological blueprint toward Viksit Bharat 2047.",yes
+"Match the 2026 Ramon Magsaysay Award winner with their country:
+ৰমন মেগছেছে বঁটা ২০২৬-ৰ বিজয়ীসকলক তেওঁলোকৰ দেশৰ সৈতে মিলাওক:
+Awardee — Country & Field
+A. Tommy Koh -> 1. Myanmar (Democracy & human rights)
+B. Runa Khan -> 2. Singapore (International law & UNCLOS)
+C. Bo Kyi -> 3. Bangladesh (Healthcare & climate resilience)","A-2, B-1, C-3","A-2, B-3, C-1","A-1, B-3, C-2","A-3, B-2, C-1",B,"Tommy Koh is from Singapore (2), Runa Khan is from Bangladesh (3), and Bo Kyi is from Myanmar (1).",yes
+"Which Assamese film won Best Assamese Feature Film at the 72nd National Film Awards?
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটাত শ্ৰেষ্ঠ অসমীয়া পূৰ্ণদৈৰ্ঘ্য ছবিৰ সন্মান কোনখন ছবিয়ে লাভ কৰে?",Xhoixobote Dhemalite,Emuthi Puthi,Bridge,Juiphool,D,"Juiphool, directed by Jadumoni Dutta, won Best Assamese Feature Film at the 72nd National Film Awards (announced July 2026, presented September 2026).",yes
+"Who received the prestigious Dadasaheb Phalke Award at the 72nd National Film Awards?
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটাত দাদাচাহেব ফাল্কে বঁটা কোনে লাভ কৰে?",Anant Nag,Mithun Chakraborty,Mammootty,Waheeda Rehman,A,Veteran Kannada actor Anant Nag was honoured with the Dadasaheb Phalke Award at the 72nd National Film Awards.,yes
+"Assertion (A) and Reason (R) on India's National Space Day:
+ভাৰতৰ ৰাষ্ট্ৰীয় মহাকাশ দিৱস সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): India celebrated its 3rd National Space Day on 23 August 2026.
+Reason (R): 23 August was designated as National Space Day to commemorate the successful soft landing of Chandrayaan-3 near the Moon's south pole in 2023.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R directly explains why 23 August is celebrated annually as National Space Day (first in 2024, 3rd in 2026).",yes
+"Which film won Best Feature Film at the 72nd National Film Awards?
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটাত শ্ৰেষ্ঠ পূৰ্ণদৈৰ্ঘ্য ছবিৰ (Best Feature Film) বঁটা কোনখন ছবিয়ে লাভ কৰে?",Article 370,Kalki 2898 AD,Bramayugam,Amaran,A,"Hindi film 'Article 370' (directed by Aditya Suhas Jambhale) won Best Feature Film, and Yami Gautam won Best Actress for the same film.",yes
+"Which two actors shared the Best Actor in a Leading Role award at the 72nd National Film Awards?
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটাত শ্ৰেষ্ঠ অভিনেতাৰ বঁটা কোন দুজন অভিনেতাই যুটীয়াভাৱে লাভ কৰে?",Prabhas and Allu Arjun,Mammootty and Randeep Hooda,Mammootty and Kartik Aaryan,Kartik Aaryan and Dhanush,C,"Mammootty (Bramayugam, Malayalam) and Kartik Aaryan (Chandu Champion, Hindi) shared the Best Actor award.",yes
+"Consider the following statements regarding India's 80th Independence Day (15 August 2026):
+ভাৰতৰ ৮০ সংখ্যক স্বাধীনতা দিৱস (১৫ আগষ্ট ২০২৬) সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It marked 79 completed years of independence from British rule.
+2. The full version of 'Vande Mataram' was rendered at the Red Fort for the first time, marking its 150th anniversary.
+3. The address announced AI skilling of 1 crore youth within one year.",1 and 2 only,2 and 3 only,1 and 3 only,"1, 2 and 3",D,"All three statements (1, 2, and 3) are correct based on the 80th Independence Day address from the Red Fort on 15 August 2026.",yes
+"Which city hosted the inaugural event of the 3rd National Space Day on 23 August 2026?
+২০২৬ চনৰ ২৩ আগষ্টত তৃতীয় ৰাষ্ট্ৰীয় মহাকাশ দিৱসৰ উদ্বোধনী অনুষ্ঠান কোনখন চহৰত অনুষ্ঠিত হৈছিল?",Bengaluru,Ahmedabad,Thiruvananthapuram,Hyderabad,B,ISRO celebrated the inaugural event of the 3rd National Space Day 2026 in Ahmedabad on 23 August 2026.,yes
+"What was the official theme of the 3rd National Space Day celebrated on 23 August 2026?
+২০২৬ চনৰ ২৩ আগষ্টত উদযাপিত তৃতীয় ৰাষ্ট্ৰীয় মহাকাশ দিৱসৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Aryabhatta to Gaganyaan,Touching Lives while Touching the Moon,Space for Sustainable Earth,"Towards Viksit Bharat: Innovating, Collaborating and Aspiring to Global Space Leadership",D,"The theme for the 3rd National Space Day 2026 was 'Towards Viksit Bharat: Innovating, Collaborating and Aspiring to Global Space Leadership.'",yes
+"Match the 72nd National Film Awards category with its winning film:
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটাৰ শিতানসমূহৰ সৈতে বিজয়ী ছবিসমূহ মিলাওক:
+Category — Film
+A. Best Feature Film -> 1. Juiphool
+B. Best Assamese Feature Film -> 2. Kalki 2898 AD
+C. Best Popular Film -> 3. Article 370
+D. Best Non-Feature Film -> 4. Bhangaar","A-3, B-4, C-2, D-1","A-2, B-1, C-3, D-4","A-1, B-3, C-4, D-2","A-3, B-1, C-2, D-4",D,Best Feature Film: Article 370 (3); Best Assamese Film: Juiphool (1); Best Popular Film: Kalki 2898 AD (2); Best Non-Feature Film: Bhangaar (4).,yes
+"Who presided over the 3rd National Space Day 2026 function as Chairman of ISRO / Secretary DoS?
+ইছৰোৰ (ISRO) অধ্যক্ষ হিচাপে তৃতীয় ৰাষ্ট্ৰীয় মহাকাশ দিৱস ২০২৬ অনুষ্ঠানত কোনে সভাপতিত্ব কৰিছিল?",S. Somanath,Dr Pawan Kumar Goenka,K. Sivan,Dr V. Narayanan,D,"Dr V. Narayanan (Secretary, DoS / Chairman, ISRO) presided over the 3rd National Space Day 2026 celebrations at Ahmedabad.",yes
+"What was the theme of India's 3-day National Sports Day 2026 campaign observed from 28 to 30 August 2026?
+২০২৬ চনৰ ২৮-৩০ আগষ্টত উদযাপিত ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱসৰ তিনিদিনীয়া অভিযানৰ বিষয়বস্তু কি আছিল?",Sports for Peace,"One Nation, One Game","Tribute, Play, and Move","Fit India, Hit India",C,"National Sports Day 2026 (marking Major Dhyan Chand's birth anniversary on 29 August) was observed under the campaign theme 'Tribute, Play, and Move' with the slogan 'Khelega Bharat, Jeetega Bharat.'",yes
+"Assertion (A) and Reason (R) on National Sports Day in India:
+ভাৰতৰ ৰাষ্ট্ৰীয় ক্ৰীড়া দিৱস সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): India celebrates National Sports Day every year on 29 August.
+Reason (R): It marks the birth anniversary of hockey legend Major Dhyan Chand, nicknamed 'The Wizard'.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R correctly explains why 29 August is observed as National Sports Day (first celebrated in 2012).",yes
+"Which Indian Naval Ship is undertaking the 10-month transoceanic deployment 'LOKAYAN 2026'?
+ভাৰতীয় নৌসেনাৰ ১০ মহীয়া সাগৰীয় অভিযান 'লোকায়ন ২০২৬' (LOKAYAN 2026) কোনখন জাহাজে সম্পন্ন কৰিছে?",INS Vikrant,INS Tarangini,INS Shivalik,INS Sudarshini,D,INS Sudarshini — a three-masted barque sail training ship built by Goa Shipyard Limited — is executing LOKAYAN 2026 across 13 countries and 18 ports.,yes
+"Which AI-based platform was used for real-time translation of the Prime Minister's 80th Independence Day speech into 22+ Indian languages?
+প্ৰধানমন্ত্ৰীৰ ৮০ সংখ্যক স্বাধীনতা দিৱসৰ ভাষণ ২২ টাতকৈও অধিক ভাৰতীয় ভাষালৈ তৎক্ষণাত অনুবাদ কৰিবলৈ কোনটো এ আই (AI) প্লেটফৰ্ম ব্যৱহাৰ কৰা হৈছিল?",DIKSHA AI,Digital India Bhashini,SWAYAM Translate,BharatGPT,B,Digital India Bhashini provided real-time AI translation of the 80th Independence Day address into over 22 Indian languages.,yes
+"Consider the following statements regarding the 72nd National Film Awards:
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটা সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. Rajkumar Periasamy won Best Direction for the Tamil film 'Amaran'.
+2. 'Bhangaar' (Marathi and English) won Best Non-Feature Film.
+3. The awards ceremony was held at Vigyan Bhawan, New Delhi.",2 and 3 only,1 and 2 only,"1, 2 and 3",1 and 3 only,B,"Statements 1 and 2 are correct. Statement 3 is incorrect: the 72nd National Film Awards were presented at Kevadia, Gujarat (22 September 2026).",yes
+"Match the August 2026 observance with its date:
+২০২৬ চনৰ আগষ্ট মাহৰ গুৰুত্বপূৰ্ণ দিৱসসমূহ তাৰিখৰ সৈতে মিলাওক:
+Observance — Date
+A. 80th Independence Day -> 1. 29 August
+B. National Space Day -> 2. 31 August (Announcement)
+C. National Sports Day -> 3. 15 August
+D. Ramon Magsaysay 2026 -> 4. 23 August","A-3, B-1, C-4, D-2","A-3, B-4, C-1, D-2","A-2, B-4, C-3, D-1","A-4, B-3, C-1, D-2",B,Independence Day: 15 Aug (3); National Space Day: 23 Aug (4); National Sports Day: 29 Aug (1); Ramon Magsaysay 2026 announcement: 31 Aug (2).,yes
+"In which year was the Ramon Magsaysay Award Foundation established?
+ৰমন মেগছেছে বঁটা ফাউণ্ডেশ্যন (Ramon Magsaysay Award Foundation) কোন চনত স্থাপন কৰা হৈছিল?",1952,1965,1960,1957,D,"Established in 1957 in honour of the 7th President of the Philippines, the first Ramon Magsaysay Awards were presented in 1958.",yes
+"Consider the following statements regarding the 3rd National Space Day 2026:
+তৃতীয় ৰাষ্ট্ৰীয় মহাকাশ দিৱস ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. National Space Day is observed every year on 23 August to commemorate Chandrayaan-3's landing.
+2. India now has more than 440 space start-ups following the 2020 space sector reforms.
+3. The landing site of Chandrayaan-3's Vikram lander is named 'Tiranga Point'.",2 and 3 only,"1, 2 and 3",1 and 2 only,1 and 3 only,C,"Statements 1 and 2 are correct. Statement 3 is incorrect: Chandrayaan-3's landing site is 'Shiv Shakti Point', whereas Chandrayaan-2's site is 'Tiranga Point'.",yes
+"Assertion (A) and Reason (R) on LOKAYAN 2026:
+লোকায়ন ২০২৬ (LOKAYAN 2026) সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): LOKAYAN 2026 is a 10-month transoceanic naval deployment involving INS Sudarshini.
+Reason (R): INS Sudarshini is a three-masted barque sail training ship built to foster maritime cooperation and naval diplomacy.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R explains the role and design of INS Sudarshini in executing LOKAYAN 2026 across 13 countries and 18 ports.",yes
+"Which city and prefecture in Japan hosted the 20th Asian Games from 19 September to 4 October 2026?
+২০২৬ চনৰ ১৯ ছেপ্টেম্বৰৰ পৰা ৪ অক্টোবৰলৈ ২০ সংখ্যক এছিয়ান গেমছ জাপানৰ কোনখন চহৰ আৰু প্ৰিফেকচাৰত অনুষ্ঠিত হৈছিল?",Tokyo-Yokohama,Aichi-Nagoya,Fukuoka-Sapporo,Osaka-Kyoto,B,Aichi Prefecture and Nagoya hosted the 20th Asian Games (19 Sep - 4 Oct 2026) with 46 nations competing across 43 sports and 469 gold medal events.,yes
+"What was India's final rank and total medal tally at the 2026 Asian Games in Aichi-Nagoya?
+আইচি-নাগোয়া এছিয়ান গেমছ ২০২৬-ত ভাৰতৰ চূড়ান্ত স্থান আৰু মুঠ পদক সংখ্যা কিমান আছিল?","5th with 85 medals (21G, 25S, 39B)","4th with 69 medals (21G, 25S, 23B)","4th with 85 medals (21G, 27S, 37B)",3rd with 92 medals,C,"India finished 4th overall with 85 medals (21 Gold, 27 Silver, 37 Bronze), finishing ahead of Uzbekistan (21G, 25S, 23B = 69) on silver count.",yes
+"Consider the following statements regarding India's performance at the 2026 Asian Games (Aichi-Nagoya):
+২০২৬ চনৰ এছিয়ান গেমছত ভাৰতৰ প্ৰদৰ্শন সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. India won both the Men's and Women's Cricket Gold medals.
+2. India won both the Men's and Women's Field Hockey Gold medals.
+3. India finished 5th overall behind Uzbekistan on the medal table.",2 and 3 only,1 and 3 only,"1, 2 and 3",1 and 2 only,D,Statements 1 and 2 are correct (India also swept Men's & Women's Kabaddi golds!). Statement 3 is incorrect: India finished 4th ahead of 5th-placed Uzbekistan on silver count (27 vs 25).,yes
+"Which boxer from Assam won a Gold medal in Women's 75kg at the 2026 Asian Games?
+এছিয়ান গেমছ ২০২৬-ত মহিলাৰ ৭৫ কেজি বক্সিঙত অসমৰ কোনগৰাকী খেলুৱৈয়ে সোণৰ পদক (Gold) লাভ কৰে?",Parveen Hooda,Jamuna Boro,Lovlina Borgohain,Ankushita Boro,C,Assam's Lovlina Borgohain won Gold in Women's 75kg Boxing on 2 October 2026 at the Aichi-Nagoya Asian Games.,yes
+"Which country topped the 2026 Asian Games medal table with 169 Gold and 341 total medals?
+১৬৯ টা সোণসহ মুঠ ৩৪১ টা পদকেৰে এছিয়ান গেমছ ২০২৬-ৰ পদক তালিকাত কোনখন দেশে শীৰ্ষস্থান দখল কৰে?",South Korea,Japan,China,India,C,"China topped the table (169G, 89S, 83B = 341), followed by host Japan (83G, 269 total) and South Korea (39G, 150 total).",yes
+"Match the 2026 US Open Tennis category with its champion(s):
+ইউ এছ অ'পেন ২০২৬-ৰ শিতানসমূহৰ সৈতে বিজয়ীসকলক মিলাওক:
+Category — Champion(s)
+A. Men's Singles -> 1. Elena Rybakina
+B. Women's Singles -> 2. Christian Harrison / Neal Skupski
+C. Men's Doubles -> 3. Katerina Siniakova / Taylor Townsend
+D. Women's Doubles -> 4. Alexander Zverev","A-2, B-3, C-4, D-1","A-4, B-1, C-3, D-2","A-4, B-1, C-2, D-3","A-1, B-4, C-2, D-3",C,Men's Singles: Alexander Zverev (4); Women's Singles: Elena Rybakina (1); Men's Doubles: Harrison/Skupski (2); Women's Doubles: Siniakova/Townsend (3).,yes
+"Who won the Men's Singles title at the 2026 US Open Tennis Championships?
+২০২৬ চনৰ ইউ এছ অ'পেন (US Open) টেনিছৰ পুৰুষৰ একক খিতাপ কোনে জয় কৰে?",Alexander Zverev,Ben Shelton,Jannik Sinner,Carlos Alcaraz,A,"Germany's Alexander Zverev defeated American Ben Shelton (6-3, 7-6(2), 5-7, 6-2) to claim his second Grand Slam title of 2026 (after the French Open).",yes
+"Who won the Women's Singles title at the 2026 US Open by defeating Aryna Sabalenka?
+আৰিনা ছাবালেংকাক পৰাস্ত কৰি ২০২৬ চনৰ ইউ এছ অ'পেন মহিলাৰ একক খিতাপ কোনে লাভ কৰে?",Mirra Andreeva,Linda Noskova,Elena Rybakina,Coco Gauff,C,"Kazakhstan's Elena Rybakina defeated Aryna Sabalenka (6-4, 5-7, 6-2) to win the 2026 US Open Women's Singles title.",yes
+"Assertion (A) and Reason (R) on India's rank at the 2026 Asian Games:
+২০২৬ চনৰ এছিয়ান গেমছত ভাৰতৰ স্থান সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): India finished ahead of Uzbekistan at the 2026 Asian Games even though both countries won 21 Gold medals.
+Reason (R): In Asian Games medal table tie-breakers, silver medals are counted next (India won 27 silvers vs. Uzbekistan's 25).","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R directly explains why India ranked 4th (21G, 27S, 37B = 85) ahead of 5th-placed Uzbekistan (21G, 25S, 23B = 69).",yes
+"Which pair won the 2026 US Open Mixed Doubles title?
+২০২৬ চনৰ ইউ এছ অ'পেনৰ মিক্সড ডাবলছ খিতাপ কোন যুটীয়ে জয় কৰে?",Sara Errani / Andrea Vavassori,Katerina Siniakova / Taylor Townsend,Marcelo Arevalo / Jelena Ostapenko,Karolina Muchova / Jakub Mensik,D,"Czech duo Karolina Muchova / Jakub Mensik defeated Belinda Bencic and Flavio Cobolli (6-3, 1-6, [10-6]) in the final.",yes
+"What was the theme of World Rhino Day 2026 observed on 22 September 2026?
+২০২৬ চনৰ ২২ ছেপ্টেম্বৰত উদযাপিত বিশ্ব গঁড় দিৱসৰ (World Rhino Day) বিষয়বস্তু কি আছিল?","One Horn, One World",Zero Poaching Forever,"Save Kaziranga, Save Rhinos",Keep the Five Alive,D,"World Rhino Day 2026 carried the theme 'Keep the Five Alive', focusing on all five surviving rhino species (fewer than 27,000 left globally per IRF 2026 report).",yes
+"Consider the following statements regarding the 2026 US Open (146th edition):
+১৪৬ সংখ্যক ইউ এছ অ'পেন ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. Katerina Siniakova and Taylor Townsend won the Women's Doubles title.
+2. Christian Harrison and Neal Skupski won the Men's Doubles title.
+3. It was played on clay courts in New York City.",2 and 3 only,1 and 3 only,"1, 2 and 3",1 and 2 only,D,"Statements 1 and 2 are correct. Statement 3 is incorrect: the US Open is played on hard courts at the USTA Billie Jean King National Tennis Center, New York.",yes
+"Which wildlife sanctuary in Assam holds the distinction of having the highest density of Greater One-Horned Rhinoceros in the world?
+অসমৰ কোনখন বন্যপ্ৰাণী অভয়াৰণ্যত এশিঙীয়া গঁড়ৰ ঘনত্ব বিশ্বৰ ভিতৰতে সৰ্বাধিক?",Manas National Park,Laokhowa Wildlife Sanctuary,Orang National Park,Pobitora Wildlife Sanctuary,D,"Pobitora Wildlife Sanctuary has the highest density of Greater One-Horned Rhinoceros, while Kaziranga National Park holds the largest overall population.",yes
+"On which railway zone did Indian Railways commission KAVACH 4.0 for the first time in September 2026?
+২০২৬ চনৰ ছেপ্টেম্বৰত ভাৰতীয় ৰে'লৱেই প্ৰথমবাৰৰ বাবে কোনটো ৰে'ল মণ্ডলত 'কৱচ ৪.০' (KAVACH 4.0) আৰম্ভ কৰে?",South Central Railway,Western Railway,Northeast Frontier Railway,Northern Railway,A,Indian Railways commissioned KAVACH 4.0 (upgraded from v3.2) for the first time on South Central Railway across 108 route km of the Malkajgiri-Kamareddi section (Hyderabad Division).,yes
+"Match the September 2026 observance with its correct date:
+২০২৬ চনৰ ছেপ্টেম্বৰ মাহৰ গুৰুত্বপূৰ্ণ দিৱসসমূহ তাৰিখৰ সৈতে মিলাওক:
+Observance — Date
+A. Hindi Diwas -> 1. 22 September
+B. World Ozone Day -> 2. 27 September
+C. World Rhino Day -> 3. 14 September
+D. World Tourism Day -> 4. 16 September","A-2, B-4, C-3, D-1","A-3, B-4, C-1, D-2","A-4, B-3, C-1, D-2","A-3, B-1, C-4, D-2",B,Hindi Diwas: 14 Sep (3); World Ozone Day: 16 Sep (4); World Rhino Day: 22 Sep (1); World Tourism Day: 27 Sep (2).,yes
+"What is the highest safety certification level required for India's indigenous KAVACH Automatic Train Protection system?
+ভাৰতৰ থলুৱা 'কৱচ' (KAVACH) স্বয়ংক্ৰিয় ৰে'ল সুৰক্ষা ব্যৱস্থাৰ বাবে প্ৰয়োজনীয় সৰ্বোচ্চ সুৰক্ষা প্ৰমাণপত্ৰৰ স্তৰ কি?",SIL-3,SIL-1,SIL-2,SIL-4,D,"KAVACH requires Safety Integrity Level-4 (SIL-4), the highest international order of railway safety certification.",yes
+"What was the official UN theme for World Ozone Day 2026 (16 September 2026)?
+২০২৬ চনৰ ১৬ ছেপ্টেম্বৰত উদযাপিত বিশ্ব অ'জন দিৱসৰ ৰাষ্ট্ৰসংঘৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Ozone for Life,Fixing the Ozone Layer,Global action for a cooler planet,Montreal Protocol at 40,C,"The 2026 theme was 'Global action for a cooler planet', celebrating 10 years of the Kigali Amendment (2016-2026) to the Montreal Protocol.",yes
+"Assertion (A) and Reason (R) on KAVACH 4.0 commissioned in September 2026:
+২০২৬ চনৰ ছেপ্টেম্বৰত আৰম্ভ কৰা 'কৱচ ৪.০' (KAVACH 4.0) সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): KAVACH 4.0 strengthens indigenous railway safety across Indian Railways.
+Reason (R): It uses Optical Fibre Cable (OFC) station-to-station interfaces and RFID track tags under SIL-4 safety certification.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R explains how KAVACH 4.0 operates to deliver SIL-4 certified Automatic Train Protection.",yes
+"What was the official UN Tourism theme for World Tourism Day 2026 observed on 27 September 2026?
+২০২৬ চনৰ ২৭ ছেপ্টেম্বৰত উদযাপিত বিশ্ব পৰ্যটন দিৱসৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Tourism and Sustainable Transformation,Tourism and Green Investments,Tourism and Peace,Digital Agenda and Artificial Intelligence to Redesign Tourism,D,UN Tourism's theme for World Tourism Day 2026 was 'Digital Agenda and Artificial Intelligence to Redesign Tourism.',yes
+"On 30 September 2026, at which stadium in Assam did India defeat West Indies by 8 wickets (chasing 406) in an ODI match?
+২০২৬ চনৰ ৩০ ছেপ্টেম্বৰত অসমৰ কোনখন ষ্টেডিয়ামত অনুষ্ঠিত এদিনীয়া খেলত ভাৰতে ৱেষ্ট ইণ্ডিজক ৮ উইকেটত পৰাস্ত কৰে?",Dibrugarh Stadium,"Nehru Stadium, Guwahati","ACA Stadium, Guwahati (Barsapara)",Jorhat Stadium,C,"India chased down 405/7 to score 406/2 (43.3 overs) and beat West Indies by 8 wickets at ACA Stadium, Guwahati on 30 September 2026.",yes
+"Consider the following statements regarding World Rhino Day 2026 and Assam's rhino conservation:
+বিশ্ব গঁড় দিৱস ২০২৬ আৰু অসমৰ গঁড় সংৰক্ষণ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. Assam recorded zero known rhino poaching in 2025, only the second such year since the 1970s.
+2. Rhino horns are primarily composed of keratin.
+3. The five living rhino species are all found naturally in India.","1, 2 and 3",2 and 3 only,1 and 2 only,1 and 3 only,C,"Statements 1 and 2 are correct. Statement 3 is incorrect: only the Greater One-Horned Rhino is found naturally in India; White and Black rhinos are African, while Javan and Sumatran live in Southeast Asia.",yes
+"Match the Indian 2026 Asian Games medallist/team with their medal:
+এছিয়ান গেমছ ২০২৬-ৰ ভাৰতীয় খেলুৱৈ/দলসমূহক তেওঁলোকৰ পদকৰ সৈতে মিলাওক:
+Athlete / Team — Event & Medal
+A. Lovlina Borgohain -> 1. Weightlifting Women's 49kg (Silver)
+B. Mirabai Chanu -> 2. Boxing Women's 75kg (Gold)
+C. Neeru Dhanda -> 3. Men's Freestyle 57kg Wrestling (Gold)
+D. Aman Sehrawat -> 4. Shooting Women's Trap (Gold)","A-2, B-1, C-4, D-3","A-3, B-1, C-4, D-2","A-1, B-2, C-4, D-3","A-2, B-4, C-1, D-3",A,Lovlina Borgohain: Gold (Boxing 75kg); Mirabai Chanu: Silver (Weightlifting 49kg); Neeru Dhanda: Gold (Shooting Trap); Aman Sehrawat: Gold (Wrestling 57kg).,yes
+"According to the IUCN Red List, what is the conservation status of the Greater One-Horned Rhinoceros (Rhinoceros unicornis)?
+আই ইউ চি এন (IUCN) ৰেড লিষ্ট অনুসৰি অসমৰ এশিঙীয়া গঁড়ৰ (Rhinoceros unicornis) সংৰক্ষণ স্থিতি কি?",Vulnerable,Critically Endangered,Extinct in the Wild,Endangered,A,"The Greater One-Horned Rhino is classified as Vulnerable by IUCN and protected under Schedule I of India's Wildlife Protection Act, 1972.",yes
+"Consider the following statements regarding World Ozone Day 2026:
+বিশ্ব অ'জন দিৱস ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It is observed annually on 16 September to commemorate the 1987 Montreal Protocol.
+2. The year 2026 marks the 10th anniversary of the Kigali Amendment (2016-2026).
+3. The Kigali Amendment targets phasing out carbon dioxide (CO2) from agriculture.",2 and 3 only,1 and 2 only,1 and 3 only,"1, 2 and 3",B,Statements 1 and 2 are correct. Statement 3 is incorrect: the Kigali Amendment phases down hydrofluorocarbons (HFCs) to support sustainable cooling.,yes
+"Assertion (A) and Reason (R) on the 2026 Grand Slam season:
+২০২৬ চনৰ গ্ৰেণ্ড শ্লেম টেনিছ ছিজন সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): Alexander Zverev won two men's singles Grand Slam titles in 2026.
+Reason (R): He won both the 2026 French Open (clay) and the 2026 US Open (hard court).","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R accurately identifies Zverev's two 2026 major victories (Roland-Garros & US Open).",yes
+"Who won the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory?
+আইচকিউব নিউট্ৰিন' অবজাৰ্ভেটৰীলৈ আগবঢ়োৱা অৱদানৰ বাবে ২০২৬ চনৰ পদাৰ্থ বিজ্ঞানৰ নবেল বঁটা কোনে লাভ কৰে?",Francis Halzen,John Clarke,Michel Devoret,John Martinis,A,Francis Halzen won the 2026 Nobel Prize in Physics for decisive contributions to the IceCube Neutrino Observatory and the discovery of high-energy neutrinos of astrophysical origin.,yes
+"Which two chemists won the 2026 Nobel Prize in Chemistry for non-linear effects and autocatalysis in asymmetric organic synthesis?
+অসমমিত জৈৱ সংশ্লেষণত নন-লিনিয়াৰ প্ৰভাৱ আৰু অট'কেটালাইছিছৰ আৱিষ্কাৰৰ বাবে ২০২৬ চনৰ ৰসায়ন বিজ্ঞানৰ নবেল বঁটা কোন দুজনে লাভ কৰে?",Susumu Kitagawa and Omar Yaghi,Carolyn Bertozzi and Morten Meldal,Henri B. Kagan and Kenso Soai,Benjamin List and David MacMillan,C,Henri B. Kagan and Kenso Soai jointly won the 2026 Nobel Prize in Chemistry.,yes
+"Consider the following statements regarding the 2026 Nobel Prizes:
+২০২৬ চনৰ নবেল বঁটাসমূহ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. Francis Halzen won Physics for work on the IceCube Neutrino Observatory located at the South Pole.
+2. The 2026 Nobel Peace Prize is awarded by the Norwegian Nobel Institute in Oslo.
+3. All 2026 Nobel Prizes were awarded to organizations rather than individuals.","1, 2 and 3",1 and 3 only,2 and 3 only,1 and 2 only,D,Statements 1 and 2 are correct. Statement 3 is incorrect: all 2026 Nobel Prizes were awarded to 10 individual laureates.,yes
+"The 2026 Nobel Prize in Physiology or Medicine was awarded to Karl Deisseroth, Peter Hegemann, and Georg Nagel for their discoveries concerning:
+কাৰ্ল ডেইচেৰথ, পিটাৰ হেগেমেন আৰু জৰ্জ নাগেলে কোনটো আৱিষ্কাৰৰ বাবে ২০২৬ চনৰ চিকিৎসা বিজ্ঞানৰ নবেল বঁটা লাভ কৰে?",mRNA vaccine modifications,Temperature and touch receptors,Light-gated ion channels and optogenetics,Peripheral immune tolerance,C,"Karl Deisseroth, Peter Hegemann, and Georg Nagel won the 2026 Nobel Prize in Physiology or Medicine for light-gated ion channels and optogenetics.",yes
+"Which Canadian author won the 2026 Nobel Prize in Literature?
+২০২৬ চনৰ সাহিত্যৰ নবেল বঁটা কোনগৰাকী কানাডিয়ান লেখিকাই লাভ কৰে?",Alice Munro,Anne Carson,Margaret Atwood,Han Kang,B,Canadian poet and author Anne Carson won the 2026 Nobel Prize in Literature for her bold and inventive oeuvre in playful dialogue with the classical tradition.,yes
+"Match the 2026 Nobel Prize category with its laureate(s):
+২০২৬ চনৰ নবেল বঁটাৰ শিতানসমূহৰ সৈতে বিজয়ীসকলক মিলাওক:
+Category — 2026 Laureate(s)
+A. Physics -> 1. Anne Carson
+B. Literature -> 2. Navi Pillay
+C. Peace -> 3. Francis Halzen
+D. Chemistry -> 4. Henri B. Kagan & Kenso Soai","A-1, B-3, C-2, D-4","A-3, B-2, C-1, D-4","A-3, B-1, C-2, D-4","A-4, B-1, C-2, D-3",C,Physics: Francis Halzen (3); Literature: Anne Carson (1); Peace: Navi Pillay (2); Chemistry: Henri B. Kagan & Kenso Soai (4).,yes
+"Who won the 2026 Nobel Peace Prize for her efforts to promote peace and international law?
+শান্তি আৰু আন্তঃৰাষ্ট্ৰীয় আইন প্ৰচাৰৰ প্ৰচেষ্টাৰ বাবে ২০২৬ চনৰ নবেল শান্তি বঁটা কোনে লাভ কৰে?",Ngozi Okonjo-Iweala,Narges Mohammadi,Maria Corina Machado,Navanethem 'Navi' Pillay,D,Navanethem 'Navi' Pillay was awarded the 2026 Nobel Peace Prize for her efforts to promote peace and international law.,yes
+"Which two economists won the 2026 Sveriges Riksbank Prize in Economic Sciences?
+২০২৬ চনৰ অৰ্থনীতি বিজ্ঞানৰ নবেল বঁটা কোন দুজন অৰ্থনীতিবিদে লাভ কৰে?",Claudia Goldin and Joshua Angrist,Joel Mokyr and Philippe Aghion,Daron Acemoglu and Simon Johnson,Robert E. Hall and Michael Woodford,D,Robert E. Hall and Michael Woodford won the 2026 Economic Sciences Prize for microeconomic foundations of macroeconomic stabilisation.,yes
+"Assertion (A) and Reason (R) on the 2026 Nobel Prizes:
+২০২৬ চনৰ নবেল বঁটা সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): The 2026 Nobel Prize in Chemistry focused on non-linear effects and autocatalysis in asymmetric organic synthesis.
+Reason (R): Living organisms predominantly contain only one mirror-image form of chiral molecules, and Kagan & Soai's work helps explain how such chemical asymmetry can emerge.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R directly explains the scientific significance highlighted by the Royal Swedish Academy of Sciences.",yes
+"How many total individuals (laureates) received the six 2026 Nobel Prizes?
+২০২৬ চনৰ মুঠ ৬ টা নবেল বঁটা কিমানজন ব্যক্তিয়ে লাভ কৰিছে?",9 laureates,8 laureates,10 laureates,12 laureates,C,"Ten individuals received the 2026 Nobel Prizes (Physics: 1, Chemistry: 2, Medicine: 3, Literature: 1, Peace: 1, Economic Sciences: 2).",yes
+"Who won the 2026 Men's Ballon d'Or award at the London Palladium on 26 October 2026?
+২০২৬ চনৰ ২৬ অক্টোবৰত লণ্ডন পেলেডিয়ামত অনুষ্ঠিত অনুষ্ঠানত পুৰুষৰ বেলন ডি'অৰ (Ballon d'Or) ২০২৬ কোনে লাভ কৰে?",Lamine Yamal,Rodri,Kylian Mbappe,Harry Kane,D,England and Bayern Munich striker Harry Kane won his first Ballon d'Or (ahead of Mbappe and Yamal) after scoring 73 goals in the 2025-26 season.,yes
+"Consider the following statements regarding the 2026 Ballon d'Or Awards:
+২০২৬ চনৰ বেলন ডি'অৰ (Ballon d'Or) বঁটা সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. Harry Kane became the first English Men's Ballon d'Or winner in 25 years.
+2. Harry Kane also won the Men's Gerd Muller Trophy (Striker of the Year).
+3. Barcelona won Men's Club of the Year.",1 and 3 only,2 and 3 only,1 and 2 only,"1, 2 and 3",C,"Statements 1 and 2 are correct. Statement 3 is incorrect: Paris Saint-Germain won Men's Club of the Year, while Barcelona won Women's Club of the Year.",yes
+"Who won the 2026 Ballon d'Or Feminin (Women's Ballon d'Or), her third career award?
+কেৰিয়াৰৰ তৃতীয়বাৰৰ বাবে ২০২৬ চনৰ মহিলাৰ বেলন ডি'অৰ (Ballon d'Or Feminin) কোনে লাভ কৰে?",Aitana Bonmati,Ewa Pajor,Khadija Shaw,Alexia Putellas,D,Spain and Barcelona midfielder Alexia Putellas won her third Ballon d'Or Feminin at the 2026 ceremony in London.,yes
+"Which city hosted the 2026 Ballon d'Or ceremony — the first time it was held outside France or Switzerland?
+ফ্ৰান্স বা ছুইজাৰলেণ্ডৰ বাহিৰত প্ৰথমবাৰৰ বাবে ২০২৬ চনৰ বেলন ডি'অৰ অনুষ্ঠান কোনখন চহৰত অনুষ্ঠিত হৈছিল?",London,Milan,Madrid,Munich,A,The 2026 Ballon d'Or ceremony took place at the London Palladium in London on 26 October 2026.,yes
+"Match the 2026 Ballon d'Or category with its winner:
+২০২৬ চনৰ বেলন ডি'অৰ (Ballon d'Or) শিতানসমূহৰ সৈতে বিজয়ীসকলক মিলাওক:
+Trophy / Award — Winner
+A. Men's Ballon d'Or -> 1. Unai Simon
+B. Women's Ballon d'Or -> 2. Lamine Yamal
+C. Men's Kopa Trophy -> 3. Alexia Putellas
+D. Men's Yashin Trophy -> 4. Harry Kane","A-4, B-2, C-3, D-1","A-1, B-3, C-2, D-4","A-3, B-4, C-2, D-1","A-4, B-3, C-2, D-1",D,Men's Ballon d'Or: Harry Kane (4); Women's: Alexia Putellas (3); Kopa Trophy: Lamine Yamal (2); Yashin Trophy: Unai Simon (1).,yes
+"Who won the 2026 Men's Kopa Trophy (best young player under 21) for a third time?
+তৃতীয়বাৰৰ বাবে ২০২৬ চনৰ পুৰুষৰ কোপা ট্ৰফী (Kopa Trophy) কোনে লাভ কৰে?",Jude Bellingham,Pau Cubarsi,Lamine Yamal,Vicky Lopez,C,"Barcelona's Lamine Yamal won his third Men's Kopa Trophy, while Vicky Lopez won her second Women's Kopa Trophy.",yes
+"Which goalkeeper won the 2026 Men's Yashin Trophy?
+২০২৬ চনৰ পুৰুষৰ য়াছিন ট্ৰফী (Yashin Trophy) কোনগৰাকী গ'লৰক্ষকে লাভ কৰে?",Gianluigi Donnarumma,Unai Simon,Cata Coll,Emiliano Martinez,B,Spain's Unai Simon won the 2026 Men's Yashin Trophy (and Cata Coll won the Women's Yashin Trophy).,yes
+"Assertion (A) and Reason (R) on the 2026 Ballon d'Or venue:
+২০২৬ চনৰ বেলন ডি'অৰ অনুষ্ঠানৰ স্থান সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): The 2026 Ballon d'Or ceremony set a historic venue milestone.
+Reason (R): Held at the London Palladium on 26 October 2026, it was the first time the ceremony took place outside France or Switzerland.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R explains why the 2026 London Palladium ceremony was historic.",yes
+"Which country held the G20 Presidency in 2026 (hosting the G20 Trade Ministers' Meeting in Milwaukee)?
+২০২৬ চনত জি-২০ (G20)-ৰ সভাপতিত্ব কোনখন দেশে কৰিছিল (যিয়ে মিলৱাকিত বাণিজ্য মন্ত্ৰীৰ বৈঠক আয়োজন কৰিছিল)?",Brazil,France,United States,South Africa,C,The United States held the 2026 G20 Presidency (India held it in 2023).,yes
+"What was the slogan of the People's Plan Campaign (PPC) 2026-27 launched via Special Gram Sabhas on 2 October 2026?
+২০২৬ চনৰ ২ অক্টোবৰত বিশেষ গ্ৰাম সভাৰ জৰিয়তে আৰম্ভ কৰা 'পিপলছ প্লেন কেম্পেইন' (PPC) ২০২৬-২৭-ৰ শ্লোগান কি আছিল?","Gramin Vikas, Rashtra Nirman","Hamara Gaon, Hamari Yojana","Viksit Gaon, Samarth Bharat","Sabki Yojana, Sabka Vikas",D,"PPC 2026-27 ('Sabki Yojana, Sabka Vikas') guides Gram Panchayats in preparing Gram Panchayat Development Plans (GPDPs) for FY 2027-28.",yes
+"Consider the following statements regarding October 2026 Government of India initiatives (PIB):
+২০২৬ চনৰ অক্টোবৰত ভাৰত চৰকাৰৰ পদক্ষেপসমূহ (PIB) সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. The PM E-DRIVE Scheme (Rs. 11,900 crore outlay) was extended to March 2028.
+2. Under the Digital Agriculture Mission, India crossed 11 crore Farmer IDs.
+3. Exempted FASTag guidelines for Divyangjan with 70%-100% disability are valid for 1 year only.",1 and 3 only,1 and 2 only,"1, 2 and 3",2 and 3 only,B,Statements 1 and 2 are correct. Statement 3 is incorrect: FASTag issued to persons with 70% to 100% disability is valid for 5 years (40% to <70% is valid for 3 years).,yes
+"Match the 2026 Nobel Prize field with its key discovery/topic:
+২০২৬ চনৰ নবেল বঁটাৰ ক্ষেত্ৰসমূহৰ সৈতে আৱিষ্কাৰৰ বিষয়সমূহ মিলাওক:
+Field — Key Discovery / Citation
+A. Physics -> 1. Optogenetics & light-gated ion channels
+B. Medicine -> 2. Microeconomic foundations of macro stabilisation
+C. Chemistry -> 3. IceCube high-energy astrophysical neutrinos
+D. Economics -> 4. Autocatalysis in asymmetric organic synthesis","A-1, B-3, C-4, D-2","A-3, B-4, C-1, D-2","A-2, B-1, C-4, D-3","A-3, B-1, C-4, D-2",D,Physics: IceCube neutrinos (3); Medicine: Optogenetics (1); Chemistry: Autocatalysis (4); Economics: Microfoundations of macro stabilisation (2).,yes
+"What was the theme of National Voluntary Blood Donation Day 2026 observed on 1 October 2026?
+২০২৬ চনৰ ১ অক্টোবৰত উদযাপিত ৰাষ্ট্ৰীয় স্বেচ্ছামূলক ৰক্তদান দিৱসৰ বিষয়বস্তু কি আছিল?",Safe Blood for All,One Drop of Humanity. Give Blood. Save Lives.,"Donate Blood, Keep the World Beating","Give Blood, Share Life",B,MoHFW's Blood Transfusion Services Division observed National Voluntary Blood Donation Day on 1 October 2026 under the theme 'One Drop of Humanity. Give Blood. Save Lives.',yes
+"Consider the following statements regarding the 2026 Nobel Prize in Physiology or Medicine:
+২০২৬ চনৰ চিকিৎসা বিজ্ঞানৰ নবেল বঁটা সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It was shared by three scientists: Karl Deisseroth, Peter Hegemann, and Georg Nagel.
+2. Optogenetics uses light-sensitive algal proteins to control nerve cells.
+3. It was awarded for discovering the mechanism of peripheral immune tolerance.",1 and 3 only,1 and 2 only,"1, 2 and 3",2 and 3 only,B,Statements 1 and 2 are correct. Statement 3 is incorrect: peripheral immune tolerance was the 2025 Medicine Nobel Prize.,yes
+"Assertion (A) and Reason (R) on revised Divyangjan FASTag guidelines (2 October 2026):
+দিব্যাংগজনৰ বাবে সংশোধিত FASTag নিৰ্দেশনাৱলী সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): From 2 October 2026, the validity period of exempted FASTag for Divyangjan varies with disability percentage.
+Reason (R): Persons with 70%-100% disability receive 5-year validity, while those with 40% to under 70% receive 3-year validity.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R provides the exact validity tiers announced in the PIB guidelines effective 2 October 2026.",yes
+"Which city and country hosted the UN Climate Change Conference (COP31) from 9 to 20 November 2026?
+২০২৬ চনৰ ৯-২০ নৱেম্বৰত অনুষ্ঠিত ৰাষ্ট্ৰসংঘৰ জলবায়ু পৰিৱৰ্তন সন্মিলন (COP31) কোনখন চহৰ আৰু দেশে আয়োজন কৰিছিল?","Dubai, UAE","Belem, Brazil","Baku, Azerbaijan","Antalya, Turkiye",D,"COP31 took place in Antalya, Turkiye from 9 to 20 November 2026 (following COP29 in Baku and COP30 in Belem).",yes
+"Who won the 2026 Booker Prize on 9 November 2026 for the novel 'The End of Everything'?
+'The End of Everything' উপন্যাসখনৰ বাবে ২০২৬ চনৰ ৯ নৱেম্বৰত বুকাৰ বঁটা (Booker Prize) কোনে লাভ কৰে?",Douglas Stuart,M. John Harrison,Marlon James,Elizabeth Strout,B,"UK author M. John Harrison won the 2026 Booker Prize (worth GBP 50,000) for 'The End of Everything', published by Serpent's Tail.",yes
+"Consider the following statements regarding the 57th IFFI 2026 in Goa:
+গোৱাত অনুষ্ঠিত ৫৭ সংখ্যক IFFI ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. Aanand L. Rai served as the International Jury Chairperson.
+2. Maya O'Rourke won Silver Peacock for Best Actor (Female) for 'The Meltdown'.
+3. 'Hanuman Ansh' won Best Debut Director of an Indian Feature Film (Dr. Vishal Chaturvedi).",1 and 2 only,1 and 3 only,2 and 3 only,"1, 2 and 3",D,"All three statements (1, 2, and 3) are correct based on the official IFFI 2026 winners list.",yes
+"At age 81, what historic record did M. John Harrison set by winning the 2026 Booker Prize?
+৮১ বছৰ বয়সত ২০২৬ চনৰ বুকাৰ বঁটা জয় কৰি এম. জন হেৰিছনে কোনটো ঐতিহাসিক অভিলেখ গঢ়িলে?",First winner to decline the prize money,First author to win both Booker and Nobel in the same year,First science-fiction writer to win three times,Oldest author to win in the history of the Booker Prize,D,"At age 81, M. John Harrison became the oldest author to win in the history of the Booker Prize.",yes
+"Which film won the Golden Peacock Award for Best Film at the 57th IFFI 2026 in Goa?
+গোৱাত অনুষ্ঠিত ৫৭ সংখ্যক আন্তঃৰাষ্ট্ৰীয় চলচ্চিত্ৰ মহোৎসৱ (IFFI) ২০২৬-ত শ্ৰেষ্ঠ ছবিৰ 'গ'ল্ডেন পিকক' (Golden Peacock) বঁটা কোনখন ছবিয়ে লাভ কৰে?",Rahma,The River Train,Aqui,Visitation,C,"The Portuguese-French film 'Aqui', directed by Tiago Guedes and produced by Paulo Branco, won the Golden Peacock for Best Film at the 57th IFFI 2026.",yes
+"Match the 57th IFFI 2026 award with its winning film:
+৫৭ সংখ্যক IFFI ২০২৬-ৰ বঁটাসমূহৰ সৈতে বিজয়ী ছবিসমূহ মিলাওক:
+IFFI 2026 Award — Film
+A. Golden Peacock (Best Film) -> 1. The River Train (Argentina)
+B. Silver Peacock - Best Director -> 2. Rahma (Turkey)
+C. Special Jury Award -> 3. Aqui (Portugal-France)
+D. ICFT-UNESCO Gandhi Medal -> 4. Visitation (Germany)","A-2, B-4, C-1, D-3","A-4, B-3, C-1, D-2","A-3, B-1, C-4, D-2","A-3, B-4, C-1, D-2",D,Golden Peacock: Aqui (3); Best Director: Visitation (4); Special Jury Award: The River Train (1); Gandhi Medal: Rahma (2).,yes
+"Who won the Silver Peacock for Best Actor (Male) at the 57th IFFI 2026?
+৫৭ সংখ্যক IFFI ২০২৬-ত শ্ৰেষ্ঠ পুৰুষ অভিনেতাৰ 'চিলভাৰ পিকক' (Silver Peacock) বঁটা কোনে লাভ কৰে?",Kartik Aaryan,Mammootty,Volker Schlondorff,Rishab Shetty,D,"Actor-filmmaker Rishab Shetty won the Silver Peacock for Best Actor (Male) for 'Kantara: A Legend - Chapter 1', which also received a Special Jury Mention.",yes
+"What was the official theme of the 57th International Film Festival of India (IFFI) held in Goa (20-28 November 2026)?
+২০২৬ চনৰ ২০-২৮ নৱেম্বৰত গোৱাত অনুষ্ঠিত ৫৭ সংখ্যক IFFI-ৰ আনুষ্ঠানিক বিষয়বস্তু (Theme) কি আছিল?",Young Filmmakers of Asia,Cinema for Peace,Stories Without Borders,Vasudhaiva Kutumbakam,C,The theme of the 57th IFFI 2026 was 'Stories Without Borders.',yes
+"Assertion (A) and Reason (R) on M. John Harrison's 2026 Booker Prize win:
+এম. জন হেৰিছনৰ বুকাৰ বঁটা ২০২৬ জয় সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): M. John Harrison created history at the 2026 Booker Prize ceremony in London.
+Reason (R): At age 81, he became the oldest author ever to win the Booker Prize, with a writing career spanning 60 years.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R directly explains the historic age record set by M. John Harrison in 2026.",yes
+"Which film won the ICFT-UNESCO Gandhi Medal at the 57th IFFI 2026?
+৫৭ সংখ্যক IFFI ২০২৬-ত ICFT-UNESCO গান্ধী পদক কোনখন ছবিয়ে লাভ কৰে?",Rahma (Turkey),The Meltdown (Chile),Hanuman Ansh (India),Aqui,A,"Turkish film 'Rahma', directed by Faysal Soysal, won the ICFT-UNESCO Gandhi Medal at IFFI 2026.",yes
+"Who won the 75th Miss Universe 2026 crown in San Juan, Puerto Rico on 24 November 2026?
+২০২৬ চনৰ ২৪ নৱেম্বৰত পুয়েৰ্ট' ৰিকোত অনুষ্ঠিত ৭৫ সংখ্যক মিছ ইউনিভাৰ্ছ ২০২৬ খিতাপ কোনে লাভ কৰে?",Melissa Nunez,Fatima Bosch,Jennifer Barreto,Clara Vegas,C,"Jennifer Barreto of Puerto Rico won Miss Universe 2026, becoming the first married woman and mother to win the crown.",yes
+"Consider the following statements regarding COP31 (November 2026):
+COP31 (নৱেম্বৰ ২০২৬) সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It was held in Antalya, Turkiye from 9 to 20 November 2026.
+2. UN Secretary-General urged advancing a new 'Climate Justice Compact' and the 'Early Warnings for All' initiative.
+3. COP31 was hosted by the United States in New York.",2 and 3 only,1 and 2 only,1 and 3 only,"1, 2 and 3",B,"Statements 1 and 2 are correct. Statement 3 is incorrect: COP31 was hosted in Antalya, Turkiye.",yes
+"Who represented India at the 75th Miss Universe 2026 pageant (finishing in the Top 30)?
+৭৫ সংখ্যক মিছ ইউনিভাৰ্ছ ২০২৬ প্ৰতিযোগিতাত ভাৰতক কোনে প্ৰতিনিধিত্ব কৰিছিল (যিয়ে শীৰ্ষ ৩০-ত স্থান লাভ কৰে)?",Rhea Singha,Shweta Sharda,Divita Rai,Kaziah Liz Mejo,D,India's Kaziah Liz Mejo placed in the Top 30 at Miss Universe 2026.,yes
+"Which country did India defeat 2-1 in the final on 17 November 2026 to win the SAFF Championship 2026 title?
+২০২৬ চনৰ ১৭ নৱেম্বৰত অনুষ্ঠিত চাফ (SAFF) চেম্পিয়নশ্বিপ ২০২৬-ৰ ফাইনেলত ভাৰতে কোনখন দেশক ২-১ গ'লত পৰাস্ত কৰি খিতাপ জয় কৰে?",Pakistan,Bangladesh,Maldives,Nepal,A,"India defeated Pakistan 2-1 in the final at the National Stadium in Dhaka, Bangladesh on 17 November 2026.",yes
+"Match the November 2026 major event with its host city:
+২০২৬ চনৰ নৱেম্বৰ মাহৰ প্ৰধান অনুষ্ঠানসমূহ স্থানৰ সৈতে মিলাওক:
+Event — Host City
+A. COP31 Climate Conference -> 1. San Juan, Puerto Rico
+B. 2026 Booker Prize Ceremony -> 2. Dhaka, Bangladesh
+C. 75th Miss Universe -> 3. Antalya, Turkiye
+D. SAFF Championship Final -> 4. London, UK","A-3, B-4, C-1, D-2","A-3, B-1, C-4, D-2","A-2, B-4, C-1, D-3","A-4, B-3, C-1, D-2",A,COP31: Antalya (3); Booker Prize: London (4); Miss Universe: San Juan (1); SAFF Final: Dhaka (2).,yes
+"Which city hosted the final of the 2026 SAFF Championship on 17 November 2026?
+২০২৬ চনৰ ১৭ নৱেম্বৰত চাফ (SAFF) চেম্পিয়নশ্বিপ ২০২৬-ৰ ফাইনেল খেল কোনখন চহৰত অনুষ্ঠিত হৈছিল?",Bengaluru,Male,Dhaka,Kathmandu,C,"The National Stadium in Dhaka, Bangladesh hosted the SAFF Championship 2026 final.",yes
+"Constitution Day (Samvidhan Diwas) is observed in India every year on 26 November to commemorate:
+প্ৰতি বছৰে ২৬ নৱেম্বৰত ভাৰতত সংবিধান দিৱস (Constitution Day) কিয় উদযাপন কৰা হয়?",The Constitution coming into force in 1950,Formation of the Drafting Committee in 1947,First general election of India in 1951,Adoption of the Constitution by the Constituent Assembly on 26 November 1949,D,Samvidhan Diwas on 26 November commemorates the adoption of the Constitution of India by the Constituent Assembly on 26 November 1949.,yes
+"Assertion (A) and Reason (R) on Jennifer Barreto winning Miss Universe 2026:
+জেনিফাৰ বাৰেট'ৱে মিছ ইউনিভাৰ্ছ ২০২৬ জয় কৰা সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): Jennifer Barreto's Miss Universe 2026 victory marked a historic first for the pageant.
+Reason (R): She became the first married woman and mother to win the Miss Universe crown.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R accurately explains why Jennifer Barreto's win was historic.",yes
+"Who chaired the judging panel of the 2026 Booker Prize?
+২০২৬ চনৰ বুকাৰ বঁটাৰ বিচাৰক মণ্ডলীৰ অধ্যক্ষ কোন আছিল?",Raymond Antrobus,Mary Beard,Jarvis Cocker,Patricia Lockwood,B,"Classicist, writer, and broadcaster Mary Beard chaired the five-member judging panel of the 2026 Booker Prize.",yes
+"Which web series won the Best Web Series (OTT) Award at the 57th IFFI 2026?
+৫৭ সংখ্যক IFFI ২০২৬-ত শ্ৰেষ্ঠ ৱেব ছিৰিজ (OTT) বঁটা কোনখন ছিৰিজে লাভ কৰে?",Made in India: A Titan Story,Panchayat Season 4,Scam 2003,Family Man Season 3,A,'Made in India: A Titan Story' (directed by Robbie Grewal) won the Best Web Series (OTT) Award carrying Rs. 10 lakh.,yes
+"Consider the following statements regarding the 2026 Booker Prize:
+২০২৬ চনৰ বুকাৰ বঁটা সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. The ceremony took place at Old Billingsgate, London on 9 November 2026.
+2. 'The End of Everything' (198 pages) was the shortest book among the finalists.
+3. It was the third Booker Prize win for independent publisher Serpent's Tail.",1 and 2 only,"1, 2 and 3",2 and 3 only,1 and 3 only,A,Statements 1 and 2 are correct. Statement 3 is incorrect: it was the FIRST Booker win for independent publisher Serpent's Tail.,yes
+"Match the India Miss Universe winner with her winning year:
+ভাৰতৰ মিছ ইউনিভাৰ্ছ বিজয়ীসকলক তেওঁলোকৰ চনৰ সৈতে মিলাওক:
+Indian Miss Universe — Year
+A. Sushmita Sen -> 1. 2021
+B. Lara Dutta -> 2. 1994
+C. Harnaaz Sandhu -> 3. 2000","A-1, B-3, C-2","A-2, B-3, C-1","A-2, B-1, C-3","A-3, B-2, C-1",B,"Sushmita Sen (1994), Lara Dutta (2000), and Harnaaz Sandhu (2021).",yes
+"Who won the Silver Peacock for Best Director at the 57th IFFI 2026?
+৫৭ সংখ্যক IFFI ২০২৬-ত শ্ৰেষ্ঠ পৰিচালকৰ 'চিলভাৰ পিকক' বঁটা কোনে লাভ কৰে?",Aanand L. Rai,Volker Schlondorff,Tiago Guedes,Ashutosh Gowariker,B,German filmmaker Volker Schlondorff won the Silver Peacock for Best Director for his film 'Visitation'.,yes
+"Consider the following statements regarding Miss Universe 2026:
+মিছ ইউনিভাৰ্ছ ২০২৬ সন্দৰ্ভত তলৰ উক্তিবোৰ বিবেচনা কৰক:
+1. It was the 75th edition of the pageant, held in San Juan, Puerto Rico.
+2. Jennifer Barreto succeeded Fatima Bosch of Mexico (2025 winner).
+3. India has won the Miss Universe title four times so far.",2 and 3 only,1 and 2 only,1 and 3 only,"1, 2 and 3",B,"Statements 1 and 2 are correct. Statement 3 is incorrect: India has won Miss Universe 3 times (Sushmita Sen 1994, Lara Dutta 2000, Harnaaz Sandhu 2021).",yes
+"Assertion (A) and Reason (R) on Constitution Day (26 November) in India:
+ভাৰতৰ সংবিধান দিৱস (২৬ নৱেম্বৰ) সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) বিবেচনা কৰক:
+Assertion (A): India observes Constitution Day (Samvidhan Diwas) on 26 November every year.
+Reason (R): On 26 November 1949, the Constituent Assembly formally adopted the Constitution of India.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is not the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are true, and R correctly explains why 26 November is celebrated as Constitution Day (it came into force on 26 January 1950).",yes
+"On which date did President Droupadi Murmu give assent to the Constitution (107th Amendment) Act, 2026?
+ৰাষ্ট্ৰপতি দ্ৰৌপদী মুৰ্মুৱে কোন তাৰিখে সংবিধান (১০৭ সংখ্যক সংশোধনী) আইন, ২০২৬-ত সন্মতি প্ৰদান কৰে?",12 December 2026,10 December 2026,1 December 2026,3 December 2026,A,"President Droupadi Murmu gave her assent to the Constitution (107th Amendment) Act, 2026 on 12 December 2026 after 14 of 28 states ratified it by 10 December 2026.",yes
+"What was the Bill number of the Constitution (107th Amendment) Act, 2026 when introduced in the Lok Sabha on 30 November 2026?
+২০২৬ চনৰ ৩০ নৱেম্বৰত লোকসভাত উত্থাপন কৰা সংবিধান (১০৭ সংখ্যক সংশোধনী) আইন, ২০২৬-ৰ বিধেয়ক নম্বৰ কি আছিল?",135th Amendment Bill (Bill No. 165 of 2026),132nd Amendment Bill (Bill No. 158 of 2026),128th Amendment Bill (Bill No. 124 of 2026),130th Amendment Bill (Bill No. 142 of 2026),B,"It was introduced in the Lok Sabha on 30 November 2026 by Law Minister Arjun Ram Meghwal as the Constitution (132nd Amendment) Bill, 2026 (Bill No. 158 of 2026).",yes
+"Consider the following statements regarding the Constitution (107th Amendment) Act, 2026:
+সংবিধান (১০৭ সংখ্যক সংশোধনী) আইন, ২০২৬ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It is part of a three-Act package alongside the Delimitation (Second) Act, 2026 and Union Territories Laws (Amendment) Second Act, 2026.
+2. Assam was among the first five states to ratify the amendment starting 7 December 2026.
+3. The maximum strength of State Assemblies under Article 170 is raised to 650.",1 and 2 only,2 and 3 only,"1, 2 and 3",1 and 3 only,C,"All three statements are correct. Assam joined Bihar, MP, Andhra Pradesh, and Manipur as the first five ratifying states, and Article 170 State Assembly cap is raised to 650.",yes
+"By what voting margin was the Constitution (107th Amendment) Bill passed in the Lok Sabha on 1 December 2026?
+২০২৬ চনৰ ১ ডিচেম্বৰত লোকসভাত সংবিধান (১০৭ সংখ্যক সংশোধনী) বিধেয়কখন কিমান ভোটৰ ব্যৱধানত গৃহীত হৈছিল?",454-2,177-65,310-140,363-166,D,"The Bill passed the Lok Sabha by 363-166 on 1 December 2026, and subsequently passed the Rajya Sabha by 177-65 on 3 December 2026.",yes
+"Match the 2026 TIME Honours with their respective recipients:
+২০২৬ চনৰ টাইম (TIME) সন্মানসমূহক সংশ্লিষ্ট বিজয়ীসকলৰ সৈতে মিলাওক:
+TIME Honour (2026) — Recipient
+1. Person of the Year -> A. Jalen Brunson
+2. Icon of the Year -> B. Dario Amodei
+3. Athlete of the Year -> C. Sienna Spiro
+4. Breakthrough of the Year -> D. Bad Bunny","1-C, 2-D, 3-A, 4-B","1-B, 2-A, 3-D, 4-C","1-D, 2-B, 3-A, 4-C","1-B, 2-D, 3-A, 4-C",D,"Dario Amodei (Person of the Year), Bad Bunny (Icon), Jalen Brunson (Athlete), and Sienna Spiro (Breakthrough).",yes
+"Under the Constitution (107th Amendment) Act, 2026, what is the revised maximum strength of the Lok Sabha (States + UTs)?
+সংবিধান (১০৭ সংখ্যক সংশোধনী) আইন, ২০২৬ অনুসৰি লোকসভাৰ সৰ্বোচ্চ সদস্য সংখ্যা (ৰাজ্য + কেন্দ্ৰীয় শাসিত অঞ্চল) কিমানলৈ বৃদ্ধি কৰা হৈছে?",850 (815 + 35),750 (720 + 30),900 (860 + 40),800 (765 + 35),A,"With a 50% seat increase across each State/UT until 2051, the Lok Sabha maximum strength is raised to 815 (States) + 35 (UTs) = 850 (up from 530 + 20).",yes
+"Read the Assertion (A) and Reason (R) regarding the Constitution (107th Amendment) Act, 2026:
+সংবিধান (১০৭ সংখ্যক সংশোধনী) আইন, ২০২৬ সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) পঢ়ক:
+Assertion (A): One-third (33%) women's reservation in the Lok Sabha and State Assemblies takes effect after the first delimitation upon commencement of the 107th Amendment.
+Reason (R): It replaces the timing clause in Article 334A of the 106th Amendment and provides an initial duration of 15 years.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both statements are true and R correctly explains A. Special provisions for ST seats in 5 North-Eastern States also continue until 2051.,yes
+"Which Union Territory joins Delhi and Puducherry in the Presidential Electoral College under the 107th Amendment Act, 2026?
+১০৭ সংখ্যক সংবিধান সংশোধনী আইন, ২০২৬-ৰ অধীনত ৰাষ্ট্ৰপতিৰ নিৰ্বাচকমণ্ডলীত দিল্লী আৰু পুডুচেৰীৰ লগতে কোনখন কেন্দ্ৰীয় শাসিত অঞ্চল অন্তৰ্ভুক্ত হৈছে?",Chandigarh,Jammu & Kashmir,Ladakh,Andaman & Nicobar Islands,B,"Jammu & Kashmir joins Delhi and Puducherry in the Presidential Electoral College under the 107th Constitutional Amendment Act, 2026.",yes
+"How many total recipients were selected for the Assam Literary Awards and Pensions 2026-27 announced on 3 December 2026?
+২০২৬ চনৰ ৩ ডিচেম্বৰত ঘোষিত অসম সাহিত্য বঁটা আৰু পেঞ্চন ২০২৬-২৭-ৰ বাবে মুঠ কিমানগৰাকী ব্যক্তি নিৰ্বাচিত হৈছে?",40 (30 Awards + 10 Pensions),30 (22 Awards + 8 Pensions),27 (20 Awards + 7 Pensions),35 (27 Awards + 8 Pensions),D,"A total of 35 recipients were selected: 27 Literary Award recipients (Rs 50,000 one-time) and 8 Literary Pension recipients (Rs 8,000/month), under the 1974 Rules.",yes
+"Which of the following statements about the Assam Literary Awards 2026-27 are correct?
+অসম সাহিত্য বঁটা ২০২৬-২৭ সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. They were announced by the Higher Education Department under the Assam Literary Award and Pension Rules, 1974.
+2. Each of the 27 Literary Award recipients receives a one-time grant of Rs 50,000.
+3. Language breakdown of the 27 Awards is Assamese (22), Bodo (3), Bengali (1), and Dimasa (1).",1 and 3 only,2 and 3 only,1 and 2 only,"1, 2 and 3",D,"All three statements are correct. The 27 awards span Assamese (22), Bodo (3), Bengali (1), and Dimasa (1), with Governor approval.",yes
+"What is the monthly pension amount provided under the Assam Literary Pensions 2026-27?
+অসম সাহিত্য পেঞ্চন ২০২৬-২৭-ৰ অধীনত প্ৰদান কৰা মাহিলী পেঞ্চনৰ পৰিমাণ কিমান?","Rs 5,000 per month","Rs 12,000 per month","Rs 8,000 per month","Rs 10,000 per month",C,"Assam Literary Pension recipients receive Rs 8,000 per month, while Literary Award recipients receive a one-time grant of Rs 50,000.",yes
+"Who was named TIME Person of the Year 2026 on 10 December 2026?
+২০২৬ চনৰ ১০ ডিচেম্বৰত টাইম (TIME) আলোচনীয়ে কাক 'পাৰ্চন অৱ দ্য ইয়েৰ ২০২৬' হিচাপে ঘোষণা কৰে?",Satya Nadella,Dario Amodei,Jensen Huang,Sam Altman,B,"Dario Amodei, Co-founder and CEO of Anthropic, was named the 2026 TIME Person of the Year on 10 December 2026 (following 2025's 'The Architects of AI').",yes
+"Match the Assam Literary Awards 2026-27 categories with their counts:
+অসম সাহিত্য বঁটা ২০২৬-২৭-ৰ শ্ৰেণীসমূহক সংখ্যাৰ সৈতে মিলাওক:
+Category — Count
+1. Total Literary Awards (Rs 50,000) -> A. 22
+2. Total Literary Pensions (Rs 8,000/mo) -> B. 3
+3. Assamese-language Awards -> C. 27
+4. Bodo-language Awards -> D. 8","1-C, 2-A, 3-D, 4-B","1-C, 2-D, 3-A, 4-B","1-A, 2-D, 3-C, 4-B","1-D, 2-C, 3-A, 4-B",B,"Total Literary Awards = 27, Total Literary Pensions = 8, Assamese-language Awards = 22, and Bodo-language Awards = 3 (plus 1 Bengali and 1 Dimasa).",yes
+"Who won the TIME Athlete of the Year 2026 honour alongside Dario Amodei?
+ডাৰিঅ' আম'দেইৰ লগতে ২০২৬ চনৰ টাইম 'এথলীট অৱ দ্য ইয়েৰ' সন্মান কোনে লাভ কৰে?",Nathan Fielder,Jalen Brunson,Bad Bunny,Sienna Spiro,B,"Jalen Brunson was named TIME Athlete of the Year 2026; Bad Bunny (Icon), Nathan Fielder (Entertainer), and Sienna Spiro (Breakthrough).",yes
+"Read the Assertion (A) and Reason (R) regarding Assam's ratification of the 107th Amendment Act, 2026:
+১০৭ সংখ্যক সংবিধান সংশোধনী আইন, ২০২৬-ত অসমৰ অনুমোদন সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) পঢ়ক:
+Assertion (A): The Constitution (107th Amendment) Act, 2026 required ratification by at least half of India's state legislatures before Presidential assent.
+Reason (R): Amendments affecting federal provisions such as representation of states in Parliament and the Presidential Electoral College require state ratification under Article 368(2).","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Under Article 368(2), ratification by at least half of the states (14 of 28) is mandatory for federal changes; 14 states ratified by 10 December 2026, with Assam among the first five.",yes
+"Which Indian village was named a Best Tourism Village 2026 by UN Tourism on 10 December 2026?
+২০২৬ চনৰ ১০ ডিচেম্বৰত ৰাষ্ট্ৰসংঘৰ পৰ্যটন সংস্থাই (UN Tourism) ভাৰতৰ কোনখন গাঁৱক 'শ্ৰেষ্ঠ পৰ্যটন গাঁও ২০২৬' হিচাপে ঘোষণা কৰে?",Ahobilam (Andhra Pradesh),Pochampally (Telangana),Dhordo (Gujarat),Dholavira (Gujarat),D,"Dholavira on Khadir Island in Gujarat's Great Rann of Kutch (UNESCO site since 2021, locally Kotada) was named Best Tourism Village 2026 at the 6th edition in Buenos Aires, Argentina.",yes
+"Which Indian destination was selected for the UN Tourism Best Tourism Villages Upgrade Programme 2026?
+UN Tourism-ৰ 'বেষ্ট টুৰিজম ভিলেজ আপগ্ৰেড প্ৰগ্ৰেম ২০২৬'-ৰ বাবে ভাৰতৰ কোনটো স্থান নিৰ্বাচিত হৈছে?","Majuli, Assam","Mawlynnong, Meghalaya","Ahobilam, Andhra Pradesh","Dholavira, Gujarat",C,"Ahobilam, located in the Nallamala Hills of Nandyal district, Andhra Pradesh, was selected for the Best Tourism Villages Upgrade Programme 2026.",yes
+"Consider the following statements about Dholavira:
+ধোলাবীৰা (Dholavira) সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It is located on Khadir Island in the Great Rann of Kutch, Gujarat, and is locally known as Kotada.
+2. It has been a UNESCO World Heritage Site since 2021.
+3. Before Dholavira, Pochampally (2021) and Dhordo (2023) were earlier Indian UN Tourism Best Tourism Village winners.","1, 2 and 3",1 only,1 and 2 only,2 and 3 only,A,"All three statements are accurate. Dholavira joined Pochampally (Telangana, 2021) and Dhordo (Gujarat, 2023) as India's UN Tourism Best Tourism Villages.",yes
+"What is the name of the first fully indigenous AK-203 assault rifle handed over to the Raksha Mantri on 12 December 2026?
+২০২৬ চনৰ ১২ ডিচেম্বৰত প্ৰতিৰক্ষা মন্ত্ৰীক হস্তান্তৰ কৰা প্ৰথমটো সম্পূৰ্ণ থলুৱা AK-203 এছল্ট ৰাইফলৰ নাম কি?",ASHANI,PRACHAND,ZORAWAR,SHER,D,"'SHER', the first fully indigenous AK-203 assault rifle manufactured under the Uttar Pradesh Defence Industrial Corridor (IRRPL), was handed over on 12 December 2026.",yes
+"Match the December 2026 milestones with their associated organisation or location:
+২০২৬ চনৰ ডিচেম্বৰৰ গুৰুত্বপূৰ্ণ ঘটনাসমূহক সংশ্লিষ্ট সংস্থা বা স্থানৰ সৈতে মিলাওক:
+Milestone — Organisation / Location
+1. Dholavira (Best Tourism Village) -> A. PFRDA
+2. 'SHER' AK-203 rifle -> B. Buenos Aires ceremony
+3. APY 10 crore enrolments -> C. UP Defence Corridor (IRRPL)
+4. Constitution 107th Amendment -> D. 14 states ratified by 10 Dec","1-B, 2-C, 3-A, 4-D","1-A, 2-C, 3-B, 4-D","1-C, 2-B, 3-A, 4-D","1-B, 2-D, 3-A, 4-C",A,"Dholavira (UN Tourism 6th edition, Buenos Aires), 'SHER' (UP Defence Corridor / IRRPL), APY 10 crore (PFRDA), 107th Amendment (14 of 28 states ratified by 10 Dec 2026).",yes
+"Which milestone did the Atal Pension Yojana (APY) cross as of 16 December 2026?
+২০২৬ চনৰ ১৬ ডিচেম্বৰলৈকে অটল পেঞ্চন যোজনাই (APY) কোনটো মাইলৰ খুঁটি অতিক্ৰম কৰে?",10 crore gross enrolments,7.5 crore gross enrolments,12 crore gross enrolments,5 crore gross enrolments,A,"Administered by PFRDA, the Atal Pension Yojana (APY) crossed 10 crore gross enrolments as of 16 December 2026.",yes
+"How many Bills were passed by both Houses of Parliament during the Winter Session 2026 (21-30 December 2026)?
+২০২৬ চনৰ শীতকালীন অধিৱেশনত (২১-৩০ ডিচেম্বৰ) সংসদৰ দুয়োখন সদনত মুঠ কেইখন বিধেয়ক গৃহীত হয়?",5 Bills,7 Bills,11 Bills,9 Bills,B,"During the 7 sittings of the Winter Session 2026 (21-30 December 2026), Parliament passed 7 Bills in both Houses, including GST, Anti-Doping, and Railways (Amendment) Bills.",yes
+"Consider the following statements about the Winter Session of Parliament 2026:
+২০২৬ চনৰ সংসদৰ শীতকালীন অধিৱেশন সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. It ran from 21 to 30 December 2026 with 7 sittings over 10 days.
+2. Passed Bills included CGST, IGST & UTGST (Amendment) Bills 2026 and the National Anti-Doping (Amendment) Bill 2026.
+3. The Railways (Amendment) Bill 2026 focuses on high-speed rail and safety framework.",1 and 3 only,1 and 2 only,"1, 2 and 3",2 and 3 only,C,All three statements are correct per PIB release PRID 2357125 on the Winter Session 2026 (adjourned sine-die on 30 December 2026).,yes
+"Read the Assertion (A) and Reason (R) regarding Dholavira and UN Tourism:
+ধোলাবীৰা আৰু UN Tourism সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) পঢ়ক:
+Assertion (A): Dholavira is India's first village ever to receive recognition from UN Tourism.
+Reason (R): Pochampally (Telangana, 2021) and Dhordo (Gujarat, 2023) were earlier named Best Tourism Villages by UN Tourism.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,Assertion (A) is false because Dholavira is NOT the first Indian village recognised by UN Tourism; Pochampally (2021) and Dhordo (2023) won earlier (so Reason R is true).,yes
+"Which city hosted the 6th edition of the UN Tourism Best Tourism Villages ceremony in December 2026?
+২০২৬ চনৰ ডিচেম্বৰত UN Tourism-ৰ ৬ষ্ঠ সংখ্যক 'বেষ্ট টুৰিজম ভিলেজ' অনুষ্ঠান কোনখন চহৰত অনুষ্ঠিত হৈছিল?","Paris, France","Geneva, Switzerland","Madrid, Spain","Buenos Aires, Argentina",D,"While UN Tourism HQ is in Madrid, Spain, the 6th edition awards ceremony announcing Dholavira was held in Buenos Aires, Argentina on 10 December 2026.",yes
+"Who won the 2026 Nobel Prize in Peace?
+২০২৬ চনৰ শান্তিৰ নোবেল বঁটা কোনে লাভ কৰে?",Maria Corina Machado,Tommy Koh,Navanethem 'Navi' Pillay,Anne Carson,C,Navanethem 'Navi' Pillay won the 2026 Nobel Peace Prize for efforts to promote peace and international law. (Maria Corina Machado won in 2025.),yes
+"Which Indian heritage site was inscribed as India's 45th UNESCO World Heritage Site on 25 July 2026?
+২০২৬ চনৰ ২৫ জুলাইত ভাৰতৰ ৪৫ সংখ্যক ইউনেস্ক' বিশ্ব ঐতিহ্য ক্ষেত্ৰ হিচাপে কোনটো স্থান অন্তৰ্ভুক্ত কৰা হয়?",Dholavira,Sarnath,Lothal,Moidams of Charaideo,B,"Sarnath (Chaukhandi Stupa and Archaeological Remains of Sarnath, UP) became India's 45th UNESCO World Heritage Site at the 48th World Heritage Committee session in Varanasi.",yes
+"Consider the following statements regarding Assam's major achievements in 2026:
+২০২৬ চনত অসমৰ মুখ্য সফলতাসমূহ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Assam won 5 Padma Shri awards in 2026 (Haricharan Saikia, Jogesh Deuri, Kabindra Purkayastha, Nuruddin Ahmed, Pokhila Lekthepi).
+2. Kumar Bhaskar Varma Setu (1.24 km, 6-lane extradosed bridge) connecting Guwahati & North Guwahati was inaugurated on 14 Feb 2026.
+3. Lovlina Borgohain won Silver at CWG 2026 Glasgow and Gold at the 20th Asian Games 2026.","1, 2 and 3",1 and 3 only,2 and 3 only,1 and 2 only,A,"All three statements are correct — making 2026 a landmark year for Assam in national honours, infrastructure, and international sports.",yes
+"Who won the 2026 Booker Prize at age 81, becoming the oldest winner in the prize's history?
+৮১ বছৰ বয়সত ২০২৬ চনৰ বুকাৰ বঁটা জয় কৰি ইতিহাসৰ আটাইতকৈ জ্যেষ্ঠ বিজয়ী হিচাপে কোন পৰিগণিত হয়?",Anne Carson,M. John Harrison,Yang Shuang-zi,David Szalay,B,UK author M. John Harrison won the 2026 Booker Prize for 'The End of Everything'. (Yang Shuang-zi won the International Booker Prize 2026 for 'Taiwan Travelogue'.),yes
+"Match the 2026 Tennis Grand Slams with their Women's Singles Champions:
+২০২৬ চনৰ টেনিছ গ্ৰেণ্ড শ্লেমসমূহক মহিলা একক বিজয়ীসকলৰ সৈতে মিলাওক:
+Grand Slam 2026 — Women's Singles Champion
+1. Australian Open -> A. Linda Noskova
+2. French Open -> B. Elena Rybakina
+3. Wimbledon -> C. Mirra Andreeva
+4. US Open -> D. Elena Rybakina (2nd Slam of 2026)","1-C, 2-B, 3-A, 4-D","1-B, 2-A, 3-C, 4-D","1-A, 2-C, 3-B, 4-D","1-B, 2-C, 3-A, 4-D",D,Elena Rybakina won both AO 2026 and US Open 2026; Mirra Andreeva (age 19) won French Open 2026; Linda Noskova won Wimbledon 2026.,yes
+"Which country defeated Argentina 1-0 (a.e.t.) to win the first 48-team FIFA World Cup 2026?
+প্ৰথম ৪৮-টীমৰ ফিফা বিশ্বকাপ ২০২৬-ৰ ফাইনেলত আৰ্জেন্টিনাক ১-০ গ'লত পৰাস্ত কৰি কোনখন দেশে খিতাপ জয় কৰে?",England,France,Brazil,Spain,D,"Spain beat Argentina 1-0 after extra time (Ferran Torres, 106th min) on 19 July 2026 at MetLife Stadium, New Jersey.",yes
+"Read the Assertion (A) and Reason (R) regarding India's 80th Independence Day (15 August 2026):
+ভাৰতৰ ৮০ সংখ্যক স্বাধীনতা দিৱস (১৫ আগষ্ট ২০২৬) সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) পঢ়ক:
+Assertion (A): The full version of India's National Song, Vande Mataram, was rendered for the first time during Independence Day celebrations at Red Fort in 2026.
+Reason (R): 2026 commemorates the 150th anniversary of Vande Mataram.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are true and R explains A. The 150th anniversary of 'Vande Mataram' was also the central theme of the 77th Republic Day (26 Jan 2026).,yes
+"Who won the Men's Singles title at both the French Open 2026 and US Open 2026?
+২০২৬ চনৰ ফ্ৰেন্স অ'পেন আৰু ইউ এছ অ'পেন দুয়োটাৰে পুৰুষৰ একক খিতাপ কোনে লাভ কৰে?",Carlos Alcaraz,Alexander Zverev,Jannik Sinner,Novak Djokovic,B,Alexander Zverev (Germany) won both Roland-Garros 2026 (his 1st Slam) and US Open 2026. Alcaraz won AO 2026; Sinner won Wimbledon 2026.,yes
+"Which team won both the 2026 ICC Men's T20 World Cup (beating New Zealand by 96 runs)?
+২০২৬ চনৰ ICC পুৰুষৰ T20 বিশ্বকাপ ফাইনেলত নিউজিলেণ্ডক ৯৬ ৰানত পৰাস্ত কৰি কোনটো দলে তৃতীয়বাৰ খিতাপ জয় কৰে?",South Africa,England,Australia,India,D,"Captained by Suryakumar Yadav, India scored 255/5 and beat New Zealand by 96 runs on 8 March 2026 in Ahmedabad (Sanju Samson: Player of the Tournament; Jasprit Bumrah: Final PoTM).",yes
+"Which of the following statements about the Constitution (107th Amendment) Act, 2026 are correct?
+সংবিধান (১০৭ সংখ্যক সংশোধনী) আইন, ২০২৬ সন্দৰ্ভত তলৰ কোনবোৰ উক্তি শুদ্ধ?
+1. President Droupadi Murmu gave assent on 12 December 2026 after 14 of 28 states ratified it (Assam among the first 5).
+2. It raises Lok Sabha max strength to 850 (815 States + 35 UTs) and State Assemblies max strength to 650 (Art. 170) until 2051.
+3. It brings Jammu & Kashmir into the Presidential Electoral College alongside Delhi and Puducherry.",1 and 3 only,2 and 3 only,"1, 2 and 3",1 and 2 only,C,All three statements are correct. It also implements 33% women's reservation after the first delimitation upon commencement (initial duration 15 years).,yes
+"Which Assamese film won Best Assamese Feature Film at the 72nd National Film Awards (2026)?
+৭২ সংখ্যক ৰাষ্ট্ৰীয় চলচ্চিত্ৰ বঁটাত (২০২৬) কোনখন অসমীয়া ছবিয়ে শ্ৰেষ্ঠ অসমীয়া পূৰ্ণদৈৰ্ঘ্য ছবিৰ বঁটা লাভ কৰে?",Juiphool,Village Rockstars 2,Emuthi Puthi,Ronga Tapu 1982,A,Juiphool (directed by Jadumoni Dutta) won Best Assamese Feature Film at the 72nd National Film Awards (Dadasaheb Phalke Award: Anant Nag; Best Feature Film: Article 370).,yes
+"What is the fiscal deficit target (as % of GDP) in the Union Budget 2026-27 presented on 1 February 2026?
+২০২৬ চনৰ ১ ফেব্ৰুৱাৰীত দাখিল কৰা কেন্দ্ৰীয় বাজেট ২০২৬-২৭-ত বিত্তীয় ঘাটিৰ লক্ষ্য (GDP-ৰ শতাংশ হিচাপে) কিমান নিৰ্ধাৰণ কৰা হৈছে?",4.1%,4.3%,4.8%,4.4%,B,"Fiscal deficit BE 2026-27 is 4.3% of GDP (down from RE 2025-26 of 4.4%), with total expenditure of Rs 53.5 lakh crore.",yes
+"Match the 2026 Nobel Prizes with their Laureates:
+২০২৬ চনৰ নোবেল বঁটাসমূহক বিজয়ীসকলৰ সৈতে মিলাওক:
+Nobel Prize 2026 — Laureate(s)
+1. Physics -> A. Anne Carson
+2. Medicine -> B. Francis Halzen
+3. Literature -> C. Navanethem 'Navi' Pillay
+4. Peace -> D. Karl Deisseroth, Peter Hegemann & Georg Nagel","1-B, 2-D, 3-A, 4-C","1-D, 2-B, 3-A, 4-C","1-C, 2-D, 3-A, 4-B","1-B, 2-A, 3-D, 4-C",A,"Physics: Francis Halzen (IceCube); Medicine: Deisseroth, Hegemann & Nagel (optogenetics); Literature: Anne Carson; Peace: Navi Pillay.",yes
+"Who became the Speaker of the 16th Assam Legislative Assembly on 21 May 2026?
+২০২৬ চনৰ ২১ মে'ত ১৬ সংখ্যক অসম বিধানসভাৰ অধ্যক্ষ হিচাপে কোনে দায়িত্বভাৰ গ্ৰহণ কৰে?",Wazed Ali Choudhury,Biswajit Daimary,Ajanta Neog,Ranjeet Kumar Dass,D,Ranjeet Kumar Dass (BJP) became Speaker of the 16th Assam Legislative Assembly after NDA won 102 of 126 seats (CM: Dr. Himanta Biswa Sarma; LoP: Wazed Ali Choudhury).,yes
+"Read the Assertion (A) and Reason (R) regarding the 2026 Winter Olympics:
+২০২৬ চনৰ শীতকালীন অলিম্পিক সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) পঢ়ক:
+Assertion (A): Milano Cortina 2026 became the first Olympic Winter Games officially co-hosted by two cities.
+Reason (R): Norway topped the medal table with a record 18 Gold medals (41 total medals).","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",B,"Both statements are true, but Norway's record medal tally does not explain why Italy co-hosted the Games across Milan and Cortina d'Ampezzo.",yes
+"How many total medals did India win to finish 4th at the 20th Asian Games 2026 in Aichi-Nagoya, Japan?
+জাপানৰ আইচি-নাগ'য়াত অনুষ্ঠিত ২০ সংখ্যক এছিয়ান গেমছ ২০২৬-ত ৪ৰ্থ স্থান লাভ কৰি ভাৰতে মুঠ কিমানটা পদক জয় কৰে?",107 medals,39 medals,85 medals,69 medals,C,"India won 85 medals (21 Gold, 27 Silver, 37 Bronze) to finish 4th at the 20th Asian Games 2026. (At CWG 2026 Glasgow, India won 39 medals to finish 4th.)",yes
+"Which Indian village won the UN Tourism Best Tourism Village 2026 award in December 2026?
+২০২৬ চনৰ ডিচেম্বৰত ৰাষ্ট্ৰসংঘৰ পৰ্যটন সংস্থাই (UN Tourism) ভাৰতৰ কোনখন গাঁৱক 'শ্ৰেষ্ঠ পৰ্যটন গাঁও ২০২৬' হিচাপে নিৰ্বাচিত কৰে?",Ahobilam,Dholavira,Dhordo,Pochampally,B,Dholavira (Gujarat) was named Best Tourism Village 2026 at the 6th edition in Buenos Aires; Ahobilam (Andhra Pradesh) joined the Upgrade Programme.,yes
+"Consider the following statements about 2026 literary awards:
+২০২৬ চনৰ সাহিত্য বঁটাসমূহ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. Anne Carson (Canada) won the 2026 Nobel Prize in Literature.
+2. 'Taiwan Travelogue' by Yang Shuang-zi (translated by Lin King) won the International Booker Prize 2026 — first Mandarin Chinese book to win.
+3. Under Assam Literary Awards & Pensions 2026-27, 27 awards and 8 pensions were announced on 3 December 2026.",2 and 3 only,1 and 3 only,1 and 2 only,"1, 2 and 3",D,All three statements are accurate for 2026.,yes
+"Who won the 2026 Men's Ballon d'Or award at the London Palladium on 26 October 2026?
+২০২৬ চনৰ ২৬ অক্টোবৰত লণ্ডন পেলেডিয়ামত অনুষ্ঠিত অনুষ্ঠানত পুৰুষৰ বেলন ডি'অৰ (Ballon d'Or) বঁটা কোনে লাভ কৰে?",Kylian Mbappe,Rodri,Harry Kane,Lamine Yamal,C,Harry Kane (England / Bayern Munich) won his 1st Men's Ballon d'Or (also Gerd Muller Trophy). Alexia Putellas won her 3rd Ballon d'Or Feminin.,yes
+"Match the major 2026 Cinema & Global Honours with their winners:
+২০২৬ চনৰ মুখ্য চলচ্চিত্ৰ আৰু গোলকীয় সন্মানসমূহক বিজয়ীৰ সৈতে মিলাওক:
+2026 Award / Title — Winner
+1. 98th Oscars (Best Picture) -> A. Aqui
+2. 79th Cannes (Palme d'Or) -> B. Dario Amodei
+3. 57th IFFI (Golden Peacock) -> C. One Battle After Another
+4. TIME Person of the Year -> D. Fjord","1-C, 2-A, 3-D, 4-B","1-C, 2-D, 3-A, 4-B","1-B, 2-D, 3-A, 4-C","1-D, 2-C, 3-A, 4-B",B,Oscars Best Picture: One Battle After Another; Cannes Palme d'Or: Fjord (Cristian Mungiu); IFFI Golden Peacock: Aqui; TIME Person of the Year: Dario Amodei.,yes
+"What is the official name of India's first fully indigenous AK-203 assault rifle handed over on 12 December 2026?
+২০২৬ চনৰ ১২ ডিচেম্বৰত হস্তান্তৰ কৰা ভাৰতৰ প্ৰথমটো সম্পূৰ্ণ থলুৱা AK-203 এছল্ট ৰাইফলৰ নাম কি?",ABHAY,KUSHA,QDENGA,SHER,D,'SHER' is India's first fully indigenous AK-203 assault rifle (UP Defence Industrial Corridor / IRRPL). DRDO 'Kusha' is an LRSAM; 'Abhay' is CBI's AI chatbot; 'Qdenga' is a dengue vaccine.,yes
+"Which city hosted the UN Climate Change Conference (COP31) from 9 to 20 November 2026?
+২০২৬ চনৰ ৯-২০ নৱেম্বৰত ৰাষ্ট্ৰসংঘৰ জলবায়ু পৰিৱৰ্তন সন্মিলন (COP31) কোনখন চহৰত অনুষ্ঠিত হৈছিল?","Evian, France","Belem, Brazil","Antalya, Turkiye","Baku, Azerbaijan",C,"COP31 was hosted by Antalya, Turkiye. (Baku hosted World Environment Day 2026; Evian, France hosted the G7 Summit 2026.)",yes
+"Consider the following statements about 2026 science, health & railway milestones in India:
+২০২৬ চনত ভাৰতৰ বিজ্ঞান, স্বাস্থ্য আৰু ৰে'লৱেৰ মাইলৰ খুঁটিসমূহ সন্দৰ্ভত তলৰ উক্তিসমূহ বিবেচনা কৰক:
+1. CDSCO approved 'Qdenga', India's first dengue vaccine, for ages 4-60 in July 2026.
+2. KAVACH 4.0 (SIL-4 certified ATP system) was commissioned for the first time on 23 September 2026 on a 108 km section in South Central Railway.
+3. NCERT was granted 'Deemed to Be University' status in 2026.","1, 2 and 3",1 and 3 only,2 and 3 only,1 and 2 only,A,All three statements are correct based on official 2026 announcements.,yes
+"Read the Assertion (A) and Reason (R) regarding India's fiscal policy in 2026:
+২০২৬ চনত ভাৰতৰ বিত্তীয় নীতি সন্দৰ্ভত দাবী (A) আৰু কাৰণ (R) পঢ়ক:
+Assertion (A): The new Income Tax Act, 2025 took effect from 1 April 2026.
+Reason (R): It was abolished in the Union Budget 2026-27 presented on 1 February 2026.","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",C,"Assertion (A) is true — the new Income Tax Act, 2025 came into effect from 1 April 2026. Reason (R) is false because it was highlighted/implemented (not abolished) in Union Budget 2026-27.",yes
+"Which team won the IPL 2026 (19th Edition) title on 31 May 2026?
+২০২৬ চনৰ ৩১ মে'ত অনুষ্ঠিত IPL ২০২৬-ৰ খিতাপ কোনটো দলে জয় কৰে?",Punjab Kings,Royal Challengers Bengaluru,Gujarat Titans,Rajasthan Royals,B,Royal Challengers Bengaluru (RCB) defeated Gujarat Titans by 5 wickets to defend their IPL title (Virat Kohli: Final PoTM; Vaibhav Sooryavanshi: Orange Cap & MVP; Kagiso Rabada: Purple Cap).,yes
