@@ -1,0 +1,871 @@
+﻿question,A,B,C,D,answer,explanation,shuffle
+"Fill in the blank with the correct article: ""He is _____ university professor who wrote _____ historic novel.""
+সঠিক Article বাছি উলিয়াওক:","the, an","a, an","an, a","a, a",D,'university' begins with consonant sound /j/ ('yoo') -> 'a'; 'historic' begins with consonant /h/ sound -> 'a'.,yes
+"Which sentences obey Subject-Verb Agreement correctly?
+1. Neither Raju nor his friends are coming.
+2. The poet and writer have passed away.
+3. Every boy and every girl was rewarded.
+কোনবোৰ বাক্যত Subject-Verb Agreement শুদ্ধ?","All 1, 2, and 3",Only 1 and 2,Only 2 and 3,Only 1 and 3,D,"1 (plural closer subject 'friends') and 3 ('every...and every' -> singular) are CORRECT. 2 refers to ONE person ('The poet and writer' = one article), so it needs 'HAS passed away'.",no
+"Choose the correct article: ""_____ Ganga originates in _____ Himalayas.""
+সঠিক Article বাছি উলিয়াওক:","The, the","No article, the","The, a","A, the",A,Names of rivers ('the Ganga') and mountain ranges ('the Himalayas') always take 'the'.,yes
+"Match List-I (Verb/Adjective) with List-II (Fixed Preposition):
+List-I | List-II
+1. Fond - a. from
+2. Abstain - b. of
+3. Listen - c. with
+4. Comply - d. to
+তালিকা-I ৰ সৈতে তালিকা-II (Preposition) মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-a, 3-d, 4-c","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d",B,"Fond OF, Abstain FROM, Listen TO, Comply WITH.",no
+"Fill in the blank: ""It took me _____ hour and _____ half to reach Dispur.""
+সঠিক Article বাছি উলিয়াওক:","a, a","an, the","an, a","a, an",C,'hour' has silent 'h' (vowel sound) -> 'an'; 'half' starts with /h/ -> 'a'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""Many a student have passed the test"" is grammatically correct.
+Reason (R): 'Many a + singular countable noun' ALWAYS takes a singular verb ('has').
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (correct: 'Many a student HAS passed'). R is TRUE!,no
+"Choose the correct option: ""_____ honesty is _____ virtue that everyone admires.""
+সঠিক Article বাছি উলিয়াওক:","An, a","A, the","The, a","No article, a",D,Abstract noun 'honesty' used generally takes NO article; singular countable 'virtue' takes 'a'.,yes
+"Fill in the blank: ""She is _____ MLA from _____ remote constituency in Assam.""
+সঠিক Article বাছি উলিয়াওক:","the, an","a, a","an, a","an, the",C,'MLA' is pronounced 'em-el-ay' (vowel sound /e/) -> 'an'; 'remote' starts with /r/ -> 'a'.,yes
+"Which sentences use Articles CORRECTLY?
+1. He plays the flute.
+2. She speaks the English fluently.
+3. The rich should help the poor.
+কোনবোৰ বাক্যত Article শুদ্ধ?",Only 1 and 3,Only 1 and 2,"All 1, 2, and 3",Only 2 and 3,A,1 (musical instrument) and 3 ('the + adjective' for a class of people) are CORRECT. 2 is wrong: languages take NO article ('speaks English').,no
+"Fill in the blank: ""My brother prefers cricket _____ football.""
+সঠিক Preposition বাছি উলিয়াওক:",from,than,over,to,D,Fixed rule: 'prefer' takes 'to' (never 'than') when comparing two nouns.,yes
+"Match List-I (Subject) with List-II (Correct Verb):
+List-I (Subject) | List-II (Verb)
+1. The jury (divided) - a. is (unanimous)
+2. The jury (unanimous) - b. are (divided)
+3. Scissors (alone) - c. has (failed)
+4. Many a student - d. are (plural)
+তালিকা-I (Subject) ৰ সৈতে তালিকা-II (Verb) মিলাওক:","1-b, 2-a, 3-d, 4-c","1-d, 2-a, 3-b, 4-c","1-b, 2-c, 3-a, 4-d","1-a, 2-b, 3-c, 4-d",A,Divided jury -> plural (are); unanimous jury -> singular (is); scissors alone -> plural (are); Many a student -> singular (has).,no
+"Choose the correct preposition: ""The manager presided _____ the annual meeting.""
+সঠিক Preposition বাছি উলিয়াওক:",on,in,over,at,C,Fixed preposition: 'preside OVER' a meeting or ceremony.,yes
+"Fill in the blank: ""He has been accused _____ stealing confidential files.""
+সঠিক Preposition বাছি উলিয়াওক:",by,with,of,for,C,Fixed preposition: 'accused OF' a crime/wrongdoing (never 'for').,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""The teacher as well as the students was excited"" is correct.
+Reason (R): When two subjects are joined by 'as well as', the verb agrees with the FIRST subject.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R directly explains why 'was' agrees with 'The teacher'!,no
+"Choose the correct preposition: ""She died _____ overwork rather than illness.""
+সঠিক Preposition বাছি উলিয়াওক:",from,of,with,in,A,"Die OF a disease (malaria/cancer); die FROM a cause like overwork, exhaustion, or an injury.",yes
+"Fill in the blank: ""The principal is proud _____ her students' achievements.""
+সঠিক Preposition বাছি উলিয়াওক:",about,on,of,for,C,Fixed preposition: 'proud OF'.,yes
+"Evaluate these fixed Preposition usages:
+1. He is addicted to coffee.
+2. She is capable to solve this sum.
+3. We congratulated him on his promotion.
+4. He abstained from voting.
+তলৰ নিৰ্দিষ্ট Preposition ব্যৱহাৰবোৰ চাওক:",Only 1 and 2,Only 2 and 4,"Only 1, 3, and 4","All 1, 2, 3, and 4",C,"1, 3, and 4 are CORRECT. 2 is WRONG: always 'capable OF + V-ing' ('capable of solving').",no
+"Choose the correct preposition: ""The highway runs _____ the dense forest for ten kilometres.""
+সঠিক Preposition বাছি উলিয়াওক:",through,among,beside,across,A,"Moving inside an enclosed/surrounding area (forest, tunnel) -> 'through'.",yes
+"Match List-I (Phrase) with List-II (Article Needed):
+List-I | List-II
+1. _____ honest leader - a. a
+2. _____ one-eyed man - b. an
+3. _____ highest peak - c. No article
+4. _____ gold (general) - d. the
+তালিকা-I ৰ সৈতে তালিকা-II (Article) মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-a, 3-d, 4-c","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d",B,"an honest leader, a one-eyed man (/w/ sound), the highest peak, no article before general gold.",no
+"Fill in the blank: ""I agree _____ your proposal, though I do not agree _____ all your friends.""
+সঠিক Preposition যোৰ বাছি উলিয়াওক:","on, by","to, with","for, with","with, to",B,Rule: agree TO a proposal/plan; agree WITH a person!,yes
+"Choose the correct preposition: ""This shop deals _____ Assamese silk sarees.""
+সঠিক Preposition বাছি উলিয়াওক:",at,with,for,in,D,'deal IN' = buy and sell goods; 'deal WITH' = handle a person or problem.,yes
+"Read the statements about Tense Sequence:
+1. 'She has lived here since 5 years' is correct.
+2. 'Since' takes a point of time; 'For' takes a duration of time.
+3. 'If I were a bird, I would fly' uses the subjunctive mood.
+Tense Sequence সন্দৰ্ভত উক্তিবোৰ পঢ়ক:",Only 1 and 3,"All 1, 2, and 3",Only 1 and 2,Only 2 and 3,D,"2 and 3 are TRUE. 1 is FALSE: '5 years' is a duration, so it needs 'FOR 5 years'.",no
+"Choose the correct preposition: ""Beware _____ pickpockets in crowded markets.""
+সঠিক Preposition বাছি উলিয়াওক:",with,from,at,of,D,Fixed preposition: 'beware OF'.,yes
+"Match List-I (Time Expression) with List-II (Preposition):
+List-I | List-II
+1. _____ dawn - a. on
+2. _____ Tuesday - b. at
+3. _____ winter - c. since
+4. _____ 2022 (ongoing) - d. in
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-d, 2-a, 3-b, 4-c","1-b, 2-a, 3-d, 4-c","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d",B,"at dawn, on Tuesday, in winter, since 2022.",no
+"Choose the correct preposition: ""The train leaves _____ Platform No. 3 _____ 8:15 PM.""
+সঠিক Preposition যোৰ বাছি উলিয়াওক:","at, on","by, in","in, at","from, at",D,Departure point -> 'from'; exact clock time -> 'at'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""He went to the temple every morning to pray"" normally drops 'the' before 'temple'.
+Reason (R): Places like school, temple, church, and hospital take NO article when visited for their primary purpose.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R explains the zero-article rule for primary purpose!,no
+"Choose the correct tense: ""She _____ for the Assam TET exam for six months now.""
+শুদ্ধ Tense বাছি উলিয়াওক:",is preparing,has been preparing,prepares,prepared,B,'for six months now' = started in the past and continuing now -> Present Perfect Continuous.,yes
+"Fill in the blank: ""When I reached the theatre, the movie _____ already _____.""
+শুদ্ধ ক্ৰিয়াৰ ৰূপটো বাছি উলিয়াওক:","did, start","was, starting","had, started","has, started",C,Earlier of two past actions -> Past Perfect ('had started'); later action -> Simple Past ('reached').,yes
+"Which collective/plural nouns take a PLURAL verb by default?
+1. Police
+2. Cattle
+3. Scissors
+4. News
+কোনবোৰ শব্দই সদায় বহুবচন ক্ৰিয়া (Plural verb) লয়?",Only 2 and 4,"All 1, 2, 3, and 4","Only 1, 2, and 3",Only 1 and 4,C,"'Police', 'Cattle', and 'Scissors' take PLURAL verbs. 'News' is always SINGULAR ('The news is good').",no
+"Choose the correct verb form: ""Unless you _____ now, you will miss the bus.""
+শুদ্ধ ক্ৰিয়াৰ ৰূপটো বাছি উলিয়াওক:",will leave,left,leave,would leave,C,"'Unless' (= if not) in Type-1 conditional takes Simple Present ('leave'), NEVER 'will'.",yes
+"Match List-I (Tense Form) with List-II (Example Sentence):
+List-I | List-II
+1. Simple Past - a. She has been writing since 9 AM.
+2. Present Perfect Cont. - b. She wrote a poem yesterday.
+3. Past Perfect - c. She will have written it by noon.
+4. Future Perfect - d. She had written it before I arrived.
+তালিকা-I (Tense) ৰ সৈতে তালিকা-II (উদাহৰণ) মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d","1-b, 2-a, 3-d, 4-c",D,"Simple Past (wrote), Present Perf Cont (has been writing), Past Perf (had written), Future Perf (will have written).",no
+"Fill in the blank: ""It is time the students _____ for their final rehearsal.""
+শুদ্ধ ক্ৰিয়াৰ ৰূপটো বাছি উলিয়াওক:",will gather,gathered,have gathered,gather,B,'It is time + Subject' ALWAYS takes Simple Past ('gathered').,yes
+"Choose the correct verb form: ""By the time you wake up, I _____ for Delhi.""
+শুদ্ধ ক্ৰিয়াৰ ৰূপটো বাছি উলিয়াওক:",will have left,have left,am leaving,left,A,'By the time + Simple Present' referring to future -> Future Perfect ('will have left').,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""She is married with a doctor"" is standard English.
+Reason (R): In passive/adjective form, 'married' takes the fixed preposition 'to' ('married to a doctor').
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (say 'married TO a doctor'). R is TRUE!,no
+"Choose the correct verb form: ""He _____ his keys yesterday, so he could not open the gate.""
+শুদ্ধ ক্ৰিয়াৰ ৰূপটো বাছি উলিয়াওক:",loses,lost,has lost,had lost,B,Specific finished past cue 'yesterday' -> Simple Past ('lost').,yes
+"Fill in the blank (Subject-Verb Agreement): ""Neither the teacher nor the students _____ present yesterday.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",were,has been,was,is,A,"Proximity rule! With 'neither...nor', the verb agrees with the CLOSER subject ('students' -> plural 'were').",yes
+"Which sentences are grammatically CORRECT?
+1. The furniture in this room is brand new.
+2. His luggage were lost at the airport.
+3. The scenery of Shillong is breathtaking.
+তলৰ কোনবোৰ বাক্য শুদ্ধ?",Only 2 and 3,Only 1 and 3,Only 1 and 2,"All 1, 2, and 3",B,"'Furniture', 'luggage', and 'scenery' are ALL uncountable singular nouns -> 2 needs 'was lost'.",no
+"Choose the correct verb: ""The captain, along with his teammates, _____ arrived at the stadium.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",are,have,has,were,C,"With 'along with / as well as / together with', the verb agrees with the FIRST subject ('The captain' -> singular 'has').",yes
+"Match List-I (Uncountable/Plural Noun) with List-II (Correct Verb):
+List-I | List-II
+1. Cattle - a. is (singular)
+2. Physics - b. are (plural)
+3. Scissors - c. are (plural)
+4. Information - d. is (singular)
+তালিকা-I ৰ সৈতে তালিকা-II (Verb) মিলাওক:","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c","1-c, 2-a, 3-b, 4-d","1-b, 2-a, 3-c, 4-d",D,Cattle & Scissors -> PLURAL; Physics & Information -> SINGULAR.,no
+"Fill in the blank: ""Bread and butter _____ my usual breakfast.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",were,have been,is,are,C,"Compound subjects expressing ONE single dish/idea ('bread and butter', 'slow and steady') take a SINGULAR verb ('is').",yes
+"Choose the correct verb: ""Mathematics _____ a fascinating subject for many students.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",are,have,were,is,D,"Academic subjects ending in '-s' (Mathematics, Physics, Economics) are SINGULAR -> 'is'.",yes
+"Which statements about 'a/an' usage are TRUE?
+1. Write 'an FIR', 'an SBI branch', and 'an honest man'.
+2. Write 'a one-rupee note', 'a union', and 'a useful book'.
+3. Write 'an university' because 'u' is a vowel letter.
+'a/an' ব্যৱহাৰ সন্দৰ্ভত সত্য উক্তিবোৰ বাছি উলিয়াওক:",Only 1 and 3,"All 1, 2, and 3",Only 2 and 3,Only 1 and 2,D,1 and 2 follow the SOUND rule. 3 is FALSE: 'university' starts with consonant sound /j/ -> 'a university'.,no
+"Fill in the blank: ""A number of books _____ missing from the shelf.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",are,is,was,has been,A,Rule: 'A number of' + plural noun -> PLURAL verb ('are'). ('The number of' -> SINGULAR verb 'is'.),yes
+"Match List-I (Preposition) with List-II (Use):
+List-I | List-II
+1. Between - a. In addition to
+2. Among - b. For two items
+3. Beside - c. By the side of
+4. Besides - d. For three or more items
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-c, 4-a","1-d, 2-a, 3-c, 4-b","1-b, 2-c, 3-d, 4-a",B,"Between (2), Among (3+), Beside (next to), Besides (in addition to).",no
+"Choose the correct verb: ""The number of applicants for TET _____ increasing every year.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",have been,is,were,are,B,'The number of' refers to a single numerical figure -> SINGULAR verb ('is').,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""The scissors are lying on the table"" uses a plural verb.
+Reason (R): Two-part tool nouns like scissors, trousers, and spectacles always take plural verbs unless preceded by 'a pair of'.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R directly explains the rule!,no
+"Fill in the blank: ""Each of the boys _____ given a certificate.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",were,are,have been,was,D,'Each of / Everyone of / Either of / Neither of' ALWAYS take a SINGULAR verb ('was').,yes
+"Choose the correct verb: ""Fifty kilometres _____ a long distance to walk.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",are,is,were,have been,B,"Specific amounts of distance, time, weight, or money considered as ONE unit take a SINGULAR verb ('is').",yes
+"Identify the sentences with CORRECT tense usage:
+1. I haven't seen him since Monday.
+2. He went to Shillong last month.
+3. By next year, she will have completed 10 years of service.
+শুদ্ধ Tense থকা বাক্যবোৰ বাছি উলিয়াওক:","All 1, 2, and 3",Only 2 and 3,Only 1 and 3,Only 1 and 2,A,"All three sentences apply Present Perfect, Simple Past, and Future Perfect accurately!",no
+"Fill in the blank: ""One of my cousins _____ in London.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",have lived,lives,live,are living,B,'One of + plural noun' ALWAYS takes a SINGULAR verb ('lives').,yes
+"Choose the word most nearly OPPOSITE in meaning to 'Frugal':
+'Frugal' শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিয়াওক (Assam TET Paper-I, 2025):",Happy,Rich,Extravagant,Miserable,C,'Frugal' = economical/sparing; opposite = 'Extravagant' (wasteful spender).,yes
+"Which One-Word Substitutions are CORRECTLY matched?
+1. Bibliophile = A lover of books
+2. Optimist = One who sees the bright side
+3. Somnambulist = One who talks in sleep
+4. Philanthropist = A lover of mankind
+কোনবোৰ One-Word Substitution শুদ্ধ?",Only 1 and 3,"Only 1, 2, and 4",Only 2 and 3,"All 1, 2, 3, and 4",B,"1, 2, and 4 are CORRECT. 3 is WRONG: 'Somnambulist' = one who WALKS in sleep ('Somniloquist' = talks in sleep).",no
+"Choose the word most nearly OPPOSITE in meaning to 'Acumen':
+'Acumen' শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিয়াওক (Assam TET Paper-I, 2025):",Potentiality,Intelligence,Imbecility,Superficiality,C,'Acumen' = sharp insight/wisdom; opposite = 'Imbecility' (extreme foolishness).,yes
+"Match List-I (2025 PYQ Word) with List-II (Antonym):
+List-I | List-II
+1. Frugal - a. Imbecility
+2. Acumen - b. Extravagant
+3. Gallant - c. Lengthy
+4. Succinct - d. Coward
+তালিকা-I (PYQ শব্দ) ৰ সৈতে তালিকা-II (বিপৰীত) মিলাওক:","1-a, 2-b, 3-c, 4-d","1-c, 2-a, 3-d, 4-b","1-b, 2-a, 3-d, 4-c","1-b, 2-d, 3-a, 4-c",C,All four verified directly from Assam TET 19 Jan 2025 Paper-I & II!,no
+"Choose the word most nearly OPPOSITE in meaning to 'Gallant':
+'Gallant' শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিয়াওক (Assam TET Paper-I, 2025):",Fine,Coward,Bold,Frolic,B,'Gallant' = brave/heroic; opposite = 'Coward'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): 'Philanthropist' and 'Misanthrope' are antonyms.
+Reason (R): Greek 'phil-' means love and 'mis-' means hate, while both share the root 'anthropos' (mankind).
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R explains the exact root-word contrast!,no
+"Choose the word most nearly OPPOSITE in meaning to 'Benign':
+'Benign' শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিয়াওক (Assam TET Paper-I, 2025):",Unwise,Soft,Malevolent,Friendly,C,Root 'ben-' (good) 'mal-' (bad). 'Benign' 'Malevolent'.,yes
+"Choose the word most nearly OPPOSITE in meaning to 'Succinct':
+'Succinct' শব্দটোৰ বিপৰীত অৰ্থৰ শব্দটো বাছি উলিয়াওক (Assam TET Paper-II, 2025):",Lengthy,Terse,Curt,Pithy,A,"'Curt', 'Pithy', and 'Terse' are synonyms of 'Succinct' (brief & clear). Only antonym = 'Lengthy'.",yes
+"Which of the following Synonym pairs are TRUE?
+1. Alacrity = Briskness
+2. Annihilate = Destroy
+3. Synopsis = Summary
+4. Frugal = Extravagant
+তলৰ কোনবোৰ সমাৰ্থক যোৰ শুদ্ধ?","Only 1, 2, and 3",Only 2 and 4,"All 1, 2, 3, and 4",Only 1 and 4,A,"1, 2, and 3 are verified 2025 PYQ synonyms. 4 ('Frugal' 'Extravagant') are ANTONYMS!",no
+"Choose the word most nearly the SAME in meaning to 'Synopsis':
+'Synopsis' শব্দটোৰ সমাৰ্থক শব্দটো বাছি উলিয়াওক (Assam TET Paper-I, 2025):",Summary,Puzzle,Index,Mixture,A,Greek 'syn-' (together) + 'opsis' (view) = brief 'Summary'.,yes
+"Match List-I (Idiom) with List-II (Meaning):
+List-I (Idiom) | List-II (Meaning)
+1. Piece of cake - a. Reveal a secret
+2. Spill the beans - b. Very easy task
+3. Under the weather - c. Costing too much
+4. Costs an arm and a leg - d. Feeling slightly ill
+তালিকা-I (খণ্ডবাক্য) ৰ সৈতে তালিকা-II (অৰ্থ) মিলাওক:","1-b, 2-a, 3-d, 4-c","1-d, 2-a, 3-b, 4-c","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c",A,Piece of cake=very easy; Spill the beans=reveal secret; Under the weather=slightly sick; Arm and a leg=very expensive.,no
+"Choose the phrase most nearly the SAME in meaning to 'Altercation':
+'Altercation' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক (Assam TET Paper-II, 2025):",Charge,Heated dispute,Distribution,Choice,B,"'Altercation' = a noisy, angry argument ('Heated dispute').",yes
+"Choose the word most nearly the SAME in meaning to 'Alacrity':
+'Alacrity' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক (Assam TET Paper-II, 2025):",Briskness,Fear,Alarm,Frankness,A,"'Alacrity' = eager, cheerful readiness -> 'Briskness'.",yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): The idiom 'operating in a vacuum' literally means working inside a machine.
+Reason (R): Idioms carry figurative meanings that cannot be inferred purely from the literal dictionary meaning of each word.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (it means 'in isolation'). R is TRUE!,no
+"Choose the word most nearly the SAME in meaning to 'Annihilate':
+'Annihilate' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক (Assam TET Paper-II, 2025):",Entrain,Testify,Destroy,Forward,C,Latin 'nihil' (nothing) -> reduce to nothing -> 'Destroy'.,yes
+"What does the idiom 'operating in a vacuum' mean?
+'operating in a vacuum' খণ্ডবাক্যটোৰ অৰ্থ কি? (Assam TET Paper-I, 2025):",In cohesion,In isolation,In tandem,In conflict,B,"Working without external context, support, or connection = 'In isolation'.",yes
+"Which idioms mean 'to face difficulty bravely' or 'to succeed after effort'?
+1. 'Bite the bullet' = face a painful situation bravely.
+2. 'Cry over spilt milk' = regret something that cannot be undone.
+3. 'Add fuel to the fire' = calm down an angry situation.
+তলৰ কোনবোৰ খণ্ডবাক্যৰ ব্যাখ্যা শুদ্ধ?",Only 1 and 3,"All 1, 2, and 3",Only 1 and 2,Only 2 and 3,C,1 and 2 are TRUE. 3 is FALSE: 'add fuel to the fire' means making a bad/angry situation WORSE.,no
+"Choose the SYNONYM of 'Pragmatic':
+'Pragmatic' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক:",Dreamy,Emotional,Foolish,Practical,D,'Pragmatic' = dealing with things sensibly and realistically -> 'Practical'.,yes
+"Match List-I (One-Word Term) with List-II (Definition):
+List-I | List-II
+1. Veteran - a. New/inexperienced learner
+2. Novice - b. Person with long experience
+3. Optimist - c. One who expects the worst
+4. Pessimist - d. One who expects the best
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-a, 3-d, 4-c","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c",B,"Veteran=experienced, Novice=beginner, Optimist=hopeful, Pessimist=negative outlook.",no
+"Choose the SYNONYM of 'Ubiquitous':
+'Ubiquitous' (সৰ্বব্যাপী) শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক:",Hidden,Local,Omnipresent,Rare,C,'Ubiquitous' = appearing everywhere at once -> 'Omnipresent'.,yes
+"Choose the ANTONYM of 'Mitigate':
+'Mitigate' (লাঘৱ কৰা) শব্দটোৰ বিপৰীত শব্দ বাছি উলিয়াওক:",Ease,Soften,Aggravate,Reduce,C,'Mitigate' = make less severe; opposite = 'Aggravate' (make worse).,yes
+"Evaluate the 'omni-' root words:
+1. Omnipotent = All-powerful
+2. Omniscient = All-knowing
+3. Omnipresent = Present everywhere
+'omni-' মূল শব্দযুক্ত উক্তিবোৰ বিবেচনা কৰক:","All 1, 2, and 3",Only 1 and 3,Only 1 and 2,Only 2 and 3,A,All three definitions of the Latin root 'omni-' (all) are 100% accurate!,no
+"Choose the ANTONYM of 'Arrogant':
+'Arrogant' (অহংকাৰী) শব্দটোৰ বিপৰীত শব্দ বাছি উলিয়াওক:",Humble,Boastful,Proud,Haughty,A,'Arrogant' 'Humble' / modest.,yes
+"Match List-I ('-cide' Killing Term) with List-II (Meaning):
+List-I | List-II
+1. Homicide - a. Killing of one's brother
+2. Fratricide - b. Killing of a human being
+3. Regicide - c. Killing of one's own self
+4. Suicide - d. Killing of a king/monarch
+তালিকা-I ('-cide') ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c","1-a, 2-b, 3-c, 4-d",C,"Homi=human, Fratri=brother, Regi=king, Sui=self.",no
+"Choose the SYNONYM of 'Resilient':
+'Resilient' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক:",Weak,Adaptable,Rigid,Fragile,B,'Resilient' = able to bounce back quickly from hardship -> 'Adaptable' / tough.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): 'Atheist' and 'Agnostic' have identical meanings.
+Reason (R): An atheist firmly denies the existence of God, whereas an agnostic believes the existence of God is unknown or unknowable.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (they are distinct concepts!). R is TRUE!,no
+"What does the idiom 'a blessing in disguise' mean?
+'a blessing in disguise' খণ্ডবাক্যটোৰ অৰ্থ কি?",A religious festival,A false promise,A hidden danger,Something that seems bad at first but brings good later,D,A misfortune that unexpectedly turns out to be beneficial.,yes
+"What does the idiom 'burn the midnight oil' mean?
+'burn the midnight oil' খণ্ডবাক্যটোৰ অৰ্থ কি?",Start a fire carelessly,Study or work late into the night,Sleep early,Waste electricity,B,Working or studying diligently late at night.,yes
+"Which Antonym pairs are CORRECT?
+1. Gallant Coward
+2. Benign Malevolent
+3. Acumen Imbecility
+4. Altercation Heated dispute
+কোনবোৰ বিপৰীত অৰ্থৰ যোৰ শুদ্ধ?",Only 1 and 4,Only 2 and 4,"All 1, 2, 3, and 4","Only 1, 2, and 3",D,"1, 2, and 3 are verified antonyms. 4 ('Altercation' = 'Heated dispute') is a SYNONYM pair!",no
+"What does the idiom 'break the ice' mean?
+'break the ice' খণ্ডবাক্যটোৰ অৰ্থ কি?",Overcome initial awkwardness and start conversation,End a friendship,Destroy something frozen,Start a fight,A,To make people feel comfortable and initiate friendly talk.,yes
+"Match List-I (Word) with List-II (Synonym):
+List-I | List-II
+1. Synopsis - a. Destroy
+2. Altercation - b. Summary
+3. Alacrity - c. Heated dispute
+4. Annihilate - d. Briskness
+তালিকা-I ৰ সৈতে তালিকা-II (সমাৰ্থক) মিলাওক:","1-b, 2-a, 3-d, 4-c","1-b, 2-c, 3-d, 4-a","1-d, 2-c, 3-a, 4-b","1-a, 2-b, 3-c, 4-d",B,All four verified directly from Assam TET 2025 official papers!,no
+"What does the idiom 'once in a blue moon' mean?
+'once in a blue moon' খণ্ডবাক্যটোৰ অৰ্থ কি?",Once a week,During full moon,Very rarely,Every single day,C,Something that happens extremely rarely.,yes
+"What does the idiom 'hit the nail on the head' mean?
+'hit the nail on the head' খণ্ডবাক্যটোৰ অৰ্থ কি?",Hurt someone accidentally,Describe the exact cause or truth accurately,Waste effort,Repair furniture,B,To say or do something exactly right.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): 'Panacea' can be used to describe a cure-all solution.
+Reason (R): The Greek prefix 'pan-' means 'all' or 'every'.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R directly explains the root of 'Panacea'!,no
+"One-word substitution: 'A person who hates mankind':
+এটা শব্দত প্ৰকাশ কৰক: 'A person who hates mankind':",Optimist,Misanthrope,Altruist,Philanthropist,B,Greek 'mis-' (hate) + 'anthropos' (mankind) = 'Misanthrope'. ('Philanthropist' loves mankind!),yes
+"One-word substitution: 'A speech delivered without prior preparation':
+এটা শব্দত প্ৰকাশ কৰক: 'পূৰ্ব-প্ৰস্তুতি অবিহনে দিয়া ভাষণ':",Epilogue,Monologue,Dialogue,Extempore,D,'Extempore' (or impromptu) = spoken without preparation.,yes
+"Which '-cracy' (government) terms are CORRECT?
+1. Autocracy = Rule by one absolute person
+2. Aristocracy = Rule by the nobility
+3. Bureaucracy = Rule by officials
+4. Theocracy = Rule by scientists
+তলৰ কোনবোৰ '-cracy' শব্দ শুদ্ধ?","All 1, 2, 3, and 4","Only 1, 2, and 3",Only 2 and 4,Only 1 and 4,B,"1, 2, and 3 are TRUE. 'Theocracy' (4) means rule by religious leaders/divine law.",no
+"One-word substitution: 'One who knows everything':
+এটা শব্দত প্ৰকাশ কৰক: 'সৰ্বজ্ঞ / যিয়ে সকলো জানে':",Omnipresent,Omniscient,Omnipotent,Omnivorous,B,'omni-' (all) + 'scient' (knowing) = 'Omniscient'. (Omnipotent = all-powerful; Omnipresent = everywhere.),yes
+"Match List-I (Prefix) with List-II (Meaning):
+List-I | List-II
+1. Poly- - a. Self
+2. Auto- - b. Many
+3. Anti- - c. Good/Well
+4. Bene- - d. Against
+তালিকা-I (উপসৰ্গ) ৰ সৈতে তালিকা-II (অৰ্থ) মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c","1-a, 2-b, 3-c, 4-d",C,"Poly-=many, Auto-=self, Anti-=against, Bene-=good.",no
+"One-word substitution: 'A remedy for all diseases':
+এটা শব্দত প্ৰকাশ কৰক: 'সকলো ৰোগৰ মহৌষধ':",Placebo,Vaccine,Panacea,Antidote,C,'Panacea' = a universal cure/solution for all problems or diseases.,yes
+"One-word substitution: 'Handwriting that cannot be read':
+এটা শব্দত প্ৰকাশ কৰক: 'পঢ়িব নোৱাৰা হাতৰ আখৰ':",Illegible,Incorrigible,Eligible,Legible,A,'Illegible' = unreadable handwriting. ('Incorrigible' = impossible to reform/correct.),yes
+"Which '-phobia' (fear) words are CORRECTLY matched?
+1. Acrophobia = Fear of heights
+2. Hydrophobia = Fear of water
+3. Claustrophobia = Fear of enclosed spaces
+কোনবোৰ '-phobia' (ভয়) শব্দ শুদ্ধ?",Only 2 and 3,Only 1 and 3,Only 1 and 2,"All 1, 2, and 3",D,All three phobia terms are classic exam favorites and 100% accurate!,no
+"One-word substitution: 'A person who believes in the existence of God':
+এটা শব্দত প্ৰকাশ কৰক: 'ঈশ্বৰৰ অস্তিত্বত বিশ্বাসী ব্যক্তি':",Theist,Agnostic,Atheist,Cynic,A,'Theist' believes in God; 'Atheist' denies God; 'Agnostic' doubts whether God can be known.,yes
+"Match List-I (Place/Study) with List-II (Term):
+List-I | List-II
+1. Place where birds are kept - a. Apiary
+2. Place where bees are kept - b. Aviary
+3. Study of human society - c. Biology
+4. Study of living organisms - d. Sociology
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-d, 3-a, 4-c","1-c, 2-a, 3-d, 4-b","1-a, 2-b, 3-c, 4-d","1-b, 2-a, 3-d, 4-c",D,"Aviary=birds (Latin avis), Apiary=bees (Latin apis), Sociology=society, Biology=life.",no
+"One-word substitution: 'Life history of a person written by himself/herself':
+এটা শব্দত প্ৰকাশ কৰক: 'নিজে লিখা জীৱন কাহিনী':",Autobiography,Bibliography,Calligraphy,Biography,A,'auto-' (self) + 'bio' (life) + 'graph' (write) = 'Autobiography'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): 'Curt', 'Pithy', and 'Terse' eliminate each other in Paper-II Q52 ('Succinct' antonym).
+Reason (R): Three synonyms of the target word cannot be the correct antonym when there is a single correct option.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE — the odd-one-out trick directly picks 'Lengthy'!,no
+"One-word substitution: 'A person who eats both plants and meat':
+এটা শব্দত প্ৰকাশ কৰক: 'উদ্ভিদ আৰু মাংস দুয়োটাই খোৱা প্ৰাণী':",Insectivore,Omnivore,Carnivore,Herbivore,B,'Omnivore' eats both plants and flesh.,yes
+"What does the idiom 'spill the beans' mean?
+'spill the beans' খণ্ডবাক্যটোৰ অৰ্থ কি?",Keep quiet,Start cooking,Drop food,Reveal a secret,D,To accidentally or deliberately disclose secret information.,yes
+"Identify the TRUE statements about 'One who cannot...' substitutions:
+1. Infallible = One who never makes mistakes.
+2. Invincible = Too strong to be defeated.
+3. Insolvent = Able to pay all debts easily.
+তলৰ কোনবোৰ উক্তি শুদ্ধ?","All 1, 2, and 3",Only 1 and 3,Only 1 and 2,Only 2 and 3,C,1 and 2 are TRUE. 3 is FALSE: 'Insolvent' (= bankrupt) means UNABLE to pay debts.,no
+"One-word substitution: 'Government by the people':
+এটা শব্দত প্ৰকাশ কৰক: 'জনসাধাৰণৰ দ্বাৰা পৰিচালিত চৰকাৰ':",Democracy,Monarchy,Autocracy,Oligarchy,A,Greek 'demos' (people) + 'kratos' (rule) = 'Democracy'.,yes
+"Change into Passive voice: ""The principal awarded the winners yesterday.""
+কৰ্মবাচ্যলৈ (Passive) সলনি কৰক:",The winners was awarded by the principal yesterday.,The winners had been awarded by the principal yesterday.,The winners are awarded by the principal yesterday.,The winners were awarded by the principal yesterday.,D,Simple Past -> was/were + V3. Plural 'The winners' takes 'were awarded'.,yes
+"Which sentences contain NO grammatical error?
+1. He insisted on going alone.
+2. She prefers tea to coffee.
+3. They discussed about the exam.
+4. We look forward to seeing you.
+তলৰ কোনবোৰ বাক্যত কোনো ব্যাকৰণগত ভুল নাই?",Only 2 and 3,"Only 1, 2, and 4",Only 1 and 3,"All 1, 2, 3, and 4",B,"1, 2, and 4 are CORRECT. 3 is WRONG: 'discuss' is transitive and never takes 'about' ('discussed the exam').",no
+"Change into Passive voice: ""Is she watering the plants?""
+কৰ্মবাচ্যলৈ সলনি কৰক:",Are the plants watered by her?,Were the plants being watered by her?,Is the plants being watered by her?,Are the plants being watered by her?,D,Present Continuous question -> 'Is/Am/Are + O + being + V3 + by S?'.,yes
+"Match List-I (Common Error) with List-II (Correct Form):
+List-I (Error) | List-II (Correct)
+1. Despite of - a. Discuss
+2. Discuss about - b. Despite / In spite of
+3. Cope up with - c. Senior to
+4. Senior than - d. Cope with
+তালিকা-I (ভুল) ৰ সৈতে তালিকা-II (শুদ্ধ ৰূপ) মিলাওক:","1-b, 2-a, 3-d, 4-c","1-c, 2-a, 3-d, 4-b","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c",A,All four are high-frequency Assam TET error-spotting fixes!,no
+"Change into Passive voice: ""Someone has locked the front gate.""
+কৰ্মবাচ্যলৈ সলনি কৰক:",The front gate have been locked.,The front gate was locked by someone.,The front gate is being locked.,The front gate has been locked.,D,Present Perfect passive = 'has/have + been + V3'; vague agent 'someone' is omitted.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""Walk carefully lest you should not fall"" is grammatically incorrect.
+Reason (R): 'Lest' itself carries a negative meaning ('so that ... not'), so adding 'not' creates a double negative error.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE! Correct sentence: 'Walk carefully lest you should fall.',no
+"Change into Passive voice: ""Do not insult the weak.""
+কৰ্মবাচ্যলৈ সলনি কৰক (Negative imperative):",The weak should not insulted.,Let not be insulted the weak.,Let the weak not be insulted.,Do not be insulted the weak.,C,Negative imperative passive: 'Let + Object + not + be + V3'.,yes
+"Change into Passive voice: ""His conduct pleased the manager.""
+কৰ্মবাচ্যলৈ সলনি কৰক (Fixed preposition):",The manager was pleased with his conduct.,The manager was pleased by his conduct.,The manager was pleased at his conduct.,The manager is pleased with his conduct.,A,"Fixed passive preposition: 'pleased WITH', 'satisfied WITH', 'filled WITH'.",yes
+"Which Passive voice conversions are CORRECT?
+1. Open the gate. -> Let the gate be opened.
+2. I know him. -> He is known to me.
+3. She wrote a letter. -> A letter is written by her.
+কোনবোৰ Passive ৰূপান্তৰ শুদ্ধ?",Only 1 and 3,"All 1, 2, and 3",Only 2 and 3,Only 1 and 2,D,1 and 2 are CORRECT. 3 changes tense (should be 'A letter WAS written by her').,no
+"Change into Passive voice: ""People speak Assamese across Assam.""
+কৰ্মবাচ্যলৈ সলনি কৰক:",Assamese is being spoken across Assam.,Assamese was spoken across Assam.,Assamese has been spoken across Assam.,Assamese is spoken across Assam.,D,Simple Present -> 'is + V3'; general agent 'people' is omitted.,yes
+"Match List-I (Active Verb) with List-II (Passive Form):
+List-I | List-II
+1. Writes - a. had been written
+2. Is writing - b. is written
+3. Has written - c. is being written
+4. Had written - d. has been written
+তালিকা-I (Active) ৰ সৈতে তালিকা-II (Passive) মিলাওক:","1-b, 2-c, 3-d, 4-a","1-b, 2-a, 3-d, 4-c","1-d, 2-c, 3-a, 4-b","1-a, 2-b, 3-c, 4-d",A,"Writes->is written, Is writing->is being written, Has written->has been written, Had written->had been written.",no
+"Change into Active voice: ""The cake had been eaten by the kids.""
+কৰ্তৃবাচ্যলৈ (Active) সলনি কৰক:",The kids had eaten the cake.,The kids have eaten the cake.,The kids were eating the cake.,The kids ate the cake.,A,Past Perfect passive ('had been eaten') -> Past Perfect active ('had eaten').,yes
+"Change into Passive voice: ""They will announce the results tomorrow.""
+কৰ্মবাচ্যলৈ সলনি কৰক:",The results will have been announced tomorrow.,The results will be announced tomorrow.,The results are announced tomorrow.,The results would be announced tomorrow.,B,Simple Future passive: 'will + be + V3'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""He said that he must leave immediately"" is sometimes acceptable without changing 'must'.
+Reason (R): 'Must' can either stay 'must' or change to 'had to' depending on whether the obligation is permanent or past/temporary.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R explains the nuance of 'must' in Narration!,no
+"Change into Passive voice: ""Whom did you invite to the wedding?""
+কৰ্মবাচ্যলৈ সলনি কৰক ('Whom'):",Whom was invited by you to the wedding?,Who was invited by you to the wedding?,By whom was you invited to the wedding?,Who is invited by you to the wedding?,B,Reverse of 'Who -> By whom': 'Whom' in active becomes 'Who' in passive!,yes
+"Change into Passive voice: ""He made us laugh.""
+কৰ্মবাচ্যলৈ সলনি কৰক (Bare infinitive rule):",We were made laugh by him.,We are made to laugh by him.,We had been made to laugh.,We were made to laugh by him.,D,"Verbs like 'make/see/hear' take bare infinitive in active, but FULL infinitive ('to + V1') in passive!",yes
+"Which Indirect speech sentences are CORRECT?
+1. He asked me where I lived.
+2. She said that she had finished the work.
+3. He told that he was ill.
+কোনবোৰ Indirect Speech বাক্য শুদ্ধ?",Only 1 and 3,Only 2 and 3,"All 1, 2, and 3",Only 1 and 2,D,1 and 2 are CORRECT. 3 is WRONG: missing object after 'told' ('told ME that...').,no
+"Change into Indirect speech: Rohan said, ""I will visit Jorhat next week.""
+পৰোক্ষ উক্তিলৈ (Indirect Speech) সলনি কৰক:",Rohan said that he will visit Jorhat next week.,Rohan told that he would visit Jorhat the following week.,Rohan said that he would visit Jorhat the following week.,Rohan said that I would visit Jorhat the following week.,C,"'will' -> 'would', 'next week' -> 'the following week', 'I' -> 'he'.",yes
+"Match List-I (Direct Word) with List-II (Indirect Word):
+List-I | List-II
+1. Here - a. the following day
+2. Ago - b. there
+3. Tomorrow - c. the previous day
+4. Yesterday - d. before
+তালিকা-I (Direct) ৰ সৈতে তালিকা-II (Indirect) মিলাওক:","1-c, 2-d, 3-a, 4-b","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c",C,"Here->there, Ago->before, Tomorrow->the following day, Yesterday->the previous day.",no
+"Change into Indirect speech: He said to her, ""Did you finish the project?""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",He asked her if she had finished the project.,He asked her did she finish the project.,He asked her that if she had finished the project.,He asked her if she finished the project.,A,Yes/No past question -> 'asked + O + if + S + had + V3'.,yes
+"Change into Indirect speech: The doctor said to the patient, ""Take this medicine twice a day.""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",The doctor requested the patient to take this medicine.,The doctor advised the patient to take that medicine twice a day.,The doctor advised the patient take this medicine twice a day.,The doctor said to the patient that take that medicine.,B,"Medical advice -> 'advised + O + to + V1', 'this' -> 'that'.",yes
+"Which common REDUNDANCY errors should be avoided?
+1. 'Return back'
+2. 'Repeat again'
+3. 'Cousin brother / cousin sister'
+4. 'Final exam'
+তলৰ কোনবোৰ অनावश्यक পুনৰুক্তি (Redundancy) ভুল?","All 1, 2, 3, and 4",Only 2 and 4,"Only 1, 2, and 3",Only 1 and 4,C,"'Return back', 'repeat again', and 'cousin brother/sister' are classic Indian English redundancy errors! 'Final exam' is correct.",no
+"Change into Indirect speech: She said, ""Alas! I have lost my golden ring.""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",She exclaimed with sorrow that she had lost her golden ring.,She said Alas that she lost her ring.,She exclaimed with sorrow that she has lost her golden ring.,She exclaimed with joy that she had lost her golden ring.,A,'Alas!' -> 'exclaimed with sorrow'; 'have lost' -> 'had lost'.,yes
+"Match List-I (Correlative Error) with List-II (Proper Pair):
+List-I | List-II
+1. No sooner - a. should
+2. Scarcely - b. than
+3. Lest - c. nor
+4. Neither - d. when
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-d, 3-a, 4-b","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c",C,No sooner...than; Scarcely...when; Lest...should; Neither...nor.,no
+"Change into Indirect speech: Father said to me, ""Why are you late today?""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",Father told me why I was late that day.,Father asked me why was I late that day.,Father asked me that why I was late today.,Father asked me why I was late that day.,D,"WH-question -> statement order ('why I was'), 'today' -> 'that day'.",yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""I am looking forward to meet you"" is correct.
+Reason (R): In the phrasal expression 'look forward to', 'to' acts as a preposition and must be followed by a gerund (V-ing).
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (correct: 'looking forward to MEETING you'). R is TRUE!,no
+"Change into Indirect speech: He said, ""Two and two make four.""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",He asked if two and two make four.,He told that two and two make four.,He said that two and two make four.,He said that two and two made four.,C,Mathematical truths never backshift ('make' stays 'make').,yes
+"Change into Indirect speech: She said to him, ""What a lovely painting this is!""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",She asked what a lovely painting that was.,She exclaimed that that was a very lovely painting.,She said that it is a very lovely painting.,She exclaimed what a lovely painting this is.,B,Exclamatory 'What a + adj + N!' -> 'exclaimed that + S + was + a very + adj + N'.,yes
+"Which of these verbs take NO preposition directly after them in active voice?
+1. Discuss (NOT discuss about)
+2. Describe (NOT describe about)
+3. Enter (physical place, NOT enter into)
+4. Comprise (NOT comprise of)
+কোনবোৰ ক্ৰিয়াৰ পিছত পোনপটীয়াকৈ Preposition নবহয়?","All 1, 2, 3, and 4","Only 1, 3, and 4",Only 1 and 2,"Only 2, 3, and 4",A,All four transitive verbs take direct objects with NO preposition!,no
+"Change into Indirect speech: The officer said, ""Keep quiet and sit down.""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",The officer ordered them to keep quiet and sit down.,The officer asked that to keep quiet.,The officer told keep quiet and sit down.,The officer said them keep quiet and sit down.,A,Command -> 'ordered + object + to + V1'.,yes
+"Match List-I (Passive Participle) with List-II (Preposition):
+List-I | List-II
+1. Pleased - a. to
+2. Known - b. with
+3. Astonished - c. in
+4. Engrossed - d. at
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c","1-a, 2-b, 3-c, 4-d",C,"Pleased WITH, Known TO, Astonished AT, Engrossed IN.",no
+"Change into Direct speech: He prayed that I might recover soon.
+প্ৰত্যক্ষ উক্তিলৈ (Direct) সলনি কৰক:","He said, ""Do you recover soon?""","He said, ""May you recover soon!""","He said, ""You might recover soon.""","He asked, ""May I recover soon?""",B,Optative reverse: 'prayed that I might' -> 'May you...!',yes
+"Change into Indirect speech: Meena said, ""I had completed the report before noon.""
+পৰোক্ষ উক্তিলৈ সলনি কৰক (Past Perfect):",Meena said that she would complete the report before noon.,Meena said that she has completed the report before noon.,Meena said that she completed the report before noon.,Meena said that she had completed the report before noon.,D,Past Perfect ('had completed') stays Past Perfect in Indirect speech!,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""The book comprises of ten chapters"" is redundant/wrong.
+Reason (R): 'Comprise' already means 'consist of', so adding 'of' after active 'comprise' is an error.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE! Say 'comprises ten chapters' OR 'consists of ten chapters'.,no
+"Spot the error: ""He is / more smarter / than his / elder brother.""
+বাক্যটোত ভুল অংশটো বাছি উলিয়াওক:",than his,elder brother.,more smarter,He is,C,Double comparative error! Remove 'more' -> 'smarter than'.,yes
+"Spot the error: ""One of my friend / lives near / the railway / station.""
+ভুল অংশটো বাছি উলিয়াওক:",lives near,the railway,station.,One of my friend,D,'One of' MUST be followed by a PLURAL noun -> 'One of my friends'.,yes
+"Evaluate these error-spotting statements:
+1. 'Cope up with' is wrong; the standard idiom is 'cope with'.
+2. 'Despite of' is wrong; say 'despite' or 'in spite of'.
+3. 'Unless' can be freely paired with 'not' in the same clause.
+তলৰ উক্তিবোৰ বিবেচনা কৰক:",Only 1 and 2,Only 2 and 3,Only 1 and 3,"All 1, 2, and 3",A,1 and 2 are TRUE. 3 is FALSE: 'unless' is already negative.,no
+"Spot the error: ""Scarcely had he / stepped out / than it started / raining heavily.""
+ভুল অংশটো বাছি উলিয়াওক:",Scarcely had he,stepped out,than it started,raining heavily.,C,'Hardly / Scarcely' ALWAYS pair with 'WHEN' (never 'than')! Fix: 'when it started'.,yes
+"Match List-I (Direct Sentence) with List-II (Reporting Verb):
+List-I | List-II
+1. ""Please help me."" - a. exclaimed with sorrow
+2. ""May you succeed!"" - b. requested
+3. ""Alas! We lost."" - c. ordered
+4. ""Stand up!"" - d. wished / prayed
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c","1-c, 2-d, 3-a, 4-b",B,Please->requested; May you...->wished/prayed; Alas!->exclaimed with sorrow; Stand up!->ordered.,no
+"Spot the error: ""He returned back / from Kolkata / early in / the morning.""
+ভুল অংশটো বাছি উলিয়াওক (Redundancy):",from Kolkata,early in,the morning.,He returned back,D,'return' already means 'come back' — saying 'returned back' is redundant! Drop 'back'.,yes
+"Spot the error: ""Unless you / do not study / hard, you / will fail.""
+ভুল অংশটো বাছি উলিয়াওক (Double negative):",do not study,will fail.,Unless you,"hard, you",A,'Unless' already means 'if not' — never add 'not' inside the 'unless' clause! Fix: 'Unless you study hard'.,yes
+"Which sentences are grammatically CORRECT?
+1. Lest you should fall, walk carefully.
+2. Walk carefully lest you may not fall.
+3. Hardly had we sat down when the bell rang.
+কোনবোৰ বাক্য শুদ্ধ?","All 1, 2, and 3",Only 1 and 2,Only 1 and 3,Only 2 and 3,C,'Lest' ALWAYS pairs with 'should' (no 'not')! 'Hardly... when' is correct.,no
+"Spot the error: ""She is senior / than me / by three years / in this office.""
+ভুল অংশটো বাছি উলিয়াওক:",She is senior,by three years,than me,in this office.,C,"Latin '-ior' adjective 'senior' takes 'TO', never 'than' -> 'senior to me'.",yes
+"Match List-I (Phrase) with List-II (Why It Is Wrong):
+List-I | List-II
+1. More taller - a. Redundancy
+2. Returned back - b. Double negative
+3. Unless ... not - c. Wrong preposition
+4. Junior than - d. Double comparative
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-d, 2-b, 3-a, 4-c","1-c, 2-a, 3-b, 4-d","1-a, 2-b, 3-c, 4-d","1-d, 2-a, 3-b, 4-c",D,"More taller=double comparative, Returned back=redundancy, Unless...not=double negative, Junior than=wrong preposition.",no
+"Spot the error: ""The teacher gave / me an / useful advice / yesterday.""
+ভুল অংশটো বাছি উলিয়াওক:",me an,useful advice,The teacher gave,yesterday.,B,'advice' is uncountable (never 'an advice'); also 'useful' starts with /j/ sound -> 'some useful advice' or 'a piece of useful advice'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""She made me to wait"" is standard active voice.
+Reason (R): Active 'make + object' takes a bare infinitive ('made me wait'), whereas passive 'be made' takes 'to + V1' ('was made to wait').
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (drop 'to' in active: 'She made me wait'). R is TRUE!,no
+"Spot the error: ""Despite of / heavy rain, / the event started / on time.""
+ভুল অংশটো বাছি উলিয়াওক:","heavy rain,",Despite of,the event started,on time.,B,NEVER write 'despite of'! Say either 'Despite heavy rain' OR 'In spite of heavy rain'.,yes
+"Spot the error: ""Neither of the / two candidates / are suitable / for the post.""
+ভুল অংশটো বাছি উলিয়াওক:",two candidates,for the post.,are suitable,Neither of the,C,'Neither of + plural noun' takes a SINGULAR verb -> 'IS suitable'.,yes
+"Which statements about Active/Passive + Narration are TRUE?
+1. Voice change keeps the same tense; Narration backshifts tense when reporting verb is Past.
+2. 'By + agent' is mandatory in every passive sentence.
+3. Indirect questions always use statement word order.
+Voice আৰু Narration সন্দৰ্ভত সত্য উক্তিবোৰ বাছি উলিয়াওক:",Only 2 and 3,Only 1 and 2,"All 1, 2, and 3",Only 1 and 3,D,1 and 3 are TRUE. 2 is FALSE: 'by + agent' is optional and often omitted.,no
+"Spot the error: ""I look forward / to meet / you soon / in Guwahati.""
+ভুল অংশটো বাছি উলিয়াওক:",to meet,in Guwahati.,you soon,I look forward,A,"In 'look forward to', 'to' is a preposition — ALWAYS followed by gerund (V-ing) -> 'to meeting'!",yes
+"Passage 1 (Reading Comprehension — Q1 to Q8):
+Majuli, nestled in the mighty Brahmaputra River in Assam, is one of the world’s largest river islands. Known as the cradle of Assamese Neo-Vaishnavite culture, it is home to historic satras (monasteries) founded by Srimanta Sankardeva and his disciples in the 15th–16th centuries. These satras preserve classical Satriya dance, Borgeet music, and traditional mask-making craftsmanship. However, severe annual flooding and riverbank erosion have drastically shrunk Majuli’s land area over the past century. Protecting this cultural and ecological treasure requires both scientific embankment engineering and sustainable eco-tourism that empowers local artisans.
+According to Passage 1, Majuli is historically renowned as the cradle of:
+Passage 1 অনুসৰি মাজুলী কিহৰ প্ৰাণকেন্দ্ৰ হিচাপে পৰিচিত?",Assamese Neo-Vaishnavite culture,Tea auction markets,Maritime shipbuilding,Modern industrial engineering,A,The passage directly calls Majuli 'the cradle of Assamese Neo-Vaishnavite culture'.,yes
+"What traditional art forms are preserved by the satras of Majuli?
+মাজুলীৰ সত্ৰসমূহে কোনবোৰ পৰম্পৰাগত কলা সংৰক্ষণ কৰে?",Kathakali and wood carving,Only modern cinema,"Satriya dance, Borgeet, and mask-making",Bhangra and puppetry,C,"Directly stated: 'classical Satriya dance, Borgeet music, and traditional mask-making craftsmanship'.",yes
+"What is the PRIMARY physical threat to Majuli mentioned in the passage?
+মাজুলীৰ প্ৰধান ভৌতিক ভাবুকিটো কি?",Glacier melting,Desertification,Volcanic eruptions,Annual flooding and riverbank erosion,D,'severe annual flooding and riverbank erosion have drastically shrunk Majuli's land area'.,yes
+"In Passage 1, the word 'drastically' is closest in meaning to:
+'drastically' শব্দটোৰ ওচৰৰ অৰ্থ কোনটো?",Slightly,Severely / sharply,Secretly,Slowly,B,"'drastically' means in a severe, extreme, or sharp way.",yes
+"Which solution does the author propose to protect Majuli?
+লেখকে মাজুলী সুৰক্ষাৰ বাবে কি সমাধান আগবঢ়াইছে?",Evacuating all artisans permanently,Replacing Satriya dance with pop music,Scientific embankment engineering and sustainable eco-tourism,Closing all satras to visitors,C,Final sentence directly states both embankment engineering and sustainable eco-tourism.,yes
+"The tone of Passage 1 is best described as:
+Passage 1-ৰ সুৰ (Tone) কেনেকুৱা?",Sarcastic and mocking,Indifferent and casual,Informative and concerned,Angry and hostile,C,The author objectively shares cultural facts while expressing concern for conservation.,yes
+"Who founded the historic satras mentioned in Passage 1?
+মাজুলীৰ ঐতিহাসিক সত্ৰসমূহ কোনে প্ৰতিষ্ঠা কৰিছিল?",Bhaskaravarman,Chilarai,Lachit Borphukan,Srimanta Sankardeva and his disciples,D,Explicitly stated: 'founded by Srimanta Sankardeva and his disciples in the 15th–16th centuries'.,yes
+"In Passage 1, the antonym of 'sustainable' would be:
+'sustainable' শব্দটোৰ বিপৰীত অৰ্থৰ শব্দ কোনটো?",Balanced,Destructive / unsustainable,Enduring,Long-term,B,'sustainable' means maintainable long-term without harm; opposite = unsustainable/destructive.,yes
+"Passage 2 (Reading Comprehension — Q9 to Q15):
+When students rely solely on rote memorization before an examination, their recall often crumbles under pressure. Active learning—such as explaining a concept aloud, solving varied practice items, and linking new ideas to real-life experiences—builds durable neural pathways. Research consistently shows that spaced repetition across several weeks outperforms frantic all-night cramming. In other words, learning is not a sprint run on the final evening; it is a steady marathon built on curiosity and reflection.
+According to Passage 2, what happens when students rely solely on rote memorization?
+কেৱল মুখস্থ বিদ্যাৰ ওপৰত নিৰ্ভৰ কৰিলে কি হয়?",They build permanent curiosity,They finish syllabi twice as fast,They always score full marks,Their recall often crumbles under exam pressure,D,First sentence states: 'their recall often crumbles under pressure'.,yes
+"Which of the following is NOT listed as an active learning strategy?
+তলৰ কোনটো Active Learning কৌশল হিচাপে উল্লেখ কৰা হোৱা নাই?",Linking new ideas to real-life experiences,Solving varied practice items,Explaining a concept aloud,All-night frantic cramming,D,The passage contrasts active learning AGAINST 'frantic all-night cramming'.,yes
+"What does the metaphor 'learning is not a sprint... it is a steady marathon' mean?
+'learning is a steady marathon' উপমাটোৰ অৰ্থ কি?",Exams should be abolished,Students must physically run every day,"True learning needs consistent, long-term effort rather than last-minute rushing",Only fast readers succeed,C,"A marathon symbolizes steady, sustained preparation over time.",yes
+"In Passage 2, the word 'durable' most nearly means:
+'durable' শব্দটোৰ সমাৰ্থক অৰ্থ কি?",Temporary,Long-lasting,Fragile,Weak,B,"'durable neural pathways' means strong, long-lasting memory connections.",yes
+"What outperforms frantic all-night cramming according to research cited in Passage 2?
+গৱেষণা অনুসৰি ৰাতি উজাগৰে মুখস্থ কৰাতকৈ কোনটো বেছি ফলপ্ৰসূ?",Spaced repetition across several weeks,Reading only headlines,Passive daydreaming,Skipping practice tests,A,Explicitly stated: 'spaced repetition across several weeks outperforms frantic all-night cramming'.,yes
+"The best title for Passage 2 would be:
+Passage 2-ৰ বাবে আটাইতকৈ উপযুক্ত শিৰোনাম কোনটো?",How to Run a Real Marathon,Schools Without Examinations,The History of Printing,Why Active Learning Beats Last-Minute Cramming,D,It accurately captures the passage's central contrast and takeaway.,yes
+"The word 'crumbles' in Passage 2 is closest in meaning to:
+'crumbles' শব্দটোৰ সমাৰ্থক অৰ্থ কোনটো?",Collapses / falls apart,Multiplies,Brightens,Strengthens,A,'crumbles under pressure' = breaks down / collapses.,yes
+"Cloze Test (Q16 to Q25):
+Clean drinking water is (16) _____ basic human necessity. Yet millions of people across the world still lack (17) _____ to safe water supplies. Climate change and rapid urbanization have placed immense (18) _____ on rivers and underground aquifers. Communities that adopt rainwater harvesting can (19) _____ groundwater levels during dry seasons. Schools also play a vital role (20) _____ teaching children simple habits like turning (21) _____ taps while brushing. Governments must enforce strict laws to (22) _____ industrial waste from polluting freshwater lakes. Every drop saved today (23) _____ a healthier tomorrow. If citizens and policymakers work (24) _____, severe water crises can be (25) _____ before it is too late.
+Cloze Test Blank (16): ""Clean drinking water is _____ basic human necessity.""
+খালী ঠাই (16) পূৰণ কৰক:",a,no article,an,the,A,'basic' starts with consonant sound /b/ -> 'a basic human necessity'.,yes
+"Cloze Test Blank (17): ""...still lack _____ to safe water supplies.""
+খালী ঠাই (17) পূৰণ কৰক:",excess,excuse,access,assess,C,Paronym check: 'access to' = availability/entry; 'excess' = too much; 'assess' = evaluate.,yes
+"Cloze Test Blank (18): ""...placed immense _____ on rivers and underground aquifers.""
+খালী ঠাই (18) পূৰণ কৰক:",leisure,pleasure,pressure,measure,C,'place pressure on' is the natural collocation describing strain on resources.,yes
+"Cloze Test Blank (19): ""...can _____ groundwater levels during dry seasons.""
+খালী ঠাই (19) পূৰণ কৰক:",abandon,destroy,replenish,deplete,C,Rainwater harvesting restores/refills ('replenish') groundwater levels.,yes
+"Cloze Test Blank (20): ""Schools also play a vital role _____ teaching children...""
+খালী ঠাই (20) পূৰণ কৰক:",of,in,at,on,B,Fixed collocation: 'play a role IN + V-ing'.,yes
+"Cloze Test Blank (21): ""...turning _____ taps while brushing.""
+খালী ঠাই (21) পূৰণ কৰক:",on,of,over,off,D,'turn OFF' = close/stop flow of water.,yes
+"Cloze Test Blank (22): ""...strict laws to _____ industrial waste from polluting...""
+খালী ঠাই (22) পূৰণ কৰক:",assist,prevent,invite,encourage,B,'prevent X from polluting' fits both grammar and meaning!,yes
+"Cloze Test Blank (23): ""Every drop saved today _____ a healthier tomorrow.""
+খালী ঠাই (23) পূৰণ কৰক:",endures,injures,ensures,insures,C,'ensures' = guarantees/makes certain. ('insures' = financial policy.),yes
+"Cloze Test Blank (24): ""If citizens and policymakers work _____, ...""
+খালী ঠাই (24) পূৰণ কৰক:",together,apart,against,seldom,A,Cooperative effort -> 'work together'.,yes
+"Cloze Test Blank (25): ""...severe water crises can be _____ before it is too late.""
+খালী ঠাই (25) পূৰণ কৰক:",worsened,ignored,averted,created,C,'averted' = prevented/turned away before happening.,yes
+"Identify the sentence type: ""Reading daily improves both vocabulary and writing fluency.""
+বাক্যটোৰ প্ৰকাৰ চিনাক্ত কৰক:",Compound-Complex,Simple,Compound,Complex,B,Gerund subject 'Reading daily' + one finite verb 'improves' -> Simple sentence.,yes
+"Rearrange P-Q-R-S:
+P. This led to widespread awareness of hygiene.
+Q. The village started a weekly cleanliness drive.
+R. Within months, waterborne diseases fell sharply.
+S. Every household enthusiastically joined the effort.
+বাক্যকেইটা যুক্তিসংগত ক্ৰমত সজাওক:",S-Q-R-P,R-Q-S-P,P-Q-R-S,Q-S-P-R,D,Q introduces the drive -> S shows participation ('the effort') -> P ('This led to') -> R shows the final result.,yes
+"Convert into Complex sentence: ""He worked hard to earn a living.""
+Complex sentence-লৈ ৰূপান্তৰ কৰক:","Working hard, he earned a living.",He earned a living by working hard.,He worked hard so that he could earn a living.,He worked hard and earned a living.,C,'so that + S + could/might + V1' converts an infinitive of purpose into a Complex adverb clause.,yes
+"Convert into Simple sentence: ""The sky cleared and the birds began to sing.""
+Simple sentence-লৈ ৰূপান্তৰ কৰক:","The sky having cleared, the birds began to sing.","Because the sky cleared, the birds sang.",The sky cleared so the birds sang.,"When the sky cleared, the birds sang.",A,Nominative absolute phrase ('The sky having cleared') keeps only one finite verb ('began').,yes
+"Which sentence has a correctly placed modifier?
+কোনটো বাক্যত Modifier শুদ্ধকৈ বহুওৱা হৈছে?","While he was walking down the road, a snake bit him.","Walking down the road, a snake bit him.","Running quickly, the bus was caught by Rima.","Broken into pieces, I found my watch.",A,"A avoids dangling modifiers! In Option 1, it absurdly implies the snake was walking down the road.",yes
+"Which reading comprehension skills help find the 'Central Idea'?
+1. Reading the topic sentence of each paragraph.
+2. Ignoring repeated key words.
+3. Checking the concluding paragraph.
+Reading Comprehension-ত মূল ভাৱ বিচাৰিবলৈ কোনবোৰ কৌশল উপযোগী?",Only 1 and 3,Only 1 and 2,Only 2 and 3,"All 1, 2, and 3",A,Topic sentences and conclusions reveal the central idea; repeated key words help too (never ignore them!).,no
+"Which statements about Cloze Test strategy are TRUE?
+1. Read the entire passage once before filling any blank.
+2. Check grammatical fit (preposition, tense, part of speech) as well as meaning.
+3. Pick the longest word in every blank.
+Cloze Test সমাধানৰ কোনবোৰ কৌশল সত্য?",Only 2 and 3,"All 1, 2, and 3",Only 1 and 3,Only 1 and 2,D,1 and 2 are the golden rules of Cloze Tests. Option length (3) has no relation to correctness.,no
+"Which of the following sentences are COMPOUND sentences?
+1. Hurry up, or you will be late.
+2. She wanted to stay, but her bus arrived.
+3. Although she was tired, she finished cooking.
+কোনবোৰ বাক্য Compound (যৌগিক) বাক্য?",Only 1 and 3,Only 1 and 2,Only 2 and 3,"All 1, 2, and 3",B,1 ('or') and 2 ('but') are Compound. 3 ('Although') is Complex.,no
+"Evaluate these statements about Passage 1 (Majuli):
+1. Majuli is located in the Brahmaputra River.
+2. Satras were founded in the 20th century.
+3. Erosion threatens Majuli's land area.
+Passage 1 (মাজুলী) সন্দৰ্ভত উক্তিবোৰ বিবেচনা কৰক:","All 1, 2, and 3",Only 1 and 3,Only 2 and 3,Only 1 and 2,B,"1 and 3 are TRUE. 2 is FALSE (15th–16th centuries, not 20th!).",no
+"Evaluate these statements about Passage 2 (Active Learning):
+1. Active learning builds durable neural pathways.
+2. Last-minute cramming is praised as the best method.
+3. Spaced repetition improves long-term recall.
+Passage 2 সন্দৰ্ভত উক্তিবোৰ বিবেচনা কৰক:",Only 1 and 3,"All 1, 2, and 3",Only 1 and 2,Only 2 and 3,A,1 and 3 are TRUE. 2 contradicts the passage.,no
+"Which sentences contain a COMPLEX structure?
+1. I know that he is honest.
+2. This is the school where I studied.
+3. Having eaten dinner, he slept.
+কোনবোৰ বাক্যত Complex গঠন আছে?",Only 1 and 2,Only 1 and 3,Only 2 and 3,"All 1, 2, and 3",A,1 (noun clause) and 2 (adjective clause) are Complex. 3 ('Having eaten') is Simple.,no
+"Which connectors help build COHERENCE between sentences?
+1. However
+2. Therefore
+3. Consequently
+4. For instance
+বাক্যৰ মাজত সংগতি গঢ়িবলৈ কোনবোৰ শব্দ সহায় কৰে?","All 1, 2, 3, and 4","Only 1, 3, and 4",Only 1 and 2,"Only 2, 3, and 4",A,All four are high-yield discourse markers / cohesive devices!,no
+"Which statements about Sentence Transformation are TRUE?
+1. Transformation must change structure WITHOUT changing the original meaning.
+2. 'Too...to' converts to 'so...that...cannot/could not'.
+3. 'In spite of' converts to 'because' in a complex sentence.
+বাক্য ৰূপান্তৰ সন্দৰ্ভত সত্য উক্তিবোৰ বাছি উলিয়াওক:",Only 1 and 3,Only 2 and 3,"All 1, 2, and 3",Only 1 and 2,D,"1 and 2 are TRUE. 3 is FALSE: 'In spite of' (contrast) converts to 'Although / Though', NOT 'because'.",no
+"Match List-I (Reading Term) with List-II (Meaning):
+List-I | List-II
+1. Skimming - a. Reading carefully for every detail
+2. Scanning - b. Reading fast for the general gist
+3. Inference - c. Reading fast for a specific date/name
+4. Intensive reading - d. Drawing a conclusion from clues
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-c, 3-d, 4-a","1-c, 2-b, 3-a, 4-d","1-a, 2-b, 3-c, 4-d","1-b, 2-a, 3-d, 4-c",A,Skimming=gist; Scanning=specific fact; Inference=logical deduction; Intensive=deep careful reading.,no
+"Match List-I (Word from Passages) with List-II (Meaning):
+List-I | List-II
+1. Cradle - a. Refill / restore
+2. Durable - b. Place of origin
+3. Replenish - c. Prevent / avoid
+4. Avert - d. Long-lasting
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-d, 3-a, 4-b","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d","1-b, 2-a, 3-d, 4-c",B,"Cradle=origin, Durable=long-lasting, Replenish=restore, Avert=prevent.",no
+"Match List-I (Sentence) with List-II (Type):
+List-I | List-II
+1. Being tired, he slept. - a. Compound
+2. He was tired, so he slept. - b. Simple
+3. Since he was tired, he slept. - c. Complex
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-c, 3-a","1-c, 2-a, 3-b","1-b, 2-a, 3-c","1-a, 2-b, 3-c",C,Being tired=Simple; so=Compound; Since=Complex.,no
+"Match List-I (Cloze Paronym) with List-II (Meaning):
+List-I | List-II
+1. Access - a. Guarantee / make certain
+2. Excess - b. Financial protection policy
+3. Ensure - c. Entry / availability
+4. Insure - d. More than necessary
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-a, 2-b, 3-c, 4-d","1-c, 2-d, 3-a, 4-b","1-b, 2-d, 3-a, 4-c","1-c, 2-a, 3-d, 4-b",B,"Access=entry, Excess=too much, Ensure=guarantee, Insure=insurance policy.",no
+"Match List-I (Author Tone) with List-II (Clue):
+List-I (Tone) | List-II (Clue)
+1. Optimistic - a. Mocking irony or ridicule
+2. Critical - b. Balanced facts without bias
+3. Objective - c. Hopeful outlook for the future
+4. Sarcastic - d. Pointing out flaws sharply
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-a, 2-b, 3-c, 4-d","1-c, 2-b, 3-d, 4-a","1-d, 2-c, 3-b, 4-a","1-c, 2-d, 3-b, 4-a",D,"Optimistic=hopeful, Critical=fault-finding, Objective=neutral/factual, Sarcastic=mocking.",no
+"Match List-I (Sentence Error) with List-II (Fix):
+List-I | List-II
+1. Comma splice - a. Add subject or attach to main clause
+2. Fragment - b. Replace comma with semicolon or conjunction
+3. Dangling modifier - c. Place modified noun right after the phrase
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-a, 3-b","1-b, 2-a, 3-c","1-b, 2-c, 3-a","1-a, 2-b, 3-c",B,Comma splice->semicolon/conjunction; Fragment->add subject/verb or attach; Dangling modifier->align subject!,no
+"Match List-I (Discourse Marker) with List-II (Function):
+List-I | List-II
+1. In other words - a. Contrast
+2. Consequently - b. Restatement / clarifying
+3. Meanwhile - c. Simultaneous time
+4. Nevertheless - d. Result / effect
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-d, 3-c, 4-a","1-a, 2-b, 3-c, 4-d","1-c, 2-d, 3-b, 4-a","1-b, 2-a, 3-d, 4-c",A,In other words=restate; Consequently=result; Meanwhile=same time; Nevertheless=contrast.,no
+"Read the Assertion (A) and Reason (R):
+Assertion (A): In Reading Comprehension, candidates should rely on outside personal opinions to answer inference questions.
+Reason (R): Correct answers in RC must be grounded strictly in evidence and logical clues stated inside the passage.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (never bring outside bias!). R is TRUE!,no
+"Read the Assertion (A) and Reason (R):
+Assertion (A): Reading a Cloze passage fully before choosing blanks improves accuracy.
+Reason (R): Surrounding sentences reveal the overall tone, tense, and context clues required for each blank.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R directly explains why whole-passage skimming works!,no
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""Walking along the street, a car hit him"" contains a dangling modifier.
+Reason (R): The opening participial phrase grammatically attaches to the subject immediately following the comma ('a car').
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,"Both A and R are TRUE! Fix: 'While he was walking along the street, a car hit him.'",no
+"Read the Assertion (A) and Reason (R):
+Assertion (A): Majuli's satras face threats from riverbank erosion and annual floods.
+Reason (R): Passage 1 explicitly mentions that annual flooding and erosion have shrunk the island's land area.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and directly supported by Passage 1!,no
+"Read the Assertion (A) and Reason (R):
+Assertion (A): 'Scanning' is the technique used to read an entire novel deeply for literary appreciation.
+Reason (R): Scanning means moving eyes quickly through text to locate a specific fact, number, or keyword.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,"A is FALSE (deep reading = intensive/extensive reading, NOT scanning). R is TRUE!",no
+"Substitute the bold word without changing meaning: ""He selected the books for the library judiciously.""
+অৰ্থ সলনি নকৰাকৈ 'judiciously' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক (Paper-I, 2025):",lawfully,impartially,reasonably,legally,C,'judiciously' = with sound judgment/wisdom -> 'reasonably'.,yes
+"Which of the following sentences are grammatically CORRECT?
+1. He is senior to me.
+2. I prefer milk to coffee.
+3. She has arrived yesterday.
+4. Neither of the boys was late.
+তলৰ কোনবোৰ বাক্য ব্যাকৰণগতভাৱে শুদ্ধ?",Only 1 and 3,"Only 1, 2, and 4","All 1, 2, 3, and 4",Only 2 and 3,B,"1, 2, and 4 are CORRECT. 3 is WRONG ('yesterday' needs Simple Past: 'She arrived yesterday').",no
+"Fill in the blank: ""Please do not _____ the offer made by the Chairman.""
+সঠিক শব্দ বাছি উলিয়াওক (Paper-II, 2025):",refuge,refuse,refute,refrain,B,'refuse' = decline an offer; 'refrain' = hold back; 'refute' = disprove; 'refuge' = shelter.,yes
+"Match List-I (Grammar Topic) with List-II (Example):
+List-I | List-II
+1. Compound Sentence - a. If it rains, stay home.
+2. Complex Sentence - b. Run fast, or you will lose.
+3. Passive Voice - c. The song was sung by her.
+4. Indirect Speech - d. She said that she was ready.
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-a, 3-c, 4-d","1-d, 2-a, 3-c, 4-b","1-b, 2-c, 3-a, 4-d","1-a, 2-b, 3-c, 4-d",A,"Compound ('or'), Complex ('If'), Passive ('was sung'), Indirect ('said that she was').",no
+"Fill in the blank: ""I had not expected to meet him; it was quite an _____ meeting.""
+সঠিক শব্দ বাছি উলিয়াওক (Paper-I, 2025):",intentional,undesirable,organized,accidental,D,Unplanned/unexpected meeting -> 'accidental'.,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""Neither of the answers are correct"" is grammatically wrong.
+Reason (R): 'Neither of + plural noun' takes a singular verb ('is').
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE! Correct sentence: 'Neither of the answers IS correct.',no
+"Fill in the blank: ""He was a remarkable leader who was _____ with great qualities.""
+সঠিক শব্দ বাছি উলিয়াওক (Paper-II, 2025):",relieved,endowed,deprived,stripped,B,'endowed with' = naturally gifted/blessed with qualities.,yes
+"In reading context, the word 'descent' (lineage/ancestry) is closest in meaning to:
+'descent' (বংশপৰিচয়) শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক (Paper-I, 2025):",Ascent,Decline,Slope,Pedigree,D,'Pedigree' = recorded line of descent / ancestry.,yes
+"Evaluate these vocabulary facts:
+1. 'Frugal' 'Extravagant' (antonyms)
+2. 'Synopsis' = 'Summary' (synonyms)
+3. 'Principal' = moral rule; 'Principle' = school head
+তলৰ শব্দ-তথ্যবোৰ বিবেচনা কৰক:",Only 1 and 2,Only 2 and 3,"All 1, 2, and 3",Only 1 and 3,A,1 and 2 are TRUE. 3 is SWAPPED: 'Principal' = head/main; 'Principle' = moral rule!,no
+"Identify the sentence type: ""Keep practicing daily, and you will master English grammar.""
+বাক্যটোৰ প্ৰকাৰ চিনাক্ত কৰক:",Complex,Compound,Simple,Compound-Complex,B,Two independent clauses joined by coordinating conjunction 'and' -> Compound.,yes
+"Match List-I (Idiom/Proverb) with List-II (Meaning):
+List-I | List-II
+1. Operating in a vacuum - a. Fix early to prevent big loss
+2. A stitch in time saves nine - b. In isolation
+3. Burn the midnight oil - c. Very rarely
+4. Once in a blue moon - d. Study late at night
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-a, 3-d, 4-b","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c",D,All four are high-yield exam idioms/proverbs!,no
+"Convert into Simple sentence: ""Because he was ill, he could not attend the seminar.""
+সৰল বাক্য (Simple) লৈ ৰূপান্তৰ কৰক:",He was ill and missed the seminar.,"As he was ill, he stayed home.","Owing to his illness, he could not attend the seminar.","He was ill, so he could not attend the seminar.",C,Prepositional phrase 'Owing to his illness' leaves only one finite verb -> Simple.,yes
+"Fill in the blank: ""There is _____ hope of rain today as the sky is completely clear.""
+সঠিক Determiner বাছি উলিয়াওক:",little,a few,a little,few,A,'hope' is uncountable; clear sky -> almost NO hope -> 'little' (negative sense).,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""He is very taller than me"" is standard English.
+Reason (R): 'Much' (not 'very') modifies comparative adjectives, whereas 'very' modifies positive adjectives.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE ('He is MUCH taller than me'). R is TRUE!,no
+"Choose the correct article: ""He is _____ European tourist staying at _____ Taj Hotel.""
+সঠিক Article যোৰ বাছি উলিয়াওক:","an, the","the, a","a, the","a, a",C,'European' starts with /j/ sound -> 'a'; famous hotel names take 'the'.,yes
+"Fill in the blank: ""The thief escaped _____ the window before the police arrived.""
+সঠিক Preposition বাছি উলিয়াওক:",between,through,among,beside,B,Passing inside/out via an opening -> 'through the window'.,yes
+"Which Gender pairs are CORRECTLY matched?
+1. Bachelor -> Spinster
+2. Earl -> Countess
+3. Executor -> Executrix
+4. Ram -> Mare
+কোনবোৰ লিংগ যোৰ শুদ্ধ?","Only 1, 2, and 3",Only 1 and 4,"All 1, 2, 3, and 4",Only 2 and 4,A,"1, 2, and 3 are CORRECT. 4 is WRONG: Ram -> Ewe (Stallion -> Mare).",no
+"Choose the correct preposition: ""She is proficient _____ English and Assamese.""
+সঠিক Preposition বাছি উলিয়াওক:",on,in,with,at,B,Fixed preposition: 'proficient IN' a language or discipline.,yes
+"Match List-I (One-Word) with List-II (Definition):
+List-I | List-II
+1. Panacea - a. Unreadable handwriting
+2. Extempore - b. Cure for all diseases
+3. Illegible - c. Knows everything
+4. Omniscient - d. Unprepared speech
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-a, 2-b, 3-c, 4-d","1-b, 2-d, 3-a, 4-c","1-b, 2-a, 3-d, 4-c","1-c, 2-d, 3-a, 4-b",B,"Panacea=cure-all, Extempore=unprepared speech, Illegible=unreadable, Omniscient=all-knowing.",no
+"Choose the correct tense: ""Hardly _____ we reached the bus stop when it began to pour.""
+শুদ্ধ Auxiliary verb বাছি উলিয়াওক:",have,were,did,had,D,'reached' is V3 after inverted 'Hardly' -> 'Hardly had we reached... when...'.,yes
+"Fill in the blank: ""If she _____ harder, she would have cleared the interview.""
+শুদ্ধ ক্ৰিয়াৰ ৰূপটো বাছি উলিয়াওক (Type-3 Conditional):",will prepare,had prepared,prepares,prepared,B,"Type-3 Conditional: 'If + had + V3, ... + would have + V3'.",yes
+"Which statements about Simple, Compound & Complex sentences are TRUE?
+1. Simple sentence has exactly one independent clause.
+2. Compound sentence joins independent clauses with FANBOYS or semicolon.
+3. Complex sentence contains at least one dependent clause.
+Simple, Compound আৰু Complex বাক্য সন্দৰ্ভত সত্য উক্তিবোৰ বাছি উলিয়াওক:","All 1, 2, and 3",Only 1 and 3,Only 2 and 3,Only 1 and 2,A,All three core sentence definitions are 100% accurate!,no
+"Choose the correct verb: ""Neither the principal nor the teachers _____ approved the leave.""
+সঠিক ক্ৰিয়া বাছি উলিয়াওক:",is,have,was,has,B,Proximity rule: closer subject 'teachers' is plural -> 'have approved'.,yes
+"Match List-I (Masculine) with List-II (Feminine):
+List-I | List-II
+1. Duke - a. Vixen
+2. Fox - b. Duchess
+3. Monk - c. Goose
+4. Gander - d. Nun
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-a, 2-b, 3-c, 4-d","1-b, 2-a, 3-d, 4-c","1-c, 2-a, 3-d, 4-b","1-b, 2-d, 3-a, 4-c",B,"Duke->Duchess, Fox->Vixen, Monk->Nun, Gander->Goose.",no
+"Change to Indirect speech: He said to me, ""Do you know the answer?""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",He asked me if I know the answer.,He asked me did I know the answer.,He asked me if I knew the answer.,He told me if I knew the answer.,C,Yes/No question -> 'asked me if + I + knew' (statement order + backshift).,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""The earth revolves round the sun"" does NOT backshift inside indirect speech.
+Reason (R): Universal truths and permanent scientific facts stay in Simple Present tense.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R directly explains the exception!,no
+"Change to Indirect speech: She said, ""Let us plant more trees.""
+পৰোক্ষ উক্তিলৈ সলনি কৰক:",She asked that let us plant more trees.,She proposed that they should plant more trees.,She ordered that we plant more trees.,She said to plant more trees.,B,'Let us' proposal -> 'proposed/suggested that they/we should + V1'.,yes
+"Change into Passive voice: ""The storm damaged many houses last night.""
+কৰ্মবাচ্যলৈ (Passive) সলনি কৰক:",Many houses was damaged by the storm last night.,Many houses had been damaged by the storm last night.,Many houses were damaged by the storm last night.,Many houses are damaged by the storm last night.,C,Simple Past -> 'were damaged' (plural 'Many houses').,yes
+"Which Voice & Narration statements are TRUE?
+1. Passive voice must keep the same tense as Active.
+2. Universal truths do not backshift in Indirect speech.
+3. 'Told' can be used without an object before 'that'.
+Voice আৰু Narration সন্দৰ্ভত কোনবোৰ উক্তি সত্য?",Only 2 and 3,"All 1, 2, and 3",Only 1 and 3,Only 1 and 2,D,1 and 2 are TRUE. 3 is FALSE: 'told' MUST have an object ('told me/him that...').,no
+"Change into Passive voice: ""Respect your elders.""
+কৰ্মবাচ্যলৈ সলনি কৰক (Moral advice imperative):",Let respected your elders.,Your elders must respected.,Respect should your elders.,Your elders should be respected.,D,Moral advice imperative -> 'Object + should be + V3'.,yes
+"Match List-I (Word) with List-II (Antonym):
+List-I | List-II
+1. Benign - a. Rigid
+2. Flexible - b. Malevolent
+3. Conceal - c. Scarce
+4. Abundant - d. Reveal
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-c, 2-a, 3-d, 4-b","1-b, 2-a, 3-d, 4-c","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d",B,"BenignMalevolent, FlexibleRigid, ConcealReveal, AbundantScarce.",no
+"Choose the SYNONYM of 'Tenacious':
+'Tenacious' শব্দটোৰ সমাৰ্থক বাছি উলিয়াওক:",Weak,Shy,Careless,Determined / persistent,D,'Tenacious' = holding firmly to a goal -> 'Determined / persistent'.,yes
+"Choose the ANTONYM of 'Expand':
+'Expand' শব্দটোৰ বিপৰীত শব্দ বাছি উলিয়াওক:",Enlarge,Extend,Contract,Grow,C,'Expand' = grow larger; opposite = 'Contract' (shrink).,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): ""He advised me to not talk"" is preferred over ""not to talk"".
+Reason (R): In negative indirect imperatives, the standard placement is 'not + to + V1'.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",D,A is FALSE (standard: 'not to talk'). R is TRUE!,no
+"Choose the correct homophone: ""The _____ of the building is nearly complete.""
+সঠিক Homophone বাছি উলিয়াওক:",site,cite,slight,sight,A,'site' = physical location; 'sight' = vision; 'cite' = quote a source.,yes
+"One-word substitution: 'A person who speaks many languages':
+এটা শব্দত প্ৰকাশ কৰক: 'বহুভাষী ব্যক্তি':",Orator,Illiterate,Polyglot,Monolingual,C,'poly-' (many) + 'glotta' (tongue/language) = 'Polyglot'.,yes
+"Which sentences show CORRECT preposition usage?
+1. He jumped into the pool.
+2. The cat sat beside me.
+3. She is afraid from dogs.
+4. He complied with the rules.
+কোনবোৰ বাক্যত Preposition শুদ্ধ?",Only 2 and 3,"Only 1, 2, and 4","All 1, 2, 3, and 4",Only 1 and 3,B,"1, 2, and 4 are CORRECT. 3 is WRONG: always 'afraid OF' (never 'from').",no
+"Complete the proverb: ""Make hay while the sun _____.""
+প্ৰবচনটো সম্পূৰ্ণ কৰক:",sets,rises,sleeps,shines,D,'Make hay while the sun shines' = take advantage of favourable conditions immediately.,yes
+"Match List-I (Error Pattern) with List-II (Fix):
+List-I | List-II
+1. Return back - a. No 'of' after despite
+2. Despite of - b. Drop 'back'
+3. Married with - c. Use 'to' instead of 'than'
+4. Prefer than - d. Use 'married to'
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-d, 3-a, 4-c","1-c, 2-a, 3-d, 4-b","1-a, 2-b, 3-c, 4-d","1-b, 2-a, 3-d, 4-c",D,"Return (no back), Despite (no of), Married TO, Prefer TO.",no
+"Choose the correct FEMININE gender of 'Stag':
+'Stag' (মতা হৰিণ) শব্দটোৰ স্ত্ৰী-লিংগ কোনটো?",Ewe,Vixen,Hind,Mare,C,'Stag' -> 'Hind' (and 'Buck' -> 'Doe').,yes
+"Convert into Superlative: ""No other state in India produces more tea than Assam.""
+Superlative degree-লৈ ৰূপান্তৰ কৰক:",Assam produces tea as much as other states.,Very few states produce tea like Assam.,Assam is one of the largest tea-producing states in India.,Assam is the largest tea-producing state in India.,D,'No other + singular' -> 'the + superlative' (absolute #1).,yes
+"Which statements about Paragraph Writing are TRUE?
+1. Topic Sentence states Topic + Controlling Idea.
+2. Descriptive paragraphs appeal to the five senses.
+3. Supporting sentences should be completely unrelated to the topic.
+দফা লিখন সন্দৰ্ভত সত্য উক্তিবোৰ বাছি উলিয়াওক:",Only 1 and 2,"All 1, 2, and 3",Only 2 and 3,Only 1 and 3,A,1 and 2 are TRUE. 3 violates Unity.,no
+"Fill in the blank: ""This route is _____ shorter than the highway.""
+সঠিক শব্দ বাছি উলিয়াওক:",more,very,much,most,C,Use 'much/far' (NOT 'very') to intensify a comparative adjective ('much shorter').,yes
+"Match List-I (Transition) with List-II (Function):
+List-I | List-II
+1. However - a. Addition
+2. Therefore - b. Contrast
+3. Moreover - c. Example
+4. For instance - d. Cause & Effect
+তালিকা-I ৰ সৈতে তালিকা-II মিলাওক:","1-b, 2-a, 3-d, 4-c","1-c, 2-d, 3-a, 4-b","1-b, 2-d, 3-a, 4-c","1-a, 2-b, 3-c, 4-d",C,"However=contrast, Therefore=cause-effect, Moreover=addition, For instance=example.",no
+"Spot the error: ""She is / good in / solving difficult / puzzles.""
+ভুল অংশটো বাছি উলিয়াওক:",solving difficult,She is,good in,puzzles.,C,Fixed preposition for skills: 'good AT' (never 'good in').,yes
+"Read the Assertion (A) and Reason (R):
+Assertion (A): 'Refuse', 'Refrain', 'Refute', and 'Refuge' are often confused in exams like Paper-II Q77.
+Reason (R): Paronyms look or sound similar but carry distinct meanings and grammatical uses.
+দাবী (A) আৰু কাৰণ (R) পঢ়ক:","Both A and R are true, and R is the correct explanation of A","Both A and R are true, but R is NOT the correct explanation of A","A is true, but R is false","A is false, but R is true",A,Both A and R are TRUE and R explains why contextual paronym practice boosts TET scores!,no
+"In paragraph writing, which term means keeping ALL sentences focused on ONE main idea?
+দফা লিখনত সকলো বাক্য এটা মূল ভাৱত আবদ্ধ ৰখাক কি বোলে?",Unity,Ambiguity,Digression,Redundancy,A,"Paragraph 'Unity' = one paragraph, one central controlling idea.",yes
+"Choose the best transition: ""He was exhausted; _____, he stayed awake to finish grading the papers.""
+সঠিক সংযোজক শব্দ বাছি উলিয়াওক:",moreover,therefore,for example,nevertheless,D,'nevertheless' (= in spite of that) correctly signals contrast.,yes
+"Which Subject-Verb Agreement rules are TRUE?
+1. 'Each of / One of' takes a singular verb.
+2. 'A number of' takes a plural verb; 'The number of' takes a singular verb.
+3. 'Furniture' and 'scenery' take plural verbs.
+কোনবোৰ Subject-Verb Agreement নিয়ম সত্য?",Only 1 and 2,Only 2 and 3,Only 1 and 3,"All 1, 2, and 3",A,1 and 2 are TRUE. 3 is FALSE: 'furniture' and 'scenery' are uncountable SINGULAR nouns.,no
+"Rearrange P-Q-R-S:
+P. Eventually, it grew into a trusted study portal.
+Q. The teacher began writing free notes online.
+R. Within months, thousands of aspirants joined.
+S. She shared them simply to help rural learners.
+বাক্যকেইটা যুক্তিসংগত ক্ৰমত সজাওক:",P-Q-R-S,R-Q-S-P,Q-S-R-P,S-R-Q-P,C,Q opens (full noun 'The teacher') -> S explains why ('them' = free notes) -> R ('Within months') -> P ('Eventually' closes).,yes
